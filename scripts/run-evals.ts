@@ -250,7 +250,15 @@ async function main() {
   console.log(rows.length + " of " + limit + " paired evaluations complete.");
   if (failed.length || rows.length !== limit) process.exitCode = 1;
 }
-main().catch((e) => {
-  console.error(e.message.slice(0, 220));
-  process.exitCode = 1;
-});
+// Some transport retry timers are unreferenced in Node. Keep the CLI alive
+// until all writes have settled, including when only one request remains.
+const heartbeat = setInterval(
+  () => console.log("  waiting for generation, grounding or the judge…"),
+  60_000,
+);
+main()
+  .catch((e) => {
+    console.error(e.message.slice(0, 220));
+    process.exitCode = 1;
+  })
+  .finally(() => clearInterval(heartbeat));

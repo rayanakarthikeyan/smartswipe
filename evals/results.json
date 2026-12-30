@@ -1,7 +1,57 @@
 {
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.5-flash-lite + gemini-3.1-flash-lite",
+  "byModel": {
+    "gemini-3.5-flash-lite": {
+      "v1_baseline": {
+        "passRate": 87.96296296296296,
+        "solvable": 72.22222222222223,
+        "grounding": 0,
+        "duplication": 2.7777777777777777,
+        "funWin": 71.29629629629629,
+        "distractorWin": 66.66666666666667,
+        "p50": 2573,
+        "p95": 59318,
+        "perThousand": 0.6178537037037037
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 77.77777777777777,
+        "grounding": 90.74074074074075,
+        "duplication": 0,
+        "funWin": 16.666666666666668,
+        "distractorWin": 25.925925925925927,
+        "p50": 1617,
+        "p95": 28576,
+        "perThousand": 0.6396953703703704
+      }
+    },
+    "gemini-3.1-flash-lite": {
+      "v1_baseline": {
+        "passRate": 66.66666666666667,
+        "solvable": 0,
+        "grounding": 0,
+        "duplication": 33.333333333333336,
+        "funWin": 33.333333333333336,
+        "distractorWin": 66.66666666666667,
+        "p50": 1168,
+        "p95": 1168,
+        "perThousand": 0.3007916666666666
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 0,
+        "grounding": 100,
+        "duplication": 0,
+        "funWin": 50,
+        "distractorWin": 33.333333333333336,
+        "p50": 1385,
+        "p95": 1385,
+        "perThousand": 0.388125
+      }
+    }
+  },
   "requested": 50,
-  "createdAt": "2026-12-30T15:49:09.309Z",
+  "createdAt": "2026-12-30T16:14:47.233Z",
   "rows": [
     {
       "category": "Indian Sports & Cricket",
@@ -86,7 +136,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Indian Cinema & Pop Culture",
@@ -175,7 +226,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Global Sports & Entertainment",
@@ -266,7 +318,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Tech, Science & GK",
@@ -352,7 +405,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Niche Hobbies & Long-Tail",
@@ -434,7 +488,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Indian Sports & Cricket",
@@ -514,7 +569,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Indian Cinema & Pop Culture",
@@ -598,7 +654,8 @@
             ]
           }
         }
-      }
+      },
+      "model": "gemini-3.5-flash-lite"
     },
     {
       "category": "Tech, Science & GK",
@@ -685,104 +742,1081 @@
             ]
           }
         }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Indian Cinema & Pop Culture",
+      "topic": "A. R. Rahman discography",
+      "timestamp": "2026-12-30T15:51:22.709Z",
+      "judgeCost": 0.0023932,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 5,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 44870,
+            "timeToFirstCardMs": 2573,
+            "promptTokens": 265,
+            "completionTokens": 1569,
+            "estimatedCostUsd": 0.0040019999999999995,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 2,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 58556,
+            "timeToFirstCardMs": 921,
+            "promptTokens": 4446,
+            "completionTokens": 785,
+            "estimatedCostUsd": 0.0032963000000000003,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/A._R._Rahman_discography",
+              "https://en.wikipedia.org/wiki/A._R._Rahman",
+              "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A._R._Rahman",
+              "https://en.wikipedia.org/wiki/A._R._Ameen",
+              "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_soundtrack)",
+              "https://en.wikipedia.org/wiki/Aladdin_(1992_soundtrack)",
+              "https://en.wikipedia.org/wiki/Alaipayuthey_(soundtrack)",
+              "https://en.wikipedia.org/wiki/Babylon_(soundtrack)",
+              "https://en.wikipedia.org/wiki/127_Hours_(soundtrack)",
+              "https://en.wikipedia.org/wiki/Brokeback_Mountain_(soundtrack)",
+              "https://en.wikipedia.org/wiki/24_(soundtrack)",
+              "https://en.wikipedia.org/wiki/99_Songs_(soundtrack)",
+              "https://en.wikipedia.org/wiki/Bigil_(soundtrack)",
+              "https://en.wikipedia.org/wiki/Couples_Retreat_(soundtrack)",
+              "https://en.wikipedia.org/wiki/A_Walk_in_the_Clouds_(soundtrack)",
+              "https://en.wikipedia.org/wiki/Bombay_Jayashri",
+              "https://en.wikipedia.org/wiki/Begum_Akhtar",
+              "https://en.wikipedia.org/wiki/Ajoy_Chakraborty",
+              "https://en.wikipedia.org/wiki/Aruna_Sairam",
+              "https://en.wikipedia.org/wiki/Abdul_Rashid_Khan",
+              "https://en.wikipedia.org/wiki/Ashwini_Bhide-Deshpande",
+              "https://en.wikipedia.org/wiki/Chhannulal_Mishra",
+              "https://en.wikipedia.org/wiki/Basavaraj_Rajguru",
+              "https://en.wikipedia.org/wiki/Allah_Jilai_Bai",
+              "https://en.wikipedia.org/wiki/Batool_Begam",
+              "https://en.wikipedia.org/wiki/Asgari_Bai",
+              "https://en.wikipedia.org/wiki/Basanti_Bisht"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Global Sports & Entertainment",
+      "topic": "Formula One",
+      "timestamp": "2026-12-30T15:52:45.747Z",
+      "judgeCost": 0.0024175,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 42826,
+            "timeToFirstCardMs": 2383,
+            "promptTokens": 250,
+            "completionTokens": 1356,
+            "estimatedCostUsd": 0.0034649999999999993,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 61470,
+            "timeToFirstCardMs": 1085,
+            "promptTokens": 5461,
+            "completionTokens": 800,
+            "estimatedCostUsd": 0.0036383,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Formula_One",
+              "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+              "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+              "https://en.wikipedia.org/wiki/Formula_One_Group",
+              "https://en.wikipedia.org/wiki/Ayrton_Senna",
+              "https://en.wikipedia.org/wiki/Alex_Albon",
+              "https://en.wikipedia.org/wiki/Arvid_Lindblad",
+              "https://en.wikipedia.org/wiki/Bernie_Ecclestone",
+              "https://en.wikipedia.org/wiki/Esteban_Ocon",
+              "https://en.wikipedia.org/wiki/Alain_Prost",
+              "https://en.wikipedia.org/wiki/Alex_Yoong",
+              "https://en.wikipedia.org/wiki/Alberto_Ascari",
+              "https://en.wikipedia.org/wiki/Denny_Hulme",
+              "https://en.wikipedia.org/wiki/Claire_Williams",
+              "https://en.wikipedia.org/wiki/Chris_Amon",
+              "https://en.wikipedia.org/wiki/Desir%C3%A9_Wilson",
+              "https://en.wikipedia.org/wiki/Bernd_Mayl%C3%A4nder",
+              "https://en.wikipedia.org/wiki/Danny_Sullivan",
+              "https://en.wikipedia.org/wiki/Eliseo_Salazar",
+              "https://en.wikipedia.org/wiki/Adelaide_Street_Circuit",
+              "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
+              "https://en.wikipedia.org/wiki/Buddh_International_Circuit",
+              "https://en.wikipedia.org/wiki/Brands_Hatch",
+              "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+              "https://en.wikipedia.org/wiki/Bahrain_International_Circuit",
+              "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
+              "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+              "https://en.wikipedia.org/wiki/Circuit_Paul_Ricard",
+              "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
+              "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez",
+              "https://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours",
+              "https://en.wikipedia.org/wiki/Baku_City_Circuit",
+              "https://en.wikipedia.org/wiki/Caesars_Palace_Grand_Prix"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Tech, Science & GK",
+      "topic": "Linux history",
+      "timestamp": "2026-12-30T15:53:30.997Z",
+      "judgeCost": 0.0014409000000000002,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 4,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 20158,
+            "timeToFirstCardMs": 13329,
+            "promptTokens": 250,
+            "completionTokens": 1321,
+            "estimatedCostUsd": 0.0033775,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 36513,
+            "timeToFirstCardMs": 928,
+            "promptTokens": 3853,
+            "completionTokens": 786,
+            "estimatedCostUsd": 0.0031209000000000002,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/History_of_Linux",
+              "https://en.wikipedia.org/wiki/Linux_kernel_version_history",
+              "https://en.wikipedia.org/wiki/Linux",
+              "https://en.wikipedia.org/wiki/Fedora_Linux_release_history",
+              "https://en.wikipedia.org/wiki/Ubuntu",
+              "https://en.wikipedia.org/wiki/Debian",
+              "https://en.wikipedia.org/wiki/Fedora_Linux",
+              "https://en.wikipedia.org/wiki/Arch_Linux",
+              "https://en.wikipedia.org/wiki/Gentoo_Linux",
+              "https://en.wikipedia.org/wiki/Slackware",
+              "https://en.wikipedia.org/wiki/OpenSUSE",
+              "https://en.wikipedia.org/wiki/Alpine_Linux",
+              "https://en.wikipedia.org/wiki/CentOS",
+              "https://en.wikipedia.org/wiki/Manjaro",
+              "https://en.wikipedia.org/wiki/Knoppix",
+              "https://en.wikipedia.org/wiki/Linus_Torvalds",
+              "https://en.wikipedia.org/wiki/Eric_S._Raymond",
+              "https://en.wikipedia.org/wiki/Ken_Thompson",
+              "https://en.wikipedia.org/wiki/Ian_Murdock",
+              "https://en.wikipedia.org/wiki/Andrew_S._Tanenbaum",
+              "https://en.wikipedia.org/wiki/Greg_Kroah-Hartman",
+              "https://en.wikipedia.org/wiki/Andrew_Morton_(computer_programmer)",
+              "https://en.wikipedia.org/wiki/Alan_Cox_(computer_programmer)",
+              "https://en.wikipedia.org/wiki/Bruce_Perens",
+              "https://en.wikipedia.org/wiki/Jon_Hall_(programmer)",
+              "https://en.wikipedia.org/wiki/Dave_Taylor_(game_programmer)",
+              "https://en.wikipedia.org/wiki/Allison_Randal"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Niche Hobbies & Long-Tail",
+      "topic": "Chess openings",
+      "timestamp": "2026-12-30T15:54:28.657Z",
+      "judgeCost": 0.0023315,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 2500,
+            "timeToFirstCardMs": 1744,
+            "promptTokens": 250,
+            "completionTokens": 1442,
+            "estimatedCostUsd": 0.0036799999999999997,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 0,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 48469,
+            "timeToFirstCardMs": 2461,
+            "promptTokens": 5223,
+            "completionTokens": 1080,
+            "estimatedCostUsd": 0.0042669,
+            "repairsTriggered": 2,
+            "rejectedCandidates": 2,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Chess_opening",
+              "https://en.wikipedia.org/wiki/Encyclopaedia_of_Chess_Openings",
+              "https://en.wikipedia.org/wiki/Irregular_chess_opening",
+              "https://en.wikipedia.org/wiki/Chess_theory",
+              "https://en.wikipedia.org/wiki/Sicilian_Defence",
+              "https://en.wikipedia.org/wiki/Caro%E2%80%93Kann_Defence",
+              "https://en.wikipedia.org/wiki/Queen's_Gambit",
+              "https://en.wikipedia.org/wiki/Ruy_Lopez",
+              "https://en.wikipedia.org/wiki/Italian_Game",
+              "https://en.wikipedia.org/wiki/King's_Gambit",
+              "https://en.wikipedia.org/wiki/English_Opening",
+              "https://en.wikipedia.org/wiki/Vienna_Game",
+              "https://en.wikipedia.org/wiki/Catalan_Opening",
+              "https://en.wikipedia.org/wiki/Pirc_Defence",
+              "https://en.wikipedia.org/wiki/Bird's_Opening",
+              "https://en.wikipedia.org/wiki/Alekhine's_Defence",
+              "https://en.wikipedia.org/wiki/Bishop's_Opening",
+              "https://en.wikipedia.org/wiki/Benko_Gambit",
+              "https://en.wikipedia.org/wiki/Budapest_Gambit",
+              "https://en.wikipedia.org/wiki/Center_Game",
+              "https://en.wikipedia.org/wiki/Garry_Kasparov",
+              "https://en.wikipedia.org/wiki/Anatoly_Karpov",
+              "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+              "https://en.wikipedia.org/wiki/Yasser_Seirawan",
+              "https://en.wikipedia.org/wiki/Reuben_Fine",
+              "https://en.wikipedia.org/wiki/John_Nunn",
+              "https://en.wikipedia.org/wiki/Pedro_Damiano",
+              "https://en.wikipedia.org/wiki/Larry_Evans_(chess_grandmaster)",
+              "https://en.wikipedia.org/wiki/Nick_de_Firmian",
+              "https://en.wikipedia.org/wiki/Edmar_Mednis",
+              "https://en.wikipedia.org/wiki/John_L._Watson",
+              "https://en.wikipedia.org/wiki/Carl_Jaenisch",
+              "https://en.wikipedia.org/wiki/Paul_van_der_Sterren",
+              "https://en.wikipedia.org/wiki/David_Vincent_Hooper",
+              "https://en.wikipedia.org/wiki/Kenneth_Whyld",
+              "https://en.wikipedia.org/wiki/Gary_Lane_(chess_player)"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Indian Sports & Cricket",
+      "topic": "Pro Kabaddi League",
+      "timestamp": "2026-12-30T15:55:22.536Z",
+      "judgeCost": 0.0021647,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 1,
+            "fun": 2,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 45522,
+            "timeToFirstCardMs": 4591,
+            "promptTokens": 256,
+            "completionTokens": 1191,
+            "estimatedCostUsd": 0.0030543000000000002,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 36534,
+            "timeToFirstCardMs": 1002,
+            "promptTokens": 3895,
+            "completionTokens": 670,
+            "estimatedCostUsd": 0.0028434999999999997,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Pro_Kabaddi_League",
+              "https://en.wikipedia.org/wiki/2025_Pro_Kabaddi_League",
+              "https://en.wikipedia.org/wiki/2024_Pro_Kabaddi_League",
+              "https://en.wikipedia.org/wiki/2022_Pro_Kabaddi_League",
+              "https://en.wikipedia.org/wiki/Jaipur_Pink_Panthers",
+              "https://en.wikipedia.org/wiki/Tamil_Thalaivas",
+              "https://en.wikipedia.org/wiki/Patna_Pirates",
+              "https://en.wikipedia.org/wiki/Puneri_Paltan",
+              "https://en.wikipedia.org/wiki/Bengaluru_Bulls",
+              "https://en.wikipedia.org/wiki/U_Mumba",
+              "https://en.wikipedia.org/wiki/Bengal_Warriorz",
+              "https://en.wikipedia.org/wiki/Haryana_Steelers",
+              "https://en.wikipedia.org/wiki/Telugu_Titans",
+              "https://en.wikipedia.org/wiki/Dabang_Delhi_K.C.",
+              "https://en.wikipedia.org/wiki/Gujarat_Giants_(PKL)",
+              "https://en.wikipedia.org/wiki/UP_Yoddhas",
+              "https://en.wikipedia.org/wiki/Pardeep_Narwal",
+              "https://en.wikipedia.org/wiki/Pawan_Sehrawat",
+              "https://en.wikipedia.org/wiki/Rahul_Chaudhari",
+              "https://en.wikipedia.org/wiki/Ajay_Thakur",
+              "https://en.wikipedia.org/wiki/Fazel_Atrachali",
+              "https://en.wikipedia.org/wiki/Naveen_Kumar_(kabaddi)",
+              "https://en.wikipedia.org/wiki/Anup_Kumar_(kabaddi)",
+              "https://en.wikipedia.org/wiki/Arjun_Deshwal",
+              "https://en.wikipedia.org/wiki/Rakesh_Kumar_(kabaddi)",
+              "https://en.wikipedia.org/wiki/Maninder_Singh_(kabaddi)",
+              "https://en.wikipedia.org/wiki/Manjeet_Chhillar",
+              "https://en.wikipedia.org/wiki/Dharmaraj_Cheralathan"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Indian Cinema & Pop Culture",
+      "topic": "Telugu cinema",
+      "timestamp": "2026-12-30T15:56:15.251Z",
+      "judgeCost": 0.002338,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 4,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 6,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 19746,
+            "timeToFirstCardMs": 2473,
+            "promptTokens": 250,
+            "completionTokens": 1485,
+            "estimatedCostUsd": 0.0037875,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 0,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 11697,
+            "timeToFirstCardMs": 2732,
+            "promptTokens": 4370,
+            "completionTokens": 728,
+            "estimatedCostUsd": 0.0031309999999999997,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Telugu_cinema",
+              "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+              "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2025",
+              "https://en.wikipedia.org/wiki/Krishna_(Telugu_actor)",
+              "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+              "https://en.wikipedia.org/wiki/Arjun_Reddy",
+              "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+              "https://en.wikipedia.org/wiki/Athadu",
+              "https://en.wikipedia.org/wiki/Aadavari_Matalaku_Arthale_Verule",
+              "https://en.wikipedia.org/wiki/Agent_Sai_Srinivasa_Athreya",
+              "https://en.wikipedia.org/wiki/Anukokunda_Oka_Roju",
+              "https://en.wikipedia.org/wiki/Ashta_Chamma",
+              "https://en.wikipedia.org/wiki/Aditya_369",
+              "https://en.wikipedia.org/wiki/Antham",
+              "https://en.wikipedia.org/wiki/Anaganaga_Oka_Roju",
+              "https://en.wikipedia.org/wiki/Adavi_Ramudu_(1977_film)",
+              "https://en.wikipedia.org/wiki/Alluri_Seetarama_Raju_(film)",
+              "https://en.wikipedia.org/wiki/Amarasilpi_Jakkanna",
+              "https://en.wikipedia.org/wiki/D._Ramanaidu",
+              "https://en.wikipedia.org/wiki/Dasari_Narayana_Rao",
+              "https://en.wikipedia.org/wiki/Chandra_Sekhar_Yeleti",
+              "https://en.wikipedia.org/wiki/Adurthi_Subba_Rao",
+              "https://en.wikipedia.org/wiki/Chandra_Siddhartha",
+              "https://en.wikipedia.org/wiki/B._N._Reddy",
+              "https://en.wikipedia.org/wiki/Chakrapani_(filmmaker)",
+              "https://en.wikipedia.org/wiki/D._Madhusudhana_Rao",
+              "https://en.wikipedia.org/wiki/B._Narsing_Rao",
+              "https://en.wikipedia.org/wiki/D._V._S._Raju",
+              "https://en.wikipedia.org/wiki/B._A._Subba_Rao",
+              "https://en.wikipedia.org/wiki/B._S._Narayana"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Global Sports & Entertainment",
+      "topic": "Premier League",
+      "timestamp": "2026-12-30T15:57:13.810Z",
+      "judgeCost": 0.0024818,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 5,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 16093,
+            "timeToFirstCardMs": 7826,
+            "promptTokens": 250,
+            "completionTokens": 1520,
+            "estimatedCostUsd": 0.0038749999999999995,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 53096,
+            "timeToFirstCardMs": 1051,
+            "promptTokens": 7451,
+            "completionTokens": 1152,
+            "estimatedCostUsd": 0.0051153,
+            "repairsTriggered": 3,
+            "rejectedCandidates": 3,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Premier_League",
+              "https://en.wikipedia.org/wiki/List_of_Premier_League_clubs",
+              "https://en.wikipedia.org/wiki/Russian_Premier_League",
+              "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+              "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "https://en.wikipedia.org/wiki/Harry_Kane",
+              "https://en.wikipedia.org/wiki/Frank_Lampard",
+              "https://en.wikipedia.org/wiki/Jack_Grealish",
+              "https://en.wikipedia.org/wiki/David_Moyes",
+              "https://en.wikipedia.org/wiki/Gary_Neville",
+              "https://en.wikipedia.org/wiki/Andy_Cole",
+              "https://en.wikipedia.org/wiki/Jamie_Carragher",
+              "https://en.wikipedia.org/wiki/Bryan_Robson",
+              "https://en.wikipedia.org/wiki/Gareth_Barry",
+              "https://en.wikipedia.org/wiki/Emile_Heskey",
+              "https://en.wikipedia.org/wiki/Denis_Irwin",
+              "https://en.wikipedia.org/wiki/Mark_Schwarzer",
+              "https://en.wikipedia.org/wiki/Brian_Deane",
+              "https://en.wikipedia.org/wiki/Alan_Turvey_Trophy",
+              "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+              "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+              "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+              "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+              "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+              "https://en.wikipedia.org/wiki/Brentford_F.C.",
+              "https://en.wikipedia.org/wiki/Celtic_F.C.",
+              "https://en.wikipedia.org/wiki/Fulham_F.C.",
+              "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+              "https://en.wikipedia.org/wiki/Blackpool_F.C.",
+              "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
+              "https://en.wikipedia.org/wiki/Bury_F.C.",
+              "https://en.wikipedia.org/wiki/Merthyr_Town_F.C.",
+              "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+              "https://en.wikipedia.org/wiki/Accrington_F.C."
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Tech, Science & GK",
+      "topic": "World geography",
+      "timestamp": "2026-12-30T15:58:09.926Z",
+      "judgeCost": 0.0021279000000000003,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 4,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 11116,
+            "timeToFirstCardMs": 3971,
+            "promptTokens": 250,
+            "completionTokens": 1344,
+            "estimatedCostUsd": 0.003435,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 2,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 11238,
+            "timeToFirstCardMs": 2549,
+            "promptTokens": 3686,
+            "completionTokens": 737,
+            "estimatedCostUsd": 0.0029482999999999996,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Geography",
+              "https://en.wikipedia.org/wiki/World_Geography_Bowl",
+              "https://en.wikipedia.org/wiki/Physical_geography",
+              "https://en.wikipedia.org/wiki/Political_geography",
+              "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+              "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+              "https://en.wikipedia.org/wiki/Eratosthenes",
+              "https://en.wikipedia.org/wiki/Mikhail_Lomonosov",
+              "https://en.wikipedia.org/wiki/James_Hutton",
+              "https://en.wikipedia.org/wiki/Strabo",
+              "https://en.wikipedia.org/wiki/Isaiah_Bowman",
+              "https://en.wikipedia.org/wiki/Konstantin_Glinka",
+              "https://en.wikipedia.org/wiki/William_Morris_Davis",
+              "https://en.wikipedia.org/wiki/Vasily_Dokuchaev",
+              "https://en.wikipedia.org/wiki/Friedrich_Ratzel",
+              "https://en.wikipedia.org/wiki/Carl_Troll",
+              "https://en.wikipedia.org/wiki/Dionysius_Periegetes",
+              "https://en.wikipedia.org/wiki/Mark_Jefferson_(geographer)",
+              "https://en.wikipedia.org/wiki/Curtis_Marbut",
+              "https://en.wikipedia.org/wiki/Siberia",
+              "https://en.wikipedia.org/wiki/River",
+              "https://en.wikipedia.org/wiki/Desert",
+              "https://en.wikipedia.org/wiki/Glacier",
+              "https://en.wikipedia.org/wiki/Ice",
+              "https://en.wikipedia.org/wiki/Lake",
+              "https://en.wikipedia.org/wiki/Atmosphere",
+              "https://en.wikipedia.org/wiki/Lithosphere",
+              "https://en.wikipedia.org/wiki/Biosphere",
+              "https://en.wikipedia.org/wiki/Landform",
+              "https://en.wikipedia.org/wiki/Meander",
+              "https://en.wikipedia.org/wiki/Hydrosphere",
+              "https://en.wikipedia.org/wiki/Natural_arch",
+              "https://en.wikipedia.org/wiki/Volcanology",
+              "https://en.wikipedia.org/wiki/Island_biogeography"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Niche Hobbies & Long-Tail",
+      "topic": "Origami",
+      "timestamp": "2026-12-30T15:58:35.733Z",
+      "judgeCost": 0.002092,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 9151,
+            "timeToFirstCardMs": 2425,
+            "promptTokens": 250,
+            "completionTokens": 1216,
+            "estimatedCostUsd": 0.003115,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 23406,
+            "timeToFirstCardMs": 2585,
+            "promptTokens": 6092,
+            "completionTokens": 902,
+            "estimatedCostUsd": 0.0040826000000000005,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Origami",
+              "https://en.wikipedia.org/wiki/Origami!",
+              "https://en.wikipedia.org/wiki/Origami_(disambiguation)",
+              "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding",
+              "https://en.wikipedia.org/wiki/Robert_J._Lang",
+              "https://en.wikipedia.org/wiki/Erik_Demaine",
+              "https://en.wikipedia.org/wiki/Akira_Yoshizawa",
+              "https://en.wikipedia.org/wiki/Anduriel_Widmark",
+              "https://en.wikipedia.org/wiki/Martin_Demaine",
+              "https://en.wikipedia.org/wiki/Satoshi_Kamiya",
+              "https://en.wikipedia.org/wiki/Alba_Rojo_Cama",
+              "https://en.wikipedia.org/wiki/Kunihiko_Kasahara",
+              "https://en.wikipedia.org/wiki/Sipho_Mabona",
+              "https://en.wikipedia.org/wiki/Kosho_Uchiyama",
+              "https://en.wikipedia.org/wiki/Cardboard",
+              "https://en.wikipedia.org/wiki/Parchment_paper",
+              "https://en.wikipedia.org/wiki/Blotting_paper",
+              "https://en.wikipedia.org/wiki/Kraft_paper",
+              "https://en.wikipedia.org/wiki/Tissue_paper",
+              "https://en.wikipedia.org/wiki/Glassine",
+              "https://en.wikipedia.org/wiki/Cotton_paper",
+              "https://en.wikipedia.org/wiki/Tracing_paper",
+              "https://en.wikipedia.org/wiki/Cr%C3%AApe_paper",
+              "https://en.wikipedia.org/wiki/Bond_paper"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Indian Sports & Cricket",
+      "topic": "India national cricket team",
+      "timestamp": "2026-12-30T15:59:27.863Z",
+      "judgeCost": 0.0023824000000000002,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 4,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 2,
+            "fun": 5,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 34549,
+            "timeToFirstCardMs": 2522,
+            "promptTokens": 256,
+            "completionTokens": 1576,
+            "estimatedCostUsd": 0.0040168,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 49443,
+            "timeToFirstCardMs": 28576,
+            "promptTokens": 6243,
+            "completionTokens": 1046,
+            "estimatedCostUsd": 0.0044879,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/India_national_cricket_team",
+              "https://en.wikipedia.org/wiki/India_women's_national_cricket_team",
+              "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains",
+              "https://en.wikipedia.org/wiki/List_of_India_national_cricket_coaches",
+              "https://en.wikipedia.org/wiki/Gautam_Gambhir",
+              "https://en.wikipedia.org/wiki/Abhishek_Sharma",
+              "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+              "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+              "https://en.wikipedia.org/wiki/Arshdeep_Singh",
+              "https://en.wikipedia.org/wiki/Dhruv_Jurel",
+              "https://en.wikipedia.org/wiki/Axar_Patel",
+              "https://en.wikipedia.org/wiki/Harshit_Rana",
+              "https://en.wikipedia.org/wiki/Dilip_Sardesai",
+              "https://en.wikipedia.org/wiki/Duleepsinhji",
+              "https://en.wikipedia.org/wiki/Chetan_Sharma",
+              "https://en.wikipedia.org/wiki/B._S._Chandrasekhar",
+              "https://en.wikipedia.org/wiki/Debashish_Mohanty",
+              "https://en.wikipedia.org/wiki/Ajit_Wadekar",
+              "https://en.wikipedia.org/wiki/E._A._S._Prasanna",
+              "https://en.wikipedia.org/wiki/Amar_Singh_(cricketer)",
+              "https://en.wikipedia.org/wiki/Gujarat",
+              "https://en.wikipedia.org/wiki/Delhi_Capitals",
+              "https://en.wikipedia.org/wiki/Guernsey_cricket_team",
+              "https://en.wikipedia.org/wiki/Andhra_Premier_League",
+              "https://en.wikipedia.org/wiki/Haryana_cricket_team",
+              "https://en.wikipedia.org/wiki/Himachal_Pradesh_cricket_team",
+              "https://en.wikipedia.org/wiki/Chandigarh_women's_cricket_team",
+              "https://en.wikipedia.org/wiki/East_Zone_cricket_team",
+              "https://en.wikipedia.org/wiki/Himachal_Pradesh_Cricket_Association",
+              "https://en.wikipedia.org/wiki/Haryana_Cricket_Association",
+              "https://en.wikipedia.org/wiki/Hyderabad_women's_cricket_team",
+              "https://en.wikipedia.org/wiki/Delhi_women's_cricket_team",
+              "https://en.wikipedia.org/wiki/Andhra_women's_cricket_team",
+              "https://en.wikipedia.org/wiki/Chhattisgarh_women's_cricket_team",
+              "https://en.wikipedia.org/wiki/Arunachal_Pradesh_Cricket_Association",
+              "https://en.wikipedia.org/wiki/Delhi_Cricket_Association"
+            ]
+          }
+        }
+      },
+      "model": "gemini-3.5-flash-lite"
+    },
+    {
+      "category": "Niche Hobbies & Long-Tail",
+      "topic": "Specialty coffee",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:14:47.223Z",
+      "judgeCost": 0.001336,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 4,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 2,
+            "fun": 2,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 2951,
+            "timeToFirstCardMs": 1168,
+            "promptTokens": 253,
+            "completionTokens": 1161,
+            "estimatedCostUsd": 0.00180475,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 3,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 20377,
+            "timeToFirstCardMs": 1385,
+            "promptTokens": 4245,
+            "completionTokens": 845,
+            "estimatedCostUsd": 0.00232875,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Specialty_coffee",
+              "https://en.wikipedia.org/wiki/Coffee",
+              "https://en.wikipedia.org/wiki/Kopi_luwak",
+              "https://en.wikipedia.org/wiki/Specialty_Coffee_Association_of_America",
+              "https://en.wikipedia.org/wiki/Espresso",
+              "https://en.wikipedia.org/wiki/Cappuccino",
+              "https://en.wikipedia.org/wiki/Affogato",
+              "https://en.wikipedia.org/wiki/Espresso_martini",
+              "https://en.wikipedia.org/wiki/Irish_coffee",
+              "https://en.wikipedia.org/wiki/Lungo",
+              "https://en.wikipedia.org/wiki/Arabic_coffee",
+              "https://en.wikipedia.org/wiki/Frapp%C3%A9_coffee",
+              "https://en.wikipedia.org/wiki/Dalgona_coffee",
+              "https://en.wikipedia.org/wiki/Caff%C3%A8_crema",
+              "https://en.wikipedia.org/wiki/Iced_coffee",
+              "https://en.wikipedia.org/wiki/Espresso_con_panna",
+              "https://en.wikipedia.org/wiki/Caff%C3%A8_latte",
+              "https://en.wikipedia.org/wiki/Beaten_coffee",
+              "https://en.wikipedia.org/wiki/Nitro_cold_brew_coffee",
+              "https://en.wikipedia.org/wiki/Indonesia",
+              "https://en.wikipedia.org/wiki/Mexico",
+              "https://en.wikipedia.org/wiki/Brazil",
+              "https://en.wikipedia.org/wiki/Ethiopia",
+              "https://en.wikipedia.org/wiki/Colombia",
+              "https://en.wikipedia.org/wiki/Kenya",
+              "https://en.wikipedia.org/wiki/Peru",
+              "https://en.wikipedia.org/wiki/Costa_Rica",
+              "https://en.wikipedia.org/wiki/Guatemala",
+              "https://en.wikipedia.org/wiki/Honduras"
+            ]
+          }
+        }
       }
     }
   ],
   "summary": {
     "v1_baseline": {
-      "passRate": 89.58333333333333,
-      "solvable": 75,
+      "passRate": 86.84210526315789,
+      "solvable": 68.42105263157895,
       "grounding": 0,
-      "duplication": 0,
-      "funWin": 83.33333333333333,
-      "distractorWin": 79.16666666666667,
-      "p50": 2641,
+      "duplication": 4.385964912280702,
+      "funWin": 69.29824561403508,
+      "distractorWin": 66.66666666666667,
+      "p50": 2573,
       "p95": 59318,
-      "perThousand": 0.64416875
+      "perThousand": 0.6011662280701754
     },
     "v2_verified": {
       "passRate": 100,
-      "solvable": 75,
-      "grounding": 87.5,
+      "solvable": 73.6842105263158,
+      "grounding": 91.2280701754386,
       "duplication": 0,
-      "funWin": 16.666666666666668,
-      "distractorWin": 20.833333333333332,
+      "funWin": 18.42105263157895,
+      "distractorWin": 26.31578947368421,
       "p50": 1617,
-      "p95": 5586,
-      "perThousand": 0.66991875
+      "p95": 28576,
+      "perThousand": 0.6264548245614037
     }
   },
   "categories": {
     "Indian Sports & Cricket": {
       "v1_baseline": {
-        "passRate": 100,
-        "solvable": 100,
+        "passRate": 91.66666666666667,
+        "solvable": 75,
         "grounding": 0,
-        "duplication": 0,
-        "funWin": 66.66666666666667,
+        "duplication": 12.5,
+        "funWin": 62.5,
         "distractorWin": 50,
-        "p50": 5035,
+        "p50": 4591,
         "p95": 59318,
-        "perThousand": 0.6288999999999999
+        "perThousand": 0.6090791666666666
       },
       "v2_verified": {
         "passRate": 100,
-        "solvable": 50,
+        "solvable": 75,
         "grounding": 100,
         "duplication": 0,
-        "funWin": 33.333333333333336,
+        "funWin": 29.166666666666668,
         "distractorWin": 50,
         "p50": 1354,
-        "p95": 1617,
-        "perThousand": 0.8534916666666668
+        "p95": 28576,
+        "perThousand": 0.7322208333333333
       }
     },
     "Indian Cinema & Pop Culture": {
       "v1_baseline": {
-        "passRate": 83.33333333333333,
+        "passRate": 79.16666666666667,
         "solvable": 50,
         "grounding": 0,
         "duplication": 0,
         "funWin": 91.66666666666667,
-        "distractorWin": 100,
-        "p50": 2641,
+        "distractorWin": 91.66666666666667,
+        "p50": 2573,
         "p95": 6611,
-        "perThousand": 0.6737416666666666
+        "perThousand": 0.6614333333333332
       },
       "v2_verified": {
         "passRate": 100,
         "solvable": 100,
-        "grounding": 50,
+        "grounding": 66.66666666666667,
         "duplication": 0,
         "funWin": 8.333333333333334,
-        "distractorWin": 0,
+        "distractorWin": 8.333333333333334,
         "p50": 971,
-        "p95": 2472,
-        "perThousand": 0.6357916666666666
+        "p95": 2732,
+        "perThousand": 0.5857
       }
     },
     "Global Sports & Entertainment": {
       "v1_baseline": {
-        "passRate": 83.33333333333333,
-        "solvable": 0,
+        "passRate": 88.88888888888889,
+        "solvable": 66.66666666666667,
         "grounding": 0,
         "duplication": 0,
-        "funWin": 66.66666666666667,
-        "distractorWin": 66.66666666666667,
+        "funWin": 61.111111111111114,
+        "distractorWin": 55.55555555555556,
         "p50": 4304,
-        "p95": 4304,
-        "perThousand": 0.6629166666666667
+        "p95": 7826,
+        "perThousand": 0.6287499999999999
       },
       "v2_verified": {
         "passRate": 100,
         "solvable": 100,
         "grounding": 100,
         "duplication": 0,
-        "funWin": 33.333333333333336,
-        "distractorWin": 33.333333333333336,
+        "funWin": 27.77777777777778,
+        "distractorWin": 22.22222222222222,
         "p50": 1079,
-        "p95": 1079,
-        "perThousand": 0.531
+        "p95": 1085,
+        "perThousand": 0.6633111111111112
       }
     },
     "Tech, Science & GK": {
@@ -791,50 +1825,170 @@
         "solvable": 100,
         "grounding": 0,
         "duplication": 0,
-        "funWin": 91.66666666666667,
+        "funWin": 79.16666666666667,
         "distractorWin": 83.33333333333333,
-        "p50": 2264,
-        "p95": 2563,
-        "perThousand": 0.6309083333333333
+        "p50": 2563,
+        "p95": 13329,
+        "perThousand": 0.5993083333333333
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 50,
+        "grounding": 91.66666666666667,
+        "duplication": 0,
+        "funWin": 12.5,
+        "distractorWin": 16.666666666666668,
+        "p50": 2549,
+        "p95": 5586,
+        "perThousand": 0.5859958333333333
+      }
+    },
+    "Niche Hobbies & Long-Tail": {
+      "v1_baseline": {
+        "passRate": 83.33333333333333,
+        "solvable": 50,
+        "grounding": 0,
+        "duplication": 8.333333333333334,
+        "funWin": 50,
+        "distractorWin": 50,
+        "p50": 1713,
+        "p95": 2425,
+        "perThousand": 0.51415625
       },
       "v2_verified": {
         "passRate": 100,
         "solvable": 50,
         "grounding": 100,
         "duplication": 0,
-        "funWin": 8.333333333333334,
-        "distractorWin": 16.666666666666668,
-        "p50": 3266,
-        "p95": 5586,
-        "perThousand": 0.6662250000000001
-      }
-    },
-    "Niche Hobbies & Long-Tail": {
-      "v1_baseline": {
-        "passRate": 83.33333333333333,
-        "solvable": 100,
-        "grounding": 0,
-        "duplication": 0,
-        "funWin": 100,
-        "distractorWin": 100,
-        "p50": 1713,
-        "p95": 1713,
-        "perThousand": 0.6233333333333334
-      },
-      "v2_verified": {
-        "passRate": 100,
-        "solvable": 100,
-        "grounding": 100,
-        "duplication": 0,
-        "funWin": 0,
-        "distractorWin": 0,
-        "p50": 4202,
+        "funWin": 16.666666666666668,
+        "distractorWin": 33.333333333333336,
+        "p50": 2461,
         "p95": 4202,
-        "perThousand": 0.5173333333333333
+        "perThousand": 0.5742604166666666
       }
     }
   },
   "diffs": [
+    {
+      "topic": "A. R. Rahman discography",
+      "index": 1,
+      "issues": [
+        "Category word in tile: Urvasi Urvasi",
+        "Category word in tile: Roja",
+        "Category word in tile: Slumdog Millionaire",
+        "Category word in tile: 127 Hours",
+        "Category word in tile: Bombay Dreams",
+        "Category word in tile: Priya Sisters",
+        "Category word in tile: Mani Ratnam",
+        "Category word in tile: Shankar",
+        "Category word in tile: Ram Gopal Varma",
+        "Ambiguous grouping"
+      ],
+      "before": {
+        "id": "2aa3ee01-5038-4209-85c2-7c595fb4438d",
+        "topic": "A. R. Rahman discography",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Iconic Hit Songs",
+            "difficulty": 1,
+            "items": [
+              "Jai Ho",
+              "Maa Tujhe Salaam",
+              "Urvasi Urvasi",
+              "Kun Faya Kun"
+            ],
+            "explanation": "These are some of the most famous and widely recognized songs composed by A. R. Rahman."
+          },
+          {
+            "categoryTitle": "Soundtracks by A. R. Rahman",
+            "difficulty": 2,
+            "items": [
+              "Roja",
+              "Dil Se",
+              "Taal",
+              "Lagaan"
+            ],
+            "explanation": "These are iconic Bollywood movie sound albums scored by A. R. Rahman."
+          },
+          {
+            "categoryTitle": "International Collaborations & Projects",
+            "difficulty": 3,
+            "items": [
+              "Slumdog Millionaire",
+              "127 Hours",
+              "Bombay Dreams",
+              "Priya Sisters"
+            ],
+            "explanation": "These represent his major international film scores, stage musicals, or global crossover works."
+          },
+          {
+            "categoryTitle": "Collaborating Film Directors",
+            "difficulty": 4,
+            "items": [
+              "Mani Ratnam",
+              "Shankar",
+              "Ram Gopal Varma",
+              "Subhash Ghai"
+            ],
+            "explanation": "These are renowned Indian film directors who have frequently collaborated with A. R. Rahman for their films."
+          }
+        ]
+      },
+      "after": {
+        "id": "4f39d819-15f6-4a54-b8b8-ea2d1f6e6583",
+        "topic": "A. R. Rahman discography",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Awards won",
+            "difficulty": 1,
+            "items": [
+              "Oscar",
+              "Grammy",
+              "BAFTA",
+              "Emmy"
+            ],
+            "explanation": "These are prestigious entertainment awards."
+          },
+          {
+            "categoryTitle": "Languages",
+            "difficulty": 2,
+            "items": [
+              "Tamil",
+              "Hindi",
+              "Telugu",
+              "English"
+            ],
+            "explanation": "These are languages in which songs have been composed."
+          },
+          {
+            "categoryTitle": "Debut film",
+            "difficulty": 3,
+            "items": [
+              "Roja",
+              "Bombay",
+              "Taal",
+              "Lagaan"
+            ],
+            "explanation": "These are notable feature films with prominent musical scores."
+          },
+          {
+            "categoryTitle": "Instruments",
+            "difficulty": 4,
+            "items": [
+              "Piano",
+              "Guitar",
+              "Sitar",
+              "Drums"
+            ],
+            "explanation": "These are musical instruments used in composition."
+          }
+        ]
+      },
+      "repairs": [],
+      "judge": "Side A includes Priya Sisters under international collaborations which is factually loose, whereas Side B forms a clean categorical grid. (A = v1)"
+    },
     {
       "topic": "Christopher Nolan",
       "index": 1,
@@ -1067,6 +2221,572 @@
       "judge": "Option A features a creative categorization puzzle whereas B is a standard grouping. (A = v1)"
     },
     {
+      "topic": "India national cricket team",
+      "index": 1,
+      "issues": [
+        "Category word in tile: Team India"
+      ],
+      "before": {
+        "id": "f344909f-74b1-428f-8245-4b6fc3bb6e19",
+        "topic": "India national cricket team",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Iconic Players",
+            "difficulty": 1,
+            "items": [
+              "Tendulkar",
+              "Kohli",
+              "Dhoni",
+              "Rohit"
+            ],
+            "explanation": "Legendary batsmen who have captained or starred for the India national cricket team."
+          },
+          {
+            "categoryTitle": "Format World Cup Wins",
+            "difficulty": 2,
+            "items": [
+              "1983",
+              "2011",
+              "2007",
+              "2024"
+            ],
+            "explanation": "Years India won ICC World Cup tournaments in ODI (1983, 2011) and T20 (2007, 2024) formats."
+          },
+          {
+            "categoryTitle": "Famous Stadiums",
+            "difficulty": 3,
+            "items": [
+              "Wankhede",
+              "Eden Gardens",
+              "M. Chinnaswamy",
+              "Chepauk"
+            ],
+            "explanation": "Historic and prominent cricket stadiums located in major Indian cities."
+          },
+          {
+            "categoryTitle": "Team Nicknames",
+            "difficulty": 4,
+            "items": [
+              "Men in Blue",
+              "Team India",
+              "The Blues",
+              "Bharat Army"
+            ],
+            "explanation": "Terms used to refer to the Indian cricket team and its dedicated fan base."
+          }
+        ]
+      },
+      "after": {
+        "id": "e5f666dc-aa48-4158-ad37-bfd8aca08dcd",
+        "topic": "India national cricket team",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Legendary Captains",
+            "difficulty": 1,
+            "items": [
+              "Kapil Dev",
+              "MS Dhoni",
+              "Virat Kohli",
+              "Rohit Sharma"
+            ],
+            "explanation": "These prominent figures have all served as captains of the Indian national cricket team."
+          },
+          {
+            "categoryTitle": "Past Coaches",
+            "difficulty": 2,
+            "items": [
+              "John Wright",
+              "Greg Chappell",
+              "Gary Kirsten",
+              "Anil Kumble"
+            ],
+            "explanation": "These individuals have all held the position of head coach for the national team."
+          },
+          {
+            "categoryTitle": "Iconic Stadiums",
+            "difficulty": 3,
+            "items": [
+              "Wankhede",
+              "Eden Gardens",
+              "Chepauk",
+              "Chinnaswamy"
+            ],
+            "explanation": "These are famous home grounds located in India where the national team regularly plays its historic matches."
+          },
+          {
+            "categoryTitle": "Governing Bodies",
+            "difficulty": 4,
+            "items": [
+              "ICC",
+              "BCCI",
+              "Board",
+              "Council"
+            ],
+            "explanation": "These are the organizations that govern and regulate cricket nationally and globally."
+          }
+        ]
+      },
+      "repairs": [
+        "Group 3 · Category word in tile: Test match"
+      ],
+      "judge": "B organizes categories much more cleanly and logically. (A = v2)"
+    },
+    {
+      "topic": "Premier League",
+      "index": 4,
+      "issues": [
+        "Ambiguous alias: Man Utd",
+        "Ambiguous alias: Man City",
+        "Ambiguous alias: Leicester"
+      ],
+      "before": {
+        "id": "798705e4-e60a-420c-a5db-7c52c2c528d5",
+        "topic": "Premier League",
+        "type": "rare_air",
+        "prompt": "Name a club that has won the Premier League",
+        "validAnswers": [
+          {
+            "canonicalName": "Manchester United",
+            "aliases": [
+              "Man Utd",
+              "Man United"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Manchester_United"
+          },
+          {
+            "canonicalName": "Manchester City",
+            "aliases": [
+              "Man City"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Manchester_City"
+          },
+          {
+            "canonicalName": "Chelsea",
+            "aliases": [
+              "Chelsea FC"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chelsea"
+          },
+          {
+            "canonicalName": "Arsenal",
+            "aliases": [
+              "Arsenal FC"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Arsenal"
+          },
+          {
+            "canonicalName": "Liverpool",
+            "aliases": [
+              "Liverpool FC"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Liverpool"
+          },
+          {
+            "canonicalName": "Leicester City",
+            "aliases": [
+              "Leicester"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Leicester_City"
+          },
+          {
+            "canonicalName": "Blackburn Rovers",
+            "aliases": [
+              "Blackburn"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Blackburn_Rovers"
+          },
+          {
+            "canonicalName": "Man Utd",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Man_Utd"
+          },
+          {
+            "canonicalName": "Man City",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Man_City"
+          },
+          {
+            "canonicalName": "Leicester",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Leicester"
+          }
+        ]
+      },
+      "after": {
+        "id": "90df7e21-7339-4985-8173-37dfa3fe0e8b",
+        "topic": "Premier League",
+        "type": "rare_air",
+        "prompt": "Name a professional football club",
+        "validAnswers": [
+          {
+            "canonicalName": "Arsenal F.C.",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 208148,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Arsenal_F.C."
+          },
+          {
+            "canonicalName": "Liverpool F.C.",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 177671,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Liverpool_F.C."
+          },
+          {
+            "canonicalName": "Hull City A.F.C.",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 115430,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+          },
+          {
+            "canonicalName": "Brighton & Hove Albion F.C.",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 96334,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
+          },
+          {
+            "canonicalName": "Leeds United F.C.",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 84367,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+          },
+          {
+            "canonicalName": "Brentford F.C.",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 76463,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Brentford_F.C."
+          },
+          {
+            "canonicalName": "Celtic F.C.",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 62754,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Celtic_F.C."
+          },
+          {
+            "canonicalName": "Fulham F.C.",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 57630,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Fulham_F.C."
+          },
+          {
+            "canonicalName": "Blackburn Rovers F.C.",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 48349,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+          },
+          {
+            "canonicalName": "Blackpool F.C.",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 26402,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Blackpool_F.C."
+          },
+          {
+            "canonicalName": "Leyton Orient F.C.",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 21122,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+          },
+          {
+            "canonicalName": "Bury F.C.",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 16659,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Bury_F.C."
+          },
+          {
+            "canonicalName": "Merthyr Town F.C.",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 3885,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Merthyr_Town_F.C."
+          },
+          {
+            "canonicalName": "Darwen F.C. (1870)",
+            "aliases": [
+              "Darwen F.C."
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2449,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+          },
+          {
+            "canonicalName": "Accrington F.C.",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2013,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Accrington_F.C."
+          }
+        ]
+      },
+      "repairs": [],
+      "judge": "Side A targets specific Premier League winners directly. (A = v1)"
+    },
+    {
+      "topic": "Specialty coffee",
+      "index": 4,
+      "issues": [
+        "Ambiguous alias: City Roast",
+        "Ambiguous alias: medium dark",
+        "Ambiguous alias: light roast"
+      ],
+      "before": {
+        "id": "65c85de2-ba0b-4fdf-b15a-c437d61ffe3e",
+        "topic": "Specialty coffee",
+        "type": "rare_air",
+        "prompt": "Name a popular coffee roast profile.",
+        "validAnswers": [
+          {
+            "canonicalName": "Light Roast",
+            "aliases": [
+              "cinnamon roast"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Light_Roast"
+          },
+          {
+            "canonicalName": "Medium Roast",
+            "aliases": [
+              "city roast"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Medium_Roast"
+          },
+          {
+            "canonicalName": "Dark Roast",
+            "aliases": [
+              "full city"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Dark_Roast"
+          },
+          {
+            "canonicalName": "Blonde Roast",
+            "aliases": [
+              "very light"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Blonde_Roast"
+          },
+          {
+            "canonicalName": "French Roast",
+            "aliases": [
+              "darkest"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/French_Roast"
+          },
+          {
+            "canonicalName": "Italian Roast",
+            "aliases": [
+              "espresso roast"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Italian_Roast"
+          },
+          {
+            "canonicalName": "City Roast",
+            "aliases": [
+              "medium light"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/City_Roast"
+          },
+          {
+            "canonicalName": "Vienna Roast",
+            "aliases": [
+              "medium dark"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Vienna_Roast"
+          },
+          {
+            "canonicalName": "Full City Roast",
+            "aliases": [
+              "medium dark"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Full_City_Roast"
+          },
+          {
+            "canonicalName": "New England Roast",
+            "aliases": [
+              "light roast"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/New_England_Roast"
+          }
+        ]
+      },
+      "after": {
+        "id": "e5bbe03c-7883-4916-9d6d-a28ff2c81d03",
+        "topic": "Specialty coffee",
+        "type": "rare_air",
+        "prompt": "Name a country known for coffee production",
+        "validAnswers": [
+          {
+            "canonicalName": "Indonesia",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 212986,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Indonesia"
+          },
+          {
+            "canonicalName": "Mexico",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 195649,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Mexico"
+          },
+          {
+            "canonicalName": "Brazil",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 182501,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Brazil"
+          },
+          {
+            "canonicalName": "Ethiopia",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 126525,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Ethiopia"
+          },
+          {
+            "canonicalName": "Colombia",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 108416,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Colombia"
+          },
+          {
+            "canonicalName": "Kenya",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 86894,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Kenya"
+          },
+          {
+            "canonicalName": "Peru",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 85386,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Peru"
+          },
+          {
+            "canonicalName": "Costa Rica",
+            "aliases": [
+              "Rica"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 76938,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Costa_Rica"
+          },
+          {
+            "canonicalName": "Guatemala",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 74469,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Guatemala"
+          },
+          {
+            "canonicalName": "Honduras",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 55926,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Honduras"
+          }
+        ]
+      },
+      "repairs": [],
+      "judge": "Listing coffee-producing countries is a more accessible general-knowledge challenge than specific roast profiles. (A = v2)"
+    },
+    {
       "topic": "Mechanical keyboards",
       "index": 5,
       "issues": [
@@ -1249,202 +2969,11 @@
       },
       "repairs": [],
       "judge": "Side A features the entertaining 'Bahubali' nickname for the rocket, making it more fun than B's acronym match. (A = v1)"
-    },
-    {
-      "topic": "IPL Cricket",
-      "index": 0,
-      "issues": [
-        "No exact evidence on the cited page"
-      ],
-      "before": {
-        "id": "fa939011-806f-435b-848b-fad1b7b28a60",
-        "topic": "IPL Cricket",
-        "type": "trivia",
-        "difficulty": "warmup",
-        "question": "Which T20 cricket league was founded by the Board of Control for Cricket in India in 2007?",
-        "options": [
-          "Big Bash League",
-          "Indian Premier League",
-          "Pakistan Super League",
-          "Caribbean Premier League"
-        ],
-        "correctIndex": 1,
-        "smartFact": "The Indian Premier League (IPL) is the most-attended cricket league in the world and was founded in 2007.",
-        "evidenceSpan": "Indian Premier League (IPL) is a men's Twenty20 (T20) cricket league held annually in India.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
-        "primaryEntity": "Indian Premier League"
-      },
-      "after": {
-        "id": "11936cd2-1229-46b4-b192-96c2b56b72ef",
-        "topic": "IPL Cricket",
-        "type": "trivia",
-        "difficulty": "warmup",
-        "question": "Founded in ____, it features ten city-based franchise teams.",
-        "options": [
-          "2006",
-          "2010",
-          "2003",
-          "2007"
-        ],
-        "correctIndex": 3,
-        "smartFact": "Founded in 2007, it features ten city-based franchise teams.",
-        "evidenceSpan": "Founded in 2007, it features ten city-based franchise teams.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
-        "primaryEntity": "Indian Premier League"
-      },
-      "repairs": [],
-      "judge": "Side B asks a more engaging trivia question about the league's foundation with better-paced options. (A = v2)"
-    },
-    {
-      "topic": "System Design",
-      "index": 0,
-      "issues": [
-        "No exact evidence on the cited page"
-      ],
-      "before": {
-        "id": "e805fe12-86f8-400b-bad3-ab3ac2f68ae8",
-        "topic": "System Design",
-        "type": "trivia",
-        "difficulty": "warmup",
-        "question": "What does a load balancer primarily help distribute across multiple servers?",
-        "options": [
-          "Network traffic",
-          "Physical hardware",
-          "Source code",
-          "Database backups"
-        ],
-        "correctIndex": 0,
-        "smartFact": "Load balancing improves responsiveness and availability by spreading the workload across multiple computing resources.",
-        "evidenceSpan": "distributes workloads across multiple computing resources",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
-        "primaryEntity": "Load balancer"
-      },
-      "after": {
-        "id": "8ed9d43f-c3ba-46a6-a6da-89d0a554c88f",
-        "topic": "System Design",
-        "type": "trivia",
-        "difficulty": "warmup",
-        "question": "What field of computer science studies distributed systems?",
-        "options": [
-          "Network protocols",
-          "Distributed computing",
-          "Database design",
-          "Software analysis"
-        ],
-        "correctIndex": 1,
-        "smartFact": "Distributed computing helps connect multiple computers to work on complex problems together.",
-        "evidenceSpan": "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Distributed_computing",
-        "primaryEntity": "Distributed computing"
-      },
-      "repairs": [],
-      "judge": "Both are accurate, but A covers a more direct trivia definition related to the source text. (A = v2)"
-    },
-    {
-      "topic": "IPL Cricket",
-      "index": 3,
-      "issues": [
-        "No exact evidence on the cited page"
-      ],
-      "before": {
-        "id": "0afc9de0-c4e0-4a64-baae-516726669705",
-        "topic": "IPL Cricket",
-        "type": "trivia",
-        "difficulty": "enthusiast",
-        "question": "Which team holds the record for winning the most IPL titles as of 2024?",
-        "options": [
-          "Royal Challengers Bengaluru",
-          "Kolkata Knight Riders",
-          "Chennai Super Kings and Mumbai Indians",
-          "Sunrisers Hyderabad"
-        ],
-        "correctIndex": 2,
-        "smartFact": "Both Chennai Super Kings and Mumbai Indians have won five IPL titles each.",
-        "evidenceSpan": "Mumbai Indians and Chennai Super Kings have won five titles each.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
-        "primaryEntity": "Mumbai Indians"
-      },
-      "after": {
-        "id": "3dca6c99-b57c-482b-9e64-561bcb18b814",
-        "topic": "IPL Cricket",
-        "type": "trivia",
-        "difficulty": "enthusiast",
-        "question": "Which streaming platform first broadcast the IPL live in 2010?",
-        "options": [
-          "YouTube",
-          "Disney+",
-          "Facebook",
-          "Twitch"
-        ],
-        "correctIndex": 0,
-        "smartFact": "In 2010, the Indian Premier League made sports broadcasting history by streaming live on YouTube.",
-        "evidenceSpan": "In 2010, the IPL became the first sporting event to broadcast live on YouTube.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
-        "primaryEntity": "IPL"
-      },
-      "repairs": [],
-      "judge": "Side A highlights a unique historical broadcasting trivia fact about YouTube. (A = v2)"
-    },
-    {
-      "topic": "IPL Cricket",
-      "index": 5,
-      "issues": [
-        "No exact evidence on the cited page"
-      ],
-      "before": {
-        "id": "4b693b84-63e9-4350-8e15-906150c57758",
-        "topic": "IPL Cricket",
-        "type": "trivia",
-        "difficulty": "deep_cut",
-        "question": "Who holds the record for the highest individual score in an IPL match, scoring 175 not out in 2013?",
-        "options": [
-          "Chris Gayle",
-          "Virat Kohli",
-          "AB de Villiers",
-          "Brendon McCullum"
-        ],
-        "correctIndex": 0,
-        "smartFact": "Chris Gayle achieved the highest individual score in T20 cricket history (175 not out) playing for Royal Challengers Bangalore against Pune Warriors India.",
-        "evidenceSpan": "Chris Gayle holds the record for the highest individual score (175 not out).",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League_records",
-        "primaryEntity": "Chris Gayle"
-      },
-      "after": {
-        "id": "36865c99-f18f-4491-9da7-b9738f4b762d",
-        "topic": "IPL Cricket",
-        "type": "trivia",
-        "difficulty": "deep_cut",
-        "question": "Which former captain coaches the Delhi Capitals?",
-        "options": [
-          "Rahul Dravid",
-          "Virender Sehwag",
-          "Sourav Ganguly",
-          "Sachin Tendulkar"
-        ],
-        "correctIndex": 2,
-        "smartFact": "Sourav Ganguly brings immense international experience to his coaching role with the Delhi Capitals.",
-        "evidenceSpan": "The team is captained by KL Rahul, and coached by Sourav Ganguly.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Delhi_Capitals",
-        "primaryEntity": "Delhi Capitals"
-      },
-      "repairs": [],
-      "judge": "Side A is a classic record-breaking trivia question with strong distractors. (A = v1)"
     }
   ],
   "incomplete": [
     "Football World Cups",
-    "Specialty coffee",
     "Virat Kohli",
-    "A. R. Rahman discography",
-    "Formula One",
-    "Linux history",
-    "Chess openings",
-    "Pro Kabaddi League",
-    "Telugu cinema",
-    "Premier League",
-    "World geography",
-    "Origami",
-    "India national cricket team",
     "Indian classical dance",
     "Studio Ghibli",
     "Solar System",

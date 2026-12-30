@@ -11,14 +11,16 @@ A deck can be accurate and still make a dull game. This benchmark scores those q
 3. TypeScript validates candidates before they enter the feed. Connect uses a separate shuffled board with the four intended categories removed. Repairs replace only one group, with a limit of two. Embedding separation is optional and was disabled for the recorded run.
 4. A judge sees six matched slots. Each gets an independent random A/B assignment. Pipeline labels, telemetry and validation results are withheld. The judge sees article excerpts, questions, options, answers and explanations. Its structured verdicts are mapped back to their original sides before aggregation.
 
-The batch uses the engine at [5ed20f8](https://github.com/rayanakarthikeyan/smartswipe/tree/5ed20f8). The feed received additional wording and retrieval checks after reviewing the run. Fresh runs may differ as the model, article text, traffic window and random draws change.
+The recorded comparisons span two batches. The first 18 completed pairs used Gemini 3.5 Flash-Lite and [5ed20f8](https://github.com/rayanakarthikeyan/smartswipe/tree/5ed20f8). That model reported its quota limit. The remaining interests were attempted with Gemini 3.1 Flash-Lite. Their single-shot writer used [066ba8d](https://github.com/rayanakarthikeyan/smartswipe/tree/066ba8d) or later, with the strengthened blind solver and alternate date checks at [1cf9b73](https://github.com/rayanakarthikeyan/smartswipe/tree/1cf9b73). The dashboard lets you isolate either group.
+
+Both sides and the judge always use the same model within a pair. The overall rates describe this particular mix of topics, models and code revisions. The two groups cover different interests and the later batch includes previously rejected topics. Their difference cannot isolate a model effect. Fresh runs can change with the model, article text, traffic window and random draws.
 
 ## Reading the numbers
 
 | Metric | Calculation |
 | --- | --- |
 | Constraint pass | Share of delivered cards passing their deterministic format-specific checks. See [validators](../src/lib/engine/validators.ts). |
-| Ambiguity-free | Fraction of Connect boards passing the deterministic checks that the evaluation judge also marks unambiguous, divided by all Connect boards. |
+| Ambiguity-free | Number of Connect boards passing the deterministic checks that the evaluation judge also marks unambiguous, divided by all Connect boards. |
 | Evidence | Fraction of trivia questions with both an exact excerpt on the cited retrieved page and a positive faithfulness verdict. A missing quote is a provenance failure, even if the answer is correct. |
 | Duplication | Share of cards with a repeated primary entity or token-set Jaccard similarity greater than 0.70 against an earlier card in the same deck. |
 | Fun and distractor wins | Direct wins divided by all pairs for fun, and trivia pairs for distractors. Neither side wins a tie. |
@@ -34,10 +36,13 @@ Every row represents a full pair of decks plus a judge ballot. A rejected candid
 - A Christopher Nolan board put the same tile in two groups. The normalized uniqueness check catches this before the blind solver needs to interpret the theme.
 - A search for Bollywood in the 2000s returned release schedules from other years. Several well-formed questions asked essentially the same thing. The feed now excludes list pages from that specific search, drops schedule snippets and rejects questions that refer to unseen options.
 - A busy Wikipedia search returned HTTP 200 with an API error instead of articles. The client now handles the error code and retries with backoff. A generator query fetches search results, leads and links together.
+- A model proposed swapping words across groups without showing that either new group worked. The solver now returns its full partition of all sixteen tiles. TypeScript compares the four unordered sets to the intended solution before accepting a board.
 - The blind judge sometimes prefers the baseline. Good citations establish traceability. They cannot determine whether a clue feels rewarding or whether the wrong answers are convincing.
 
 ## Reproduction and limits
 
-Run `npx tsx scripts/run-evals.ts --limit 50` with the credentials described in the [README](../README.md). A new run writes a progress snapshot after each completed pair. `--resume` reuses local checkpoints under `.cache/bench`, so use it only with matching code, topic order and model settings. A partial run exits nonzero. Save any previous report before launching a fresh run.
+Run `npx tsx scripts/run-evals.ts --limit 50` with the credentials described in the [README](../README.md). A new run writes a progress snapshot after each completed pair. A partial run exits nonzero. Save any previous report before launching a fresh run.
+
+`--resume` reuses completed rows for the active model and local checkpoints under `.cache/bench`. Use matching topic order and settings. To finish outstanding topics while retaining the other model's completed rows, use `npx tsx scripts/run-evals.ts --limit 50 --resume --include-prior-models`. This is the explicit opt-in for mixed batches. The harness never pairs a baseline with a verified deck produced by a different model.
 
 The same model family writes and judges the cards. Randomized order limits position bias, but the judge can still have stylistic preferences. The Rare Air ladder is a finite set of checked answers. Article popularity approximates familiarity and an article link alone cannot prove every claimed relationship. The four search results form a limited reference set. Human playtesting would be the next check on both fun and ambiguity.

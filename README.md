@@ -52,7 +52,9 @@ npx tsx scripts/run-evals.ts --limit 10
 npx tsx scripts/run-evals.ts --limit 50
 ```
 
-Both commands need live API access. The harness interleaves [five categories](evals/topics.json), runs a single-shot [baseline](src/lib/engine/v1Baseline.ts) and the verified pipeline on every topic, then randomizes the two sides independently for each card pair. It saves judged results to [evals/results.json](evals/results.json). The dashboard uses those results directly. Use `--resume` after interruption with the same model and code revision to reuse completed local checkpoints.
+Both commands need live API access. The harness interleaves [five categories](evals/topics.json), runs a single-shot [baseline](src/lib/engine/v1Baseline.ts) and the verified pipeline on every topic, then randomizes the two sides independently for each card pair. It saves judged results to [evals/results.json](evals/results.json). The dashboard uses those results directly. Use `--resume` after interruption with the same model and code revision to reuse completed checkpoints.
+
+The saved report includes two Gemini model groups after a quota limit. Use the dashboard filters to inspect each separately. Both sides of a given comparison use the same model. The report identifies any incomplete topics.
 
 [Evaluation notes](docs/evaluation.md) explain the denominators, failure cases and limits of the comparison.
 
