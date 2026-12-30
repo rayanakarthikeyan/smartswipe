@@ -106,7 +106,7 @@ export function client() {
     m: Meter,
     attempt = 0,
   ): Promise<T> {
-    const json = z.toJSONSchema(schema, { target: "draft-7" });
+    const json = z.toJSONSchema(schema, { target: "draft-7", io: "input" });
     delete json.$schema;
     const prompt = task + "\nData:\n" + JSON.stringify(data);
     let content: string | undefined | null;

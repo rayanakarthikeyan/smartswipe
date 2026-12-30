@@ -254,10 +254,16 @@ export async function v2Verified(
       }
     }
     for (let attempt = 0; ; attempt++) {
+      const asked = new Set(
+        current().flatMap((card) =>
+          card.type === "trivia" ? [card.evidenceSpan] : [],
+        ),
+      );
+      const available = facts.filter((f) => !asked.has(f.text));
       const choices =
-        facts.length < 6
-          ? facts
-          : facts.filter((_, i) => (i + round + attempt) % 3 === n);
+        available.length < 6 || attempt > 0
+          ? available
+          : available.filter((_, i) => (i + round) % 3 === n);
       const evidence = choices.slice(0, 12);
       try {
         const q = await ai.generate(
@@ -274,7 +280,12 @@ export async function v2Verified(
           usage,
         );
         const source = evidence[q.fact];
-        if (!source || !normalize(source.text).includes(normalize(q.answer)))
+        if (
+          !source ||
+          !(" " + normalize(source.text) + " ").includes(
+            " " + normalize(q.answer) + " ",
+          )
+        )
           throw new Error(
             "Choose a short answer copied literally from a numbered fact.",
           );
@@ -321,14 +332,14 @@ export async function v2Verified(
   async function board() {
     const usage = meter(),
       repairs: string[] = [];
-    const { card, margins } = await verifyBoard(
-      ai,
-      topic,
-      sources,
-      usage,
-      repairs,
-      exclude(),
-    );
+    const generate = () =>
+      verifyBoard(ai, topic, sources, usage, repairs, exclude());
+    let result = await generate();
+    if (duplicate(result.card, current())) {
+      repairs.push("A previous round used the same board");
+      result = await generate();
+    }
+    const { card, margins } = result;
     const checks = ["16 unique tiles", "No category leaks", "Blind solver"];
     if (margins)
       checks.push("Minimum separation " + Math.min(...margins).toFixed(3));
@@ -414,7 +425,19 @@ export async function v2Verified(
           next = await ai.generate(
             challenge,
             rareTask,
-            { ...data, avoid: exclude(), feedback: repairs },
+            {
+              ...data,
+              titles: pool.filter(
+                (t) =>
+                  !current().some(
+                    (c) =>
+                      c.type === "rare_air" &&
+                      c.validAnswers.some((a) => a.canonicalName === t),
+                  ),
+              ),
+              avoid: exclude(),
+              feedback: repairs,
+            },
             usage,
           );
         }

@@ -58,6 +58,14 @@ describe("benchmark integrity", () => {
         expect(summarize(report.rows, version)).toEqual(
           report.summary[version],
         );
+        for (const [model, comparison] of Object.entries(
+          report.byModel ?? {},
+        )) {
+          const cohort = report.rows.filter(
+            (row) => (row.model ?? report.model) === model,
+          );
+          expect(summarize(cohort, version)).toEqual(comparison[version]);
+        }
         for (const [category, comparison] of Object.entries(report.categories))
           expect(
             summarize(

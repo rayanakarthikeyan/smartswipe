@@ -3,6 +3,16 @@ import { client, meter } from "../llm/client";
 import { Card, FeedDeck, Tier } from "../schemas";
 import { wikiUrl } from "../grounding/wiki";
 import { boardIdea, runClock, split, type OnCard } from "./shared";
+import { normalize } from "../text";
+
+// Some models encode "no alias" as an empty string. Drop that sentinel at
+// the wire boundary. Retain duplicate and incorrect names for evaluation.
+export const baselineAliases = z
+  .array(z.string())
+  .max(2)
+  .transform((values) =>
+    values.map((v) => v.trim()).filter((v) => normalize(v).length > 0),
+  );
 
 const trivia = z.strictObject({
   questions: z
@@ -28,7 +38,7 @@ const rare = z.strictObject({
           .array(
             z.strictObject({
               name: z.string(),
-              aliases: z.array(z.string()).max(2),
+              aliases: baselineAliases,
               tier: Tier,
             }),
           )

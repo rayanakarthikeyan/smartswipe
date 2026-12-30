@@ -118,7 +118,13 @@ test("navigate from measured aggregates to real failure examples", async ({
   ).toBeVisible();
   await expect(page.locator(".metrics tbody tr")).toHaveCount(9);
   await screenshot(page, "evals");
-  const category = page.getByRole("combobox");
+  const models = page.getByRole("combobox", { name: "Model" });
+  if (await models.count()) {
+    await models.selectOption({ index: 1 });
+    await expect(page.locator(".metrics tbody tr")).toHaveCount(9);
+    await models.selectOption({ index: 0 });
+  }
+  const category = page.getByRole("combobox", { name: "Category" });
   await category.selectOption({ index: 1 });
   const position = page.locator(".comparison .heading-row");
   if (await position.count()) {

@@ -1,6 +1,5 @@
 import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 import { FeedDeck } from "./schemas";
-import { normalize } from "./text";
 import { modelName } from "./llm/client";
 const file = ".cache/feeds.json";
 export class Lru<T> {
@@ -20,9 +19,11 @@ export class Lru<T> {
 }
 const memory = new Lru<FeedDeck>(40);
 const key = (topic: string) =>
-  [modelName(), process.env.EMBEDDING_MODEL ?? "none", normalize(topic)].join(
-    ":",
-  );
+  [
+    modelName(),
+    process.env.EMBEDDING_MODEL ?? "none",
+    topic.normalize("NFKC").toLowerCase().trim().replace(/\s+/g, " "),
+  ].join(":");
 async function readDisk(): Promise<Record<string, unknown>> {
   try {
     return JSON.parse(await readFile(file, "utf8")) ?? {};

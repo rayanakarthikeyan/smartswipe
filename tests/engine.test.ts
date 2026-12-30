@@ -1,5 +1,7 @@
 import { beforeEach, afterEach, describe, expect, it, vi } from "vitest";
 import { quickTrivia } from "../src/lib/engine/quickTrivia";
+import { baselineAliases } from "../src/lib/engine/v1Baseline";
+import { z } from "zod";
 import { split, runClock, slots } from "../src/lib/engine/shared";
 import { aliases, verifyBoard } from "../src/lib/engine/v2Verified";
 import { normalize } from "../src/lib/text";
@@ -60,6 +62,14 @@ describe("seed packs", () => {
   });
 });
 describe("fast path and aliases", () => {
+  it("omits missing aliases without repairing baseline duplicates", () => {
+    expect(baselineAliases.parse(["", "  "])).toEqual([]);
+    expect(baselineAliases.parse([" DC ", "DC"])).toEqual(["DC", "DC"]);
+    expect(z.toJSONSchema(baselineAliases, { io: "input" })).toMatchObject({
+      type: "array",
+      maxItems: 2,
+    });
+  });
   const source = {
     url: wikiUrl("Cricket"),
     title: "Cricket",

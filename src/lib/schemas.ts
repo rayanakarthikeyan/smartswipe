@@ -6,7 +6,8 @@ export const Topic = z
   .trim()
   .min(2)
   .max(96)
-  .regex(/^[^\p{Cc}<>]+$/u);
+  .regex(/^[^\p{Cc}<>]+$/u)
+  .refine((value) => !!normalize(value));
 const text = z.string().trim().min(1).max(360);
 const name = z
   .string()

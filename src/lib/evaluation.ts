@@ -40,6 +40,7 @@ export type Summary = {
   perThousand: number;
 };
 export type Row = {
+  model?: string;
   topic: string;
   category: string;
   results: Record<Version, { counts: Counts; telemetry: Telemetry }>;
@@ -53,6 +54,7 @@ export type Report = {
   rows: Row[];
   summary: Record<Version, Summary>;
   categories: Record<string, Record<Version, Summary>>;
+  byModel?: Record<string, Record<Version, Summary>>;
   diffs: Failure[];
   incomplete: string[];
 };
@@ -178,6 +180,10 @@ export function report(
       both(rows.filter((r) => r.category === c)),
     ]),
   );
+  const models = [...new Set(rows.map((r) => r.model ?? model))];
+  const byModel = Object.fromEntries(
+    models.map((m) => [m, both(rows.filter((r) => (r.model ?? model) === m))]),
+  );
   const priority = (f: Failure) =>
     Number(f.before.type === "connect") * 5 +
     f.issues.length +
@@ -191,7 +197,8 @@ export function report(
     ...ranked.filter((f) => !selected.includes(f)),
   ].slice(0, 10);
   return {
-    model,
+    model: models.join(" + "),
+    byModel,
     requested,
     createdAt: new Date().toISOString(),
     rows,

@@ -7,7 +7,13 @@ import { FeedDeck, type Card } from "../src/lib/schemas";
 import { v1Baseline } from "../src/lib/engine/v1Baseline";
 import { v2Verified } from "../src/lib/engine/v2Verified";
 import { client, modelName, meter, ProviderError } from "../src/lib/llm/client";
-import { assess, report, type Row, type Failure } from "../src/lib/evaluation";
+import {
+  assess,
+  report,
+  type Row,
+  type Failure,
+  type Report,
+} from "../src/lib/evaluation";
 import type { Source } from "../src/lib/grounding/wiki";
 config({ path: ".env.local", quiet: true });
 process.env.WAIT_FOR_QUOTA = "1";
@@ -51,7 +57,7 @@ function strip(c: Card) {
   }
 }
 type Job = { topic: string; category: string };
-type Checkpoint = { row: Row; examples: Failure[] };
+type Checkpoint = { row: Row; examples: Failure[]; ids?: string[] };
 const path = ".cache/bench/" + modelName().replace(/[^a-z0-9-]/gi, "_");
 async function load<T>(file: string): Promise<T | undefined> {
   try {
@@ -68,7 +74,6 @@ async function execute(job: Job, file: string) {
   const ai = client();
   const resumed = process.argv.includes("--resume");
   const prior = resumed ? await load<Checkpoint>(file + ".json") : null;
-  if (prior?.row.topic === job.topic) return prior;
   const baseline = async () => {
     const saved = resumed ? await load<FeedDeck>(file + ".v1.json") : null;
     if (saved?.cards[0].card.topic === job.topic) return FeedDeck.parse(saved);
@@ -97,6 +102,30 @@ async function execute(job: Job, file: string) {
   const v1 = runs[0].value;
   const { deck: v2, sources } = runs[1].value;
   if (!sources.length) throw new Error("Missing grounding");
+  // A newer partial run may have replaced only one deck on disk. Only
+  // reuse a ballot if it was cast on this exact pair of decks.
+  const ids = [v1, v2].flatMap((deck) =>
+    deck.cards.map((entry) => entry.card.id),
+  );
+  if (prior?.row.topic === job.topic) {
+    if (prior.ids && ids.every((id, i) => id === prior.ids?.[i])) return prior;
+    // Earlier snapshots stored UUIDs only on example pairs. Also require
+    // identical token counts, timings, repairs and source sets on both sides.
+    if (
+      !prior.ids &&
+      prior.examples.length &&
+      prior.examples.every(
+        (e) =>
+          v1.cards[e.index].card.id === e.before.id &&
+          v2.cards[e.index].card.id === e.after.id,
+      ) &&
+      JSON.stringify(v1.telemetry) ===
+        JSON.stringify(prior.row.results.v1_baseline.telemetry) &&
+      JSON.stringify(v2.telemetry) ===
+        JSON.stringify(prior.row.results.v2_verified.telemetry)
+    )
+      return prior;
+  }
   const isA = v1.cards.map(() => randomInt(2) === 0);
   const pairs = v1.cards.map((p, i) => {
     const first = strip(p.card),
@@ -123,6 +152,7 @@ async function execute(job: Job, file: string) {
     );
   const row: Row = {
     ...job,
+    model: modelName(),
     timestamp: new Date().toISOString(),
     judgeCost: usage.estimatedCostUsd,
     results: {
@@ -146,7 +176,7 @@ async function execute(job: Job, file: string) {
         ]
       : [],
   );
-  await save(file + ".json", { row, examples, votes, isA });
+  await save(file + ".json", { row, examples, votes, isA, ids });
   return { row, examples };
 }
 async function main() {
@@ -161,14 +191,30 @@ async function main() {
     .flat()
     .slice(0, limit);
   await mkdir(path, { recursive: true });
-  const rows: Row[] = [],
-    examples: Failure[] = [],
-    failed: string[] = [];
+  const previous = process.argv.includes("--resume")
+    ? await load<Report>("evals/results.json")
+    : undefined;
+  const includePreviousModels = process.argv.includes("--include-prior-models");
+  const rows: Row[] =
+    previous?.rows
+      .filter(
+        (r) =>
+          (includePreviousModels ||
+            (r.model ?? previous.model) === modelName()) &&
+          jobs.some(
+            (job) => job.topic === r.topic && job.category === r.category,
+          ),
+      )
+      .map((r) => ({ ...r, model: r.model ?? previous.model })) ?? [];
+  const examples: Failure[] =
+    previous?.diffs.filter((f) => rows.some((r) => r.topic === f.topic)) ?? [];
+  const failed: string[] = [];
   for (const [i, job] of jobs.entries()) {
+    if (rows.some((row) => row.topic === job.topic)) continue;
     console.log("[" + (i + 1) + "/" + limit + "]", job.topic);
     try {
       const run = await execute(job, path + "/" + i);
-      rows.push(run.row);
+      rows.push({ ...run.row, model: modelName() });
       examples.push(...run.examples);
       console.log(
         "  complete · first verified card",

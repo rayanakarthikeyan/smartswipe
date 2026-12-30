@@ -11,7 +11,7 @@ import {
   AlertTriangle,
 } from "lucide-react";
 import type { Card } from "../lib/schemas";
-import type { Report, Summary } from "../lib/evaluation";
+import { summarize, type Report, type Summary } from "../lib/evaluation";
 
 const rows: [keyof Summary, string, string, boolean?][] = [
   ["passRate", "Constraint pass rate", "%"],
@@ -150,10 +150,24 @@ function Examples({ diffs }: { diffs: Report["diffs"] }) {
 }
 export function Dashboard({ report }: { report: Report }) {
   const [filter, setFilter] = useState("");
-  const scores = report.categories[filter] ?? report.summary;
-  const count = report.rows.filter(
-    (r) => !filter || r.category === filter,
-  ).length;
+  const [model, setModel] = useState("");
+  const byModel = report.byModel ?? {};
+  const cohorts = Object.keys(byModel);
+  const subset = report.rows.filter(
+    (r) => !model || model === (r.model ?? report.model),
+  );
+  const selected = subset.filter((r) => !filter || filter === r.category);
+  const scores =
+    filter && model
+      ? {
+          v1_baseline: summarize(selected, "v1_baseline"),
+          v2_verified: summarize(selected, "v2_verified"),
+        }
+      : (report.categories[filter] ?? byModel[model] ?? report.summary);
+  const count = selected.length;
+  const diffs = report.diffs.filter((f) =>
+    selected.some((r) => r.topic === f.topic),
+  );
   const incomplete = report.rows.length < report.requested;
   return (
     <>
@@ -166,7 +180,9 @@ export function Dashboard({ report }: { report: Report }) {
           {report.rows.length}/{report.requested} topics
         </span>
         <span>{report.rows.length * 12} cards</span>
-        <span>{report.model}</span>
+        <span>
+          {cohorts.length > 1 ? cohorts.length + " model groups" : report.model}
+        </span>
         <span>{new Date(report.createdAt).toISOString().slice(0, 10)} UTC</span>
       </div>
       <section className="sheet">
@@ -177,16 +193,35 @@ export function Dashboard({ report }: { report: Report }) {
               {count} paired topics · {count * 6} cards per pipeline
             </p>
           </div>
-          <select
-            aria-label="Category"
-            value={filter}
-            onChange={(e) => setFilter(e.target.value)}
-          >
-            <option value="">All categories</option>
-            {Object.keys(report.categories).map((c) => (
-              <option key={c}>{c}</option>
-            ))}
-          </select>
+          <div className="flex max-w-full gap-2 flex-wrap">
+            {cohorts.length > 1 && (
+              <select
+                aria-label="Model"
+                value={model}
+                onChange={(e) => {
+                  setModel(e.target.value);
+                  setFilter("");
+                }}
+              >
+                <option value="">All models</option>
+                {cohorts.map((m) => (
+                  <option key={m} value={m}>
+                    {m}
+                  </option>
+                ))}
+              </select>
+            )}
+            <select
+              aria-label="Category"
+              value={filter}
+              onChange={(e) => setFilter(e.target.value)}
+            >
+              <option value="">All categories</option>
+              {Array.from(new Set(subset.map((r) => r.category))).map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </div>
         </div>
         <table className="metrics">
           <thead>
@@ -237,6 +272,13 @@ export function Dashboard({ report }: { report: Report }) {
         </table>
         <details className="notes">
           <summary>How the metrics work</summary>
+          {cohorts.length > 1 && (
+            <p>
+              Each pair uses the same model to generate both decks and judge
+              them. The groups cover different topics. Comparing their scores
+              directly would confound topic choice with model performance.
+            </p>
+          )}
           {incomplete && (
             <p>Awaiting a complete pair for {report.incomplete.join(", ")}.</p>
           )}
@@ -261,7 +303,7 @@ export function Dashboard({ report }: { report: Report }) {
           </p>
         </details>
       </section>
-      <Examples diffs={report.diffs} />
+      <Examples key={model + filter} diffs={diffs} />
     </>
   );
 }
