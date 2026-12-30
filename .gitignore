@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+coverage/
+.env*
+!.env.example
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/
+*.log
+.DS_Store
+.vercel/
+*.pem
+*.key
+*.local

@@ -1,0 +1,46 @@
+{
+  "name": "smartswipe",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "evals": "tsx scripts/run-evals.ts",
+    "prewarm": "tsx scripts/prewarm.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5",
+    "@fontsource-variable/inter": "^5",
+    "@google/genai": "^1",
+    "dotenv": "^17",
+    "lucide-react": "^0.562.0",
+    "next": "16.5.3",
+    "openai": "^6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4"
+  }
+}
