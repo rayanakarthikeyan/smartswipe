@@ -1,0 +1,582 @@
+{
+  "cards": [
+    {
+      "card": {
+        "id": "7bc2787d-8d60-48ee-97af-183084fc4d88",
+        "topic": "System Design",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "In a distributed system, where do the components run?",
+        "options": [
+          "One CPU thread",
+          "Networked computers",
+          "A single process",
+          "One memory chip"
+        ],
+        "correctIndex": 1,
+        "smartFact": "A network lets components communicate across machines.",
+        "evidenceSpan": "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Distributed_computing",
+        "primaryEntity": "Distributed computing"
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 0,
+        "timeToFirstCardMs": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Distributed_computing"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Reviewed source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "f5d8060a-4bbc-49e0-8570-b7dc8d07563d",
+        "topic": "System Design",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Data Structures",
+            "difficulty": 1,
+            "items": [
+              "Queue",
+              "Stack",
+              "Graph",
+              "Tree"
+            ],
+            "explanation": "Fundamental organizational structures used in computer science."
+          },
+          {
+            "categoryTitle": "Network Protocols",
+            "difficulty": 2,
+            "items": [
+              "HTTP",
+              "TCP",
+              "UDP",
+              "DNS"
+            ],
+            "explanation": "Standard rules for communication across a network."
+          },
+          {
+            "categoryTitle": "Scalability Terms",
+            "difficulty": 3,
+            "items": [
+              "Shard",
+              "Cache",
+              "Proxy",
+              "Replica"
+            ],
+            "explanation": "Concepts related to scaling and handling high traffic loads."
+          },
+          {
+            "categoryTitle": "Cloud Providers",
+            "difficulty": 4,
+            "items": [
+              "Azure",
+              "AWS",
+              "GCP",
+              "Heroku"
+            ],
+            "explanation": "Major platforms offering cloud computing and infrastructure services."
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 11921,
+        "timeToFirstCardMs": 11921,
+        "promptTokens": 561,
+        "completionTokens": 265,
+        "estimatedCostUsd": 0.0008308,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Systems_design",
+          "https://en.wikipedia.org/wiki/Design_system",
+          "https://en.wikipedia.org/wiki/Fluent_Design_System",
+          "https://en.wikipedia.org/wiki/Cadence_Design_Systems"
+        ]
+      },
+      "checks": [
+        "16 unique tiles",
+        "No category leaks",
+        "Blind solver",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "0669d6ff-ef00-48fc-b3e8-8015592fb8b4",
+        "topic": "System Design",
+        "type": "rare_air",
+        "prompt": "Name a database engine or data store.",
+        "validAnswers": [
+          {
+            "canonicalName": "PostgreSQL",
+            "aliases": [
+              "Postgres"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 29066,
+            "sourceUrl": "https://en.wikipedia.org/wiki/PostgreSQL"
+          },
+          {
+            "canonicalName": "Elasticsearch",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 16844,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Elasticsearch"
+          },
+          {
+            "canonicalName": "Redis",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 14509,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Redis"
+          },
+          {
+            "canonicalName": "SQLite",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 14490,
+            "sourceUrl": "https://en.wikipedia.org/wiki/SQLite"
+          },
+          {
+            "canonicalName": "MySQL",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 9550,
+            "sourceUrl": "https://en.wikipedia.org/wiki/MySQL"
+          },
+          {
+            "canonicalName": "MongoDB",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 7250,
+            "sourceUrl": "https://en.wikipedia.org/wiki/MongoDB"
+          },
+          {
+            "canonicalName": "Oracle Database",
+            "aliases": [
+              "Oracle"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 5517,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Oracle_Database"
+          },
+          {
+            "canonicalName": "MariaDB",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 4425,
+            "sourceUrl": "https://en.wikipedia.org/wiki/MariaDB"
+          },
+          {
+            "canonicalName": "Neo4j",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 2951,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Neo4j"
+          },
+          {
+            "canonicalName": "Apache Cassandra",
+            "aliases": [
+              "Cassandra"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 2362,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Apache_Cassandra"
+          },
+          {
+            "canonicalName": "CockroachDB",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2090,
+            "sourceUrl": "https://en.wikipedia.org/wiki/CockroachDB"
+          },
+          {
+            "canonicalName": "Amazon DynamoDB",
+            "aliases": [
+              "DynamoDB"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 1089,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_DynamoDB"
+          },
+          {
+            "canonicalName": "Couchbase Server",
+            "aliases": [
+              "Couchbase"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 407,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Couchbase_Server"
+          },
+          {
+            "canonicalName": "Apache HBase",
+            "aliases": [
+              "HBase"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 333,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Apache_HBase"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2949,
+        "timeToFirstCardMs": 2949,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/PostgreSQL",
+          "https://en.wikipedia.org/wiki/Elasticsearch",
+          "https://en.wikipedia.org/wiki/Redis",
+          "https://en.wikipedia.org/wiki/SQLite",
+          "https://en.wikipedia.org/wiki/MySQL",
+          "https://en.wikipedia.org/wiki/MongoDB",
+          "https://en.wikipedia.org/wiki/Oracle_Database",
+          "https://en.wikipedia.org/wiki/MariaDB",
+          "https://en.wikipedia.org/wiki/Neo4j",
+          "https://en.wikipedia.org/wiki/Apache_Cassandra",
+          "https://en.wikipedia.org/wiki/CockroachDB",
+          "https://en.wikipedia.org/wiki/Amazon_DynamoDB",
+          "https://en.wikipedia.org/wiki/Couchbase_Server",
+          "https://en.wikipedia.org/wiki/Apache_HBase"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "985f0c95-1d7e-48b9-98b5-20526945569e",
+        "topic": "System Design",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "What UI framework provides standards and reusable components?",
+        "options": [
+          "theme engine",
+          "code library",
+          "style guide",
+          "design system"
+        ],
+        "correctIndex": 3,
+        "smartFact": "Design systems help teams build consistent digital products quickly.",
+        "evidenceSpan": "In user interface design, a design system is a comprehensive framework of standards, reusable components, and documentation that guides the consistent development of digital products within an organization.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Design_system",
+        "primaryEntity": "design system"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 12870,
+        "timeToFirstCardMs": 12870,
+        "promptTokens": 489,
+        "completionTokens": 90,
+        "estimatedCostUsd": 0.0003717,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Design_system"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "5e465a09-ea7d-4c4f-8ef3-006ad1333bb7",
+        "topic": "System Design",
+        "type": "rare_air",
+        "prompt": "Name a protocol used in computer networks.",
+        "validAnswers": [
+          {
+            "canonicalName": "HTTP",
+            "aliases": [
+              "Hypertext Transfer Protocol"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 156487,
+            "sourceUrl": "https://en.wikipedia.org/wiki/HTTP"
+          },
+          {
+            "canonicalName": "HTTPS",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 44696,
+            "sourceUrl": "https://en.wikipedia.org/wiki/HTTPS"
+          },
+          {
+            "canonicalName": "Transport Layer Security",
+            "aliases": [
+              "TLS"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 38588,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+          },
+          {
+            "canonicalName": "Secure Shell",
+            "aliases": [
+              "SSH"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 21506,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Secure_Shell"
+          },
+          {
+            "canonicalName": "Transmission Control Protocol",
+            "aliases": [
+              "TCP"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 19846,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+          },
+          {
+            "canonicalName": "User Datagram Protocol",
+            "aliases": [
+              "UDP"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 10790,
+            "sourceUrl": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+          },
+          {
+            "canonicalName": "Dynamic Host Configuration Protocol",
+            "aliases": [
+              "DHCP"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 10624,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+          },
+          {
+            "canonicalName": "Internet Protocol",
+            "aliases": [
+              "IP"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 9835,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Internet_Protocol"
+          },
+          {
+            "canonicalName": "File Transfer Protocol",
+            "aliases": [
+              "FTP"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 8491,
+            "sourceUrl": "https://en.wikipedia.org/wiki/File_Transfer_Protocol"
+          },
+          {
+            "canonicalName": "WebSocket",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 8002,
+            "sourceUrl": "https://en.wikipedia.org/wiki/WebSocket"
+          },
+          {
+            "canonicalName": "Internet Control Message Protocol",
+            "aliases": [
+              "ICMP"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 7673,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol"
+          },
+          {
+            "canonicalName": "Simple Mail Transfer Protocol",
+            "aliases": [
+              "SMTP"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 7395,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+          },
+          {
+            "canonicalName": "Border Gateway Protocol",
+            "aliases": [
+              "BGP"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 7249,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2896,
+        "timeToFirstCardMs": 2896,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/HTTP",
+          "https://en.wikipedia.org/wiki/HTTPS",
+          "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+          "https://en.wikipedia.org/wiki/Secure_Shell",
+          "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+          "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+          "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+          "https://en.wikipedia.org/wiki/Internet_Protocol",
+          "https://en.wikipedia.org/wiki/File_Transfer_Protocol",
+          "https://en.wikipedia.org/wiki/WebSocket",
+          "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol",
+          "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+          "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "ce0ee833-9529-4981-86b8-7d397d5e52e4",
+        "topic": "System Design",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "What company developed the Fluent Design System in 2017?",
+        "options": [
+          "Oracle",
+          "Microsoft",
+          "Apple",
+          "Google"
+        ],
+        "correctIndex": 1,
+        "smartFact": "Microsoft introduced the Fluent Design System to unify user interfaces across all devices.",
+        "evidenceSpan": "Fluent Design System is a design language developed in 2017 by Microsoft.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fluent_Design_System",
+        "primaryEntity": "Fluent Design System"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 4559,
+        "timeToFirstCardMs": 4559,
+        "promptTokens": 398,
+        "completionTokens": 97,
+        "estimatedCostUsd": 0.00036189999999999996,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Fluent_Design_System"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    }
+  ],
+  "telemetry": {
+    "pipelineVersion": "editorial",
+    "latencyMs": 12870,
+    "timeToFirstCardMs": 0,
+    "promptTokens": 1448,
+    "completionTokens": 452,
+    "estimatedCostUsd": 0.0015644,
+    "repairsTriggered": 0,
+    "rejectedCandidates": 0,
+    "groundingSources": [
+      "https://en.wikipedia.org/wiki/Distributed_computing",
+      "https://en.wikipedia.org/wiki/Systems_design",
+      "https://en.wikipedia.org/wiki/Design_system",
+      "https://en.wikipedia.org/wiki/Fluent_Design_System",
+      "https://en.wikipedia.org/wiki/Cadence_Design_Systems",
+      "https://en.wikipedia.org/wiki/PostgreSQL",
+      "https://en.wikipedia.org/wiki/Elasticsearch",
+      "https://en.wikipedia.org/wiki/Redis",
+      "https://en.wikipedia.org/wiki/SQLite",
+      "https://en.wikipedia.org/wiki/MySQL",
+      "https://en.wikipedia.org/wiki/MongoDB",
+      "https://en.wikipedia.org/wiki/Oracle_Database",
+      "https://en.wikipedia.org/wiki/MariaDB",
+      "https://en.wikipedia.org/wiki/Neo4j",
+      "https://en.wikipedia.org/wiki/Apache_Cassandra",
+      "https://en.wikipedia.org/wiki/CockroachDB",
+      "https://en.wikipedia.org/wiki/Amazon_DynamoDB",
+      "https://en.wikipedia.org/wiki/Couchbase_Server",
+      "https://en.wikipedia.org/wiki/Apache_HBase",
+      "https://en.wikipedia.org/wiki/HTTP",
+      "https://en.wikipedia.org/wiki/HTTPS",
+      "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "https://en.wikipedia.org/wiki/Secure_Shell",
+      "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+      "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+      "https://en.wikipedia.org/wiki/Internet_Protocol",
+      "https://en.wikipedia.org/wiki/File_Transfer_Protocol",
+      "https://en.wikipedia.org/wiki/WebSocket",
+      "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol",
+      "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+      "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+    ]
+  }
+}

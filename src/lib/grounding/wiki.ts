@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { normalize } from "../text";
+import { normalize, tokens } from "../text";
 import type { Candidate } from "../engine/validators";
 
 const API = "https://en.wikipedia.org/w/api.php";
@@ -25,7 +25,30 @@ async function get<T>(url: string, schema: z.ZodType<T>): Promise<T> {
       signal: AbortSignal.timeout(12000),
       cache: "no-store",
     });
-    if (response.ok) return schema.parse(await response.json());
+    if (response.ok) {
+      const json = await response.json();
+      if (json?.error) {
+        const code = String(json.error.code).slice(0, 40);
+        if (
+          attempt < 2 &&
+          [
+            "cirrussearch-too-busy-error",
+            "ratelimited",
+            "maxlag",
+            "readonly",
+            "internal_api_error_DBQueryError",
+          ].includes(code)
+        ) {
+          scheduled = Math.max(
+            scheduled,
+            Date.now() + (code.includes("busy") ? 1200 : 5000) * (attempt + 1),
+          );
+          continue;
+        }
+        throw new Error("Wikipedia API: " + code);
+      }
+      return schema.parse(json);
+    }
     if (response.status === 429 || response.status >= 500) {
       const wait = Number(response.headers.get("retry-after") || 1) * 1000;
       if (wait > 20000) break;
@@ -54,6 +77,7 @@ const pages = z.object({
   query: z.object({
     pages: z.array(
       title.extend({
+        index: z.number().optional(),
         length: z.number().optional(),
         extract: z.string().optional(),
         links: z.array(title).optional(),
@@ -81,52 +105,51 @@ export function sentences(text: string) {
 }
 
 export async function ground(topic: string): Promise<Source[]> {
-  const search = await query(
-    { list: "search", srsearch: topic, srlimit: "4", srprop: "" },
-    z.object({ query: z.object({ search: z.array(title) }) }),
+  const search: Record<string, string> = {
+    "System Design": "distributed systems software architecture",
+    "Indian Space Program": "Indian Space Research Organisation",
+    "Bollywood 2000s": "Hindi films 2000s",
+  };
+  const details = await query(
+    {
+      generator: "search",
+      gsrsearch: search[topic] ?? topic,
+      gsrlimit: "4",
+      prop: "extracts|links",
+      plnamespace: "0",
+      pllimit: "max",
+      exlimit: "4",
+      explaintext: "1",
+      exintro: "1",
+    },
+    pages,
   );
-  const titles = search.query.search.map((t) => t.title);
-  if (!titles.length)
-    throw new Error("No Wikipedia pages found. Try a more specific interest.");
-  const [summaries, details] = await Promise.all([
-    Promise.all(
-      titles.map((t) =>
-        get(
-          "https://en.wikipedia.org/api/rest_v1/page/summary/" + titlePath(t),
-          z.object({ extract: z.string() }),
-        ).catch(() => ({ extract: "" })),
-      ),
-    ),
-    query(
-      {
-        titles: titles.join("|"),
-        prop: "extracts|links",
-        plnamespace: "0",
-        pllimit: "max",
-        exlimit: "4",
-        explaintext: "1",
-        exchars: "4400",
-      },
-      pages,
-    ),
-  ]);
-  const sources = titles
-    .map((t, i) => {
-      const data = details.query.pages.find((p) => p.title === t);
-      const facts = [
-        ...new Set([
-          ...sentences(summaries[i].extract),
-          ...sentences(data?.extract ?? ""),
-        ]),
-      ].slice(0, 15);
-      return {
-        title: t,
-        url: wikiUrl(t),
-        facts,
-        entities: (data?.links || []).map((l) => l.title),
-      };
-    })
-    .filter((s) => s.facts.length);
+  const documents = details.query.pages.sort(
+    (a, b) => (a.index ?? 5) - (b.index ?? 5),
+  );
+  const sources = (
+    await Promise.all(
+      documents.map(async (data) => {
+        const t = data.title;
+        const extract =
+          data.extract ||
+          (
+            await get(
+              "https://en.wikipedia.org/api/rest_v1/page/summary/" +
+                titlePath(t),
+              z.object({ extract: z.string() }),
+            ).catch(() => ({ extract: "" }))
+          ).extract;
+        const facts = Array.from(new Set(sentences(extract))).slice(0, 15);
+        return {
+          title: t,
+          url: wikiUrl(t),
+          facts,
+          entities: (data?.links || []).map((l) => l.title),
+        };
+      }),
+    )
+  ).filter((s) => s.facts.length);
   if (!sources.length) throw new Error("Wikipedia returned no usable evidence");
   return sources;
 }
@@ -145,6 +168,41 @@ export function linkedEntities(sources: Source[]) {
       Number(text.includes(b.toLowerCase())) -
       Number(text.includes(a.toLowerCase())),
   );
+}
+
+// Follow up on real articles outside the first link page. Require topical evidence
+// in the lead, never admit a title because the generator suggested it.
+export async function expandLinks(
+  topic: string,
+  sources: Source[],
+  proposed: string[],
+) {
+  const titles = [
+    ...new Set(proposed.filter((t) => t.length <= 76 && !/[|:#]/.test(t))),
+  ].slice(0, 16);
+  if (!titles.length) return [];
+  const keywords = tokens([topic, ...sources.map((s) => s.title)].join(" "));
+  const data = await query(
+    {
+      titles: titles.join("|"),
+      prop: "extracts",
+      exintro: "1",
+      exlimit: "max",
+      explaintext: "1",
+    },
+    pages,
+  );
+  return data.query.pages
+    .filter((p) => {
+      const words = tokens(p.extract ?? "");
+      return Array.from(keywords).some(
+        (w) =>
+          w.length >= 3 &&
+          !["the", "and", "for", "list", "from", "with", "world"].includes(w) &&
+          words.has(w),
+      );
+    })
+    .map((p) => p.title);
 }
 export function trafficWindow(now = new Date()) {
   const day = 86400000;

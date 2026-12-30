@@ -1,0 +1,554 @@
+{
+  "cards": [
+    {
+      "card": {
+        "id": "6b0b9dcf-5ccf-41e7-aa4b-0f06cba78ac5",
+        "topic": "Indian Space Program",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which city is home to ISRO’s headquarters?",
+        "options": [
+          "Chennai",
+          "Hyderabad",
+          "Bengaluru",
+          "Mumbai"
+        ],
+        "correctIndex": 2,
+        "smartFact": "India’s national space agency is based in Bengaluru, Karnataka.",
+        "evidenceSpan": "The Indian Space Research Organisation (ISRO ) is the national space agency of India, headquartered in Bengaluru, Karnataka.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/ISRO",
+        "primaryEntity": "Bengaluru"
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 1,
+        "timeToFirstCardMs": 1,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/ISRO"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Reviewed source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "f4e67aa7-c8f5-4d75-aa8a-21d669ba07b3",
+        "topic": "Indian Space Program",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Launch vehicles",
+            "difficulty": 1,
+            "items": [
+              "PSLV",
+              "GSLV",
+              "SSLV",
+              "LVM3"
+            ],
+            "explanation": "Each has carried Indian satellites into orbit."
+          },
+          {
+            "categoryTitle": "Celestial bodies",
+            "difficulty": 2,
+            "items": [
+              "Moon",
+              "Mars",
+              "Sun",
+              "Earth"
+            ],
+            "explanation": "These objects are targets or destinations of space missions."
+          },
+          {
+            "categoryTitle": "Research hubs",
+            "difficulty": 3,
+            "items": [
+              "Bengaluru",
+              "Ahmedabad",
+              "Hyderabad",
+              "Sriharikota"
+            ],
+            "explanation": "All four cities host major ISRO facilities."
+          },
+          {
+            "categoryTitle": "Flight hardware",
+            "difficulty": 4,
+            "items": [
+              "Thruster",
+              "Payload",
+              "Heat shield",
+              "Antenna"
+            ],
+            "explanation": "Each component plays a role in a spaceflight."
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 0,
+        "timeToFirstCardMs": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/ISRO",
+          "https://en.wikipedia.org/wiki/List_of_ISRO_missions"
+        ]
+      },
+      "checks": [
+        "16 unique tiles",
+        "No category leaks",
+        "Editorial grouping",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "e5502702-d7f1-4939-9956-9bda4e370e80",
+        "topic": "Indian Space Program",
+        "type": "rare_air",
+        "prompt": "Name an Indian satellite or space mission.",
+        "validAnswers": [
+          {
+            "canonicalName": "Chandrayaan-3",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 7725,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+          },
+          {
+            "canonicalName": "Mars Orbiter Mission",
+            "aliases": [
+              "Mangalyaan",
+              "MOM"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 4551,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+          },
+          {
+            "canonicalName": "Chandrayaan-2",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 2406,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chandrayaan-2"
+          },
+          {
+            "canonicalName": "Chandrayaan-1",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 1708,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chandrayaan-1"
+          },
+          {
+            "canonicalName": "Aditya-L1",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 1607,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Aditya-L1"
+          },
+          {
+            "canonicalName": "Aryabhata (satellite)",
+            "aliases": [
+              "Aryabhata"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 1390,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)"
+          },
+          {
+            "canonicalName": "RISAT-1",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 464,
+            "sourceUrl": "https://en.wikipedia.org/wiki/RISAT-1"
+          },
+          {
+            "canonicalName": "AstroSat",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 391,
+            "sourceUrl": "https://en.wikipedia.org/wiki/AstroSat"
+          },
+          {
+            "canonicalName": "Kalpana-1",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 324,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Kalpana-1"
+          },
+          {
+            "canonicalName": "Rohini (satellite)",
+            "aliases": [
+              "Rohini"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 319,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Rohini_(satellite)"
+          },
+          {
+            "canonicalName": "XPoSat",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 295,
+            "sourceUrl": "https://en.wikipedia.org/wiki/XPoSat"
+          },
+          {
+            "canonicalName": "INSAT-1A",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 81,
+            "sourceUrl": "https://en.wikipedia.org/wiki/INSAT-1A"
+          },
+          {
+            "canonicalName": "Cartosat-1",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 68,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Cartosat-1"
+          },
+          {
+            "canonicalName": "GSAT-1",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 40,
+            "sourceUrl": "https://en.wikipedia.org/wiki/GSAT-1"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 4308,
+        "timeToFirstCardMs": 4308,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Chandrayaan-3",
+          "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+          "https://en.wikipedia.org/wiki/Chandrayaan-2",
+          "https://en.wikipedia.org/wiki/Chandrayaan-1",
+          "https://en.wikipedia.org/wiki/Aditya-L1",
+          "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+          "https://en.wikipedia.org/wiki/RISAT-1",
+          "https://en.wikipedia.org/wiki/AstroSat",
+          "https://en.wikipedia.org/wiki/Kalpana-1",
+          "https://en.wikipedia.org/wiki/Rohini_(satellite)",
+          "https://en.wikipedia.org/wiki/XPoSat",
+          "https://en.wikipedia.org/wiki/INSAT-1A",
+          "https://en.wikipedia.org/wiki/Cartosat-1",
+          "https://en.wikipedia.org/wiki/GSAT-1"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "e20de866-8c38-4f21-95d7-e9dcc931f043",
+        "topic": "Indian Space Program",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which navigation system does ISRO operate alongside GAGAN?",
+        "options": [
+          "Galileo",
+          "BeiDou",
+          "GLONASS",
+          "NavIC"
+        ],
+        "correctIndex": 3,
+        "smartFact": "ISRO operates both GAGAN and NavIC for satellite navigation.",
+        "evidenceSpan": "It operates the satellite navigation systems such as GAGAN and NavIC.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/ISRO",
+        "primaryEntity": "NavIC"
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 0,
+        "timeToFirstCardMs": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/ISRO"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Reviewed source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "101a5339-cd99-4334-b0bc-53eb9835dbe6",
+        "topic": "Indian Space Program",
+        "type": "rare_air",
+        "prompt": "Name someone who has served as chair of ISRO.",
+        "validAnswers": [
+          {
+            "canonicalName": "S. Somanath",
+            "aliases": [
+              "Somanath"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 2743,
+            "sourceUrl": "https://en.wikipedia.org/wiki/S._Somanath"
+          },
+          {
+            "canonicalName": "Vikram Sarabhai",
+            "aliases": [
+              "Sarabhai"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 13079,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Vikram_Sarabhai"
+          },
+          {
+            "canonicalName": "A. S. Kiran Kumar",
+            "aliases": [
+              "Kiran Kumar"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 1026,
+            "sourceUrl": "https://en.wikipedia.org/wiki/A._S._Kiran_Kumar"
+          },
+          {
+            "canonicalName": "G. Madhavan Nair",
+            "aliases": [
+              "Madhavan Nair"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 938,
+            "sourceUrl": "https://en.wikipedia.org/wiki/G._Madhavan_Nair"
+          },
+          {
+            "canonicalName": "Satish Dhawan",
+            "aliases": [
+              "Dhawan"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 3083,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Satish_Dhawan"
+          },
+          {
+            "canonicalName": "K. Sivan",
+            "aliases": [
+              "Sivan"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 2105,
+            "sourceUrl": "https://en.wikipedia.org/wiki/K._Sivan"
+          },
+          {
+            "canonicalName": "M. G. K. Menon",
+            "aliases": [
+              "Menon",
+              "MGK Menon"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 934,
+            "sourceUrl": "https://en.wikipedia.org/wiki/M._G._K._Menon"
+          },
+          {
+            "canonicalName": "V. Narayanan",
+            "aliases": [
+              "Narayanan"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 28,
+            "sourceUrl": "https://en.wikipedia.org/wiki/V._Narayanan"
+          },
+          {
+            "canonicalName": "U. R. Rao",
+            "aliases": [
+              "Rao",
+              "UR Rao"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": null,
+            "sourceUrl": "https://en.wikipedia.org/wiki/U._R._Rao"
+          },
+          {
+            "canonicalName": "K. Kasturirangan",
+            "aliases": [
+              "Kasturirangan"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 110,
+            "sourceUrl": "https://en.wikipedia.org/wiki/K._Kasturirangan"
+          },
+          {
+            "canonicalName": "K. Radhakrishnan",
+            "aliases": [
+              "Radhakrishnan"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 175,
+            "sourceUrl": "https://en.wikipedia.org/wiki/K._Radhakrishnan"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2739,
+        "timeToFirstCardMs": 2739,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/S._Somanath",
+          "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+          "https://en.wikipedia.org/wiki/A._S._Kiran_Kumar",
+          "https://en.wikipedia.org/wiki/G._Madhavan_Nair",
+          "https://en.wikipedia.org/wiki/Satish_Dhawan",
+          "https://en.wikipedia.org/wiki/K._Sivan",
+          "https://en.wikipedia.org/wiki/M._G._K._Menon",
+          "https://en.wikipedia.org/wiki/V._Narayanan",
+          "https://en.wikipedia.org/wiki/U._R._Rao",
+          "https://en.wikipedia.org/wiki/K._Kasturirangan",
+          "https://en.wikipedia.org/wiki/K._Radhakrishnan"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "Article length fallback",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "85faa936-c350-4665-85c9-9771cee824ed",
+        "topic": "Indian Space Program",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which position also serves as chief executive of the Department of Space?",
+        "options": [
+          "ISRO chairman",
+          "Prime minister",
+          "President",
+          "Chief scientist"
+        ],
+        "correctIndex": 0,
+        "smartFact": "The head of ISRO has a second role running the Department of Space.",
+        "evidenceSpan": "It serves as the principal research and development arm of the Department of Space (DoS), overseen by the Prime Minister of India, with the Chairman of ISRO also working as the chief executive of the DoS.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/ISRO",
+        "primaryEntity": "Department of Space"
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 0,
+        "timeToFirstCardMs": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/ISRO"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Reviewed source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    }
+  ],
+  "telemetry": {
+    "pipelineVersion": "editorial",
+    "latencyMs": 4308,
+    "timeToFirstCardMs": 0,
+    "promptTokens": 0,
+    "completionTokens": 0,
+    "estimatedCostUsd": 0,
+    "repairsTriggered": 0,
+    "rejectedCandidates": 0,
+    "groundingSources": [
+      "https://en.wikipedia.org/wiki/ISRO",
+      "https://en.wikipedia.org/wiki/List_of_ISRO_missions",
+      "https://en.wikipedia.org/wiki/Chandrayaan-3",
+      "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+      "https://en.wikipedia.org/wiki/Chandrayaan-2",
+      "https://en.wikipedia.org/wiki/Chandrayaan-1",
+      "https://en.wikipedia.org/wiki/Aditya-L1",
+      "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+      "https://en.wikipedia.org/wiki/RISAT-1",
+      "https://en.wikipedia.org/wiki/AstroSat",
+      "https://en.wikipedia.org/wiki/Kalpana-1",
+      "https://en.wikipedia.org/wiki/Rohini_(satellite)",
+      "https://en.wikipedia.org/wiki/XPoSat",
+      "https://en.wikipedia.org/wiki/INSAT-1A",
+      "https://en.wikipedia.org/wiki/Cartosat-1",
+      "https://en.wikipedia.org/wiki/GSAT-1",
+      "https://en.wikipedia.org/wiki/S._Somanath",
+      "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+      "https://en.wikipedia.org/wiki/A._S._Kiran_Kumar",
+      "https://en.wikipedia.org/wiki/G._Madhavan_Nair",
+      "https://en.wikipedia.org/wiki/Satish_Dhawan",
+      "https://en.wikipedia.org/wiki/K._Sivan",
+      "https://en.wikipedia.org/wiki/M._G._K._Menon",
+      "https://en.wikipedia.org/wiki/V._Narayanan",
+      "https://en.wikipedia.org/wiki/U._R._Rao",
+      "https://en.wikipedia.org/wiki/K._Kasturirangan",
+      "https://en.wikipedia.org/wiki/K._Radhakrishnan"
+    ]
+  }
+}

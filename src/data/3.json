@@ -1,0 +1,613 @@
+{
+  "cards": [
+    {
+      "card": {
+        "id": "61711cee-d302-4526-932c-be672edc6e5b",
+        "topic": "Football World Cups",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which country won the inaugural FIFA World Cup in 1930?",
+        "options": [
+          "Uruguay",
+          "Argentina",
+          "Italy",
+          "Brazil"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Uruguay also hosted the first-ever tournament in 1930 and defeated Argentina in the final.",
+        "evidenceSpan": "The inaugural winners in 1930 were Uruguay; the current champions are Spain.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics",
+        "primaryEntity": "Uruguay"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 3902,
+        "timeToFirstCardMs": 3902,
+        "promptTokens": 508,
+        "completionTokens": 108,
+        "estimatedCostUsd": 0.00042239999999999997,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "f58e65c0-a02b-43b5-8b00-a62c05fad658",
+        "topic": "Football World Cups",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Host nations",
+            "difficulty": 1,
+            "items": [
+              "Brazil",
+              "Qatar",
+              "Germany",
+              "France"
+            ],
+            "explanation": "These countries have each hosted a men’s World Cup."
+          },
+          {
+            "categoryTitle": "Player positions",
+            "difficulty": 2,
+            "items": [
+              "Striker",
+              "Goalkeeper",
+              "Winger",
+              "Centre-back"
+            ],
+            "explanation": "Four jobs on the pitch."
+          },
+          {
+            "categoryTitle": "Tournament stages",
+            "difficulty": 3,
+            "items": [
+              "Group",
+              "Last sixteen",
+              "Quarterfinal",
+              "Final"
+            ],
+            "explanation": "Match rounds on the path to the trophy."
+          },
+          {
+            "categoryTitle": "Set pieces",
+            "difficulty": 4,
+            "items": [
+              "Corner",
+              "Penalty",
+              "Free kick",
+              "Throw-in"
+            ],
+            "explanation": "Ways to restart play after the whistle."
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 1,
+        "timeToFirstCardMs": 1,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+          "https://en.wikipedia.org/wiki/Association_football_positions",
+          "https://en.wikipedia.org/wiki/Set_piece_(football)"
+        ]
+      },
+      "checks": [
+        "16 unique tiles",
+        "No category leaks",
+        "Editorial grouping",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "f1a8c623-2a70-4682-91c2-d780b92bc4c5",
+        "topic": "Football World Cups",
+        "type": "rare_air",
+        "prompt": "Name a year that hosted a men’s World Cup final before 2000.",
+        "validAnswers": [
+          {
+            "canonicalName": "1998 FIFA World Cup final",
+            "aliases": [
+              "1998"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 8559,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1966 FIFA World Cup final",
+            "aliases": [
+              "1966"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 7901,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1994 FIFA World Cup final",
+            "aliases": [
+              "1994"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 6413,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1990 FIFA World Cup final",
+            "aliases": [
+              "1990"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 4676,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1986 FIFA World Cup final",
+            "aliases": [
+              "1986"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 3688,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1982 FIFA World Cup final",
+            "aliases": [
+              "1982"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 3581,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1978 FIFA World Cup final",
+            "aliases": [
+              "1978"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 3368,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1974 FIFA World Cup final",
+            "aliases": [
+              "1974"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 3353,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1970 FIFA World Cup final",
+            "aliases": [
+              "1970"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 3029,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1954 FIFA World Cup final",
+            "aliases": [
+              "1954"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 2838,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1958 FIFA World Cup final",
+            "aliases": [
+              "1958"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2826,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1930 FIFA World Cup final",
+            "aliases": [
+              "1930"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2628,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1962 FIFA World Cup final",
+            "aliases": [
+              "1962"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2039,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1934 FIFA World Cup final",
+            "aliases": [
+              "1934"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 1589,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_final"
+          },
+          {
+            "canonicalName": "1938 FIFA World Cup final",
+            "aliases": [
+              "1938"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 1237,
+            "sourceUrl": "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_final"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2133,
+        "timeToFirstCardMs": 2133,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_final",
+          "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_final"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "4321dafc-e4d8-4a1f-98ae-35593c3ddb3a",
+        "topic": "Football World Cups",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which nation is the most successful in the FIFA World Cup with five titles?",
+        "options": [
+          "Argentina",
+          "Germany",
+          "Brazil",
+          "Italy"
+        ],
+        "correctIndex": 2,
+        "smartFact": "Brazil is the most successful nation in FIFA World Cup history, having won the prestigious tournament on five separate occasions.",
+        "evidenceSpan": "The most successful nation is Brazil, which has won the cup on five occasions.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics",
+        "primaryEntity": "Brazil"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 3828,
+        "timeToFirstCardMs": 3828,
+        "promptTokens": 476,
+        "completionTokens": 103,
+        "estimatedCostUsd": 0.00040029999999999997,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "4b72a85f-b16c-44be-b614-ed78abdaca2b",
+        "topic": "Football World Cups",
+        "type": "rare_air",
+        "prompt": "Name a team that reached a men’s World Cup final by 2022.",
+        "validAnswers": [
+          {
+            "canonicalName": "England national football team",
+            "aliases": [
+              "England"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 70079,
+            "sourceUrl": "https://en.wikipedia.org/wiki/England_national_football_team"
+          },
+          {
+            "canonicalName": "Spain national football team",
+            "aliases": [
+              "Spain"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 61653,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Spain_national_football_team"
+          },
+          {
+            "canonicalName": "Brazil national football team",
+            "aliases": [
+              "Brazil"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 56566,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Brazil_national_football_team"
+          },
+          {
+            "canonicalName": "Argentina national football team",
+            "aliases": [
+              "Argentina"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 52911,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Argentina_national_football_team"
+          },
+          {
+            "canonicalName": "Germany national football team",
+            "aliases": [
+              "Germany"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 48253,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Germany_national_football_team"
+          },
+          {
+            "canonicalName": "France national football team",
+            "aliases": [
+              "France"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 47976,
+            "sourceUrl": "https://en.wikipedia.org/wiki/France_national_football_team"
+          },
+          {
+            "canonicalName": "Italy national football team",
+            "aliases": [
+              "Italy"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 44662,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Italy_national_football_team"
+          },
+          {
+            "canonicalName": "Netherlands national football team",
+            "aliases": [
+              "Netherlands"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 32842,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+          },
+          {
+            "canonicalName": "Croatia national football team",
+            "aliases": [
+              "Croatia"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 19965,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Croatia_national_football_team"
+          },
+          {
+            "canonicalName": "Uruguay national football team",
+            "aliases": [
+              "Uruguay"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 18752,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Uruguay_national_football_team"
+          },
+          {
+            "canonicalName": "Hungary national football team",
+            "aliases": [
+              "Hungary"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 13326,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Hungary_national_football_team"
+          },
+          {
+            "canonicalName": "Czechoslovakia national football team",
+            "aliases": [
+              "Czechoslovakia"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 3789,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Czechoslovakia_national_football_team"
+          },
+          {
+            "canonicalName": "Sweden national football team",
+            "aliases": [
+              "Sweden"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 310,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Sweden_national_football_team"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 3457,
+        "timeToFirstCardMs": 3457,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/England_national_football_team",
+          "https://en.wikipedia.org/wiki/Spain_national_football_team",
+          "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+          "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+          "https://en.wikipedia.org/wiki/Germany_national_football_team",
+          "https://en.wikipedia.org/wiki/France_national_football_team",
+          "https://en.wikipedia.org/wiki/Italy_national_football_team",
+          "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+          "https://en.wikipedia.org/wiki/Croatia_national_football_team",
+          "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+          "https://en.wikipedia.org/wiki/Hungary_national_football_team",
+          "https://en.wikipedia.org/wiki/Czechoslovakia_national_football_team",
+          "https://en.wikipedia.org/wiki/Sweden_national_football_team"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "1d9f758a-b7a5-4b26-ab91-f5adf1de9d9b",
+        "topic": "Football World Cups",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which country hosted the inaugural FIFA Women's World Championship?",
+        "options": [
+          "Japan",
+          "China",
+          "Norway",
+          "Brazil"
+        ],
+        "correctIndex": 1,
+        "smartFact": "The inaugural 1991 tournament was later officially retroactively recognized as the first Women's World Cup.",
+        "evidenceSpan": "The inaugural tournament, then called the FIFA Women's World Championship, was held in China.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup",
+        "primaryEntity": "FIFA Women's World Cup"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 11712,
+        "timeToFirstCardMs": 11712,
+        "promptTokens": 438,
+        "completionTokens": 106,
+        "estimatedCostUsd": 0.0003964,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    }
+  ],
+  "telemetry": {
+    "pipelineVersion": "editorial",
+    "latencyMs": 11712,
+    "timeToFirstCardMs": 1,
+    "promptTokens": 1422,
+    "completionTokens": 317,
+    "estimatedCostUsd": 0.0012190999999999999,
+    "repairsTriggered": 0,
+    "rejectedCandidates": 0,
+    "groundingSources": [
+      "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics",
+      "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/Association_football_positions",
+      "https://en.wikipedia.org/wiki/Set_piece_(football)",
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_final",
+      "https://en.wikipedia.org/wiki/England_national_football_team",
+      "https://en.wikipedia.org/wiki/Spain_national_football_team",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+      "https://en.wikipedia.org/wiki/Germany_national_football_team",
+      "https://en.wikipedia.org/wiki/France_national_football_team",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+      "https://en.wikipedia.org/wiki/Croatia_national_football_team",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team",
+      "https://en.wikipedia.org/wiki/Czechoslovakia_national_football_team",
+      "https://en.wikipedia.org/wiki/Sweden_national_football_team",
+      "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    ]
+  }
+}

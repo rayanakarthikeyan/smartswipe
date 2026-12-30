@@ -1,0 +1,551 @@
+{
+  "cards": [
+    {
+      "card": {
+        "id": "dccd5c0e-d20d-4f1d-b8af-934605139807",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which team defeated Gujarat Titans by 5 wickets in the 2026 IPL final?",
+        "options": [
+          "Royal Challengers Bengaluru",
+          "Chennai Super Kings",
+          "Mumbai Indians",
+          "Kolkata Knight Riders"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Royal Challengers Bengaluru secured their second consecutive IPL title in 2026.",
+        "evidenceSpan": "Defending champions Royal Challengers Bengaluru defeated Gujarat Titans by 5 wickets in the final to secure their second consecutive IPL title.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+        "primaryEntity": "Royal Challengers Bengaluru"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 18095,
+        "timeToFirstCardMs": 18095,
+        "promptTokens": 505,
+        "completionTokens": 115,
+        "estimatedCostUsd": 0.000439,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/2026_Indian_Premier_League"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "facdad21-c07a-4fff-9720-186822888de7",
+        "topic": "IPL Cricket",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Franchises",
+            "difficulty": 1,
+            "items": [
+              "Super Kings",
+              "Royals",
+              "Knight Riders",
+              "Sunrisers"
+            ],
+            "explanation": "These are familiar parts of four IPL team names."
+          },
+          {
+            "categoryTitle": "Fielding positions",
+            "difficulty": 2,
+            "items": [
+              "Slip",
+              "Gully",
+              "Cover",
+              "Midwicket"
+            ],
+            "explanation": "These players stand at different angles to the batter."
+          },
+          {
+            "categoryTitle": "Dismissals",
+            "difficulty": 3,
+            "items": [
+              "Bowled",
+              "Caught",
+              "Stumped",
+              "Run out"
+            ],
+            "explanation": "Four ways a batter can lose their wicket."
+          },
+          {
+            "categoryTitle": "Home grounds",
+            "difficulty": 4,
+            "items": [
+              "Wankhede",
+              "Eden Gardens",
+              "Chepauk",
+              "Chinnaswamy"
+            ],
+            "explanation": "These venues host IPL matches in four Indian cities."
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 1,
+        "timeToFirstCardMs": 1,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Indian_Premier_League",
+          "https://en.wikipedia.org/wiki/Fielding_(cricket)",
+          "https://en.wikipedia.org/wiki/Dismissal_(cricket)"
+        ]
+      },
+      "checks": [
+        "16 unique tiles",
+        "No category leaks",
+        "Editorial grouping",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "59702c79-b737-49d8-99e6-d5cdd4a55458",
+        "topic": "IPL Cricket",
+        "type": "rare_air",
+        "prompt": "Name a team that played in the 2025 IPL.",
+        "validAnswers": [
+          {
+            "canonicalName": "Royal Challengers Bengaluru",
+            "aliases": [
+              "RCB",
+              "Bangalore",
+              "Bengaluru",
+              "Royal Challengers Bangalore"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 38762,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru"
+          },
+          {
+            "canonicalName": "Kolkata Knight Riders",
+            "aliases": [
+              "KKR",
+              "Kolkata"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 34828,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders"
+          },
+          {
+            "canonicalName": "Chennai Super Kings",
+            "aliases": [
+              "CSK",
+              "Chennai"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 28752,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chennai_Super_Kings"
+          },
+          {
+            "canonicalName": "Mumbai Indians",
+            "aliases": [
+              "MI",
+              "Mumbai"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 27074,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Mumbai_Indians"
+          },
+          {
+            "canonicalName": "Delhi Capitals",
+            "aliases": [
+              "DC",
+              "Delhi"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 24158,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Delhi_Capitals"
+          },
+          {
+            "canonicalName": "Rajasthan Royals",
+            "aliases": [
+              "RR",
+              "Rajasthan"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 23419,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Rajasthan_Royals"
+          },
+          {
+            "canonicalName": "Punjab Kings",
+            "aliases": [
+              "PBKS",
+              "Punjab"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 21344,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Punjab_Kings"
+          },
+          {
+            "canonicalName": "Sunrisers Hyderabad",
+            "aliases": [
+              "SRH",
+              "Hyderabad"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 20981,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad"
+          },
+          {
+            "canonicalName": "Lucknow Super Giants",
+            "aliases": [
+              "LSG",
+              "Lucknow"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 18797,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Lucknow_Super_Giants"
+          },
+          {
+            "canonicalName": "Gujarat Titans",
+            "aliases": [
+              "GT",
+              "Gujarat"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 14568,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Gujarat_Titans"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 3638,
+        "timeToFirstCardMs": 3638,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
+          "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders",
+          "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+          "https://en.wikipedia.org/wiki/Mumbai_Indians",
+          "https://en.wikipedia.org/wiki/Delhi_Capitals",
+          "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+          "https://en.wikipedia.org/wiki/Punjab_Kings",
+          "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
+          "https://en.wikipedia.org/wiki/Lucknow_Super_Giants",
+          "https://en.wikipedia.org/wiki/Gujarat_Titans"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "8d49a9cc-23c9-4ced-b4c8-7a4a224ed18f",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "In what year was the Indian Premier League founded?",
+        "options": [
+          "2005",
+          "2010",
+          "2008",
+          "2007"
+        ],
+        "correctIndex": 3,
+        "smartFact": "The Indian Premier League is one of the most attended cricket leagues in the world.",
+        "evidenceSpan": "Founded in 2007, it features ten city-based franchise teams.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+        "primaryEntity": "Indian Premier League"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 4302,
+        "timeToFirstCardMs": 4302,
+        "promptTokens": 511,
+        "completionTokens": 106,
+        "estimatedCostUsd": 0.0004183,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Indian_Premier_League"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "fe21baea-7c1a-48c0-8c5f-f90acd447caa",
+        "topic": "IPL Cricket",
+        "type": "rare_air",
+        "prompt": "Name a cricket player",
+        "validAnswers": [
+          {
+            "canonicalName": "Gautam Gambhir",
+            "aliases": [
+              "Gambhir"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 68994,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+          },
+          {
+            "canonicalName": "Ben Stokes",
+            "aliases": [
+              "Stokes"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 49455,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Ben_Stokes"
+          },
+          {
+            "canonicalName": "Hardik Pandya",
+            "aliases": [
+              "Pandya"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 26772,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+          },
+          {
+            "canonicalName": "Brendon McCullum",
+            "aliases": [
+              "McCullum"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 23003,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+          },
+          {
+            "canonicalName": "David Warner (cricketer)",
+            "aliases": [
+              "David Warner",
+              "Warner"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 22684,
+            "sourceUrl": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+          },
+          {
+            "canonicalName": "AB de Villiers",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 17703,
+            "sourceUrl": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+          },
+          {
+            "canonicalName": "Chris Gayle",
+            "aliases": [
+              "Gayle"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 14312,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chris_Gayle"
+          },
+          {
+            "canonicalName": "Harbhajan Singh",
+            "aliases": [
+              "Singh"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 14216,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Harbhajan_Singh"
+          },
+          {
+            "canonicalName": "Ajinkya Rahane",
+            "aliases": [
+              "Rahane"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 7186,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+          },
+          {
+            "canonicalName": "Ambati Rayudu",
+            "aliases": [
+              "Rayudu"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 5335,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Ambati_Rayudu"
+          },
+          {
+            "canonicalName": "Ashish Nehra",
+            "aliases": [
+              "Nehra"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 5022,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Ashish_Nehra"
+          },
+          {
+            "canonicalName": "Dwayne Bravo",
+            "aliases": [
+              "Bravo"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 4901,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Dwayne_Bravo"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 13929,
+        "timeToFirstCardMs": 13929,
+        "promptTokens": 1484,
+        "completionTokens": 116,
+        "estimatedCostUsd": 0.00073535,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Gautam_Gambhir",
+          "https://en.wikipedia.org/wiki/Ben_Stokes",
+          "https://en.wikipedia.org/wiki/Hardik_Pandya",
+          "https://en.wikipedia.org/wiki/Brendon_McCullum",
+          "https://en.wikipedia.org/wiki/David_Warner_(cricketer)",
+          "https://en.wikipedia.org/wiki/AB_de_Villiers",
+          "https://en.wikipedia.org/wiki/Chris_Gayle",
+          "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+          "https://en.wikipedia.org/wiki/Ajinkya_Rahane",
+          "https://en.wikipedia.org/wiki/Ambati_Rayudu",
+          "https://en.wikipedia.org/wiki/Ashish_Nehra",
+          "https://en.wikipedia.org/wiki/Dwayne_Bravo"
+        ]
+      },
+      "checks": [
+        "Linked Wikipedia entities",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "37953f03-c22e-4de4-b63a-4a98f25acb61",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Who scored the most runs in the 2026 IPL for Rajasthan Royals?",
+        "options": [
+          "Jos Buttler",
+          "Sanju Samson",
+          "Vaibhav Sooryavanshi",
+          "Yashasvi Jaiswal"
+        ],
+        "correctIndex": 2,
+        "smartFact": "Young talent dominated the tournament as he racked up 776 runs.",
+        "evidenceSpan": "Vaibhav Sooryavanshi of Rajasthan Royals scored the most runs (776) while Kagiso Rabada of Gujarat took the most wickets (29).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+        "primaryEntity": "Vaibhav Sooryavanshi"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 4079,
+        "timeToFirstCardMs": 4079,
+        "promptTokens": 484,
+        "completionTokens": 118,
+        "estimatedCostUsd": 0.00044019999999999997,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/2026_Indian_Premier_League"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    }
+  ],
+  "telemetry": {
+    "pipelineVersion": "editorial",
+    "latencyMs": 18095,
+    "timeToFirstCardMs": 1,
+    "promptTokens": 2984,
+    "completionTokens": 455,
+    "estimatedCostUsd": 0.00203285,
+    "repairsTriggered": 0,
+    "rejectedCandidates": 0,
+    "groundingSources": [
+      "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+      "https://en.wikipedia.org/wiki/Indian_Premier_League",
+      "https://en.wikipedia.org/wiki/Fielding_(cricket)",
+      "https://en.wikipedia.org/wiki/Dismissal_(cricket)",
+      "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru",
+      "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders",
+      "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+      "https://en.wikipedia.org/wiki/Mumbai_Indians",
+      "https://en.wikipedia.org/wiki/Delhi_Capitals",
+      "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+      "https://en.wikipedia.org/wiki/Punjab_Kings",
+      "https://en.wikipedia.org/wiki/Sunrisers_Hyderabad",
+      "https://en.wikipedia.org/wiki/Lucknow_Super_Giants",
+      "https://en.wikipedia.org/wiki/Gujarat_Titans",
+      "https://en.wikipedia.org/wiki/Gautam_Gambhir",
+      "https://en.wikipedia.org/wiki/Ben_Stokes",
+      "https://en.wikipedia.org/wiki/Hardik_Pandya",
+      "https://en.wikipedia.org/wiki/Brendon_McCullum",
+      "https://en.wikipedia.org/wiki/David_Warner_(cricketer)",
+      "https://en.wikipedia.org/wiki/AB_de_Villiers",
+      "https://en.wikipedia.org/wiki/Chris_Gayle",
+      "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+      "https://en.wikipedia.org/wiki/Ajinkya_Rahane",
+      "https://en.wikipedia.org/wiki/Ambati_Rayudu",
+      "https://en.wikipedia.org/wiki/Ashish_Nehra",
+      "https://en.wikipedia.org/wiki/Dwayne_Bravo"
+    ]
+  }
+}

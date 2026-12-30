@@ -1,0 +1,571 @@
+{
+  "cards": [
+    {
+      "card": {
+        "id": "8054c9b1-fd94-43db-a749-98cb7333c707",
+        "topic": "Bollywood 2000s",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which language is most closely associated with Bollywood films?",
+        "options": [
+          "Telugu",
+          "Tamil",
+          "Marathi",
+          "Hindi"
+        ],
+        "correctIndex": 3,
+        "smartFact": "Bollywood is the Hindi-language part of India’s much larger film industry.",
+        "evidenceSpan": "The industry, producing films in the Hindi language, is a part of the larger Indian cinema industry, which also includes South Indian cinema and other smaller film industries.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hindi_cinema",
+        "primaryEntity": "Hindi"
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 1,
+        "timeToFirstCardMs": 1,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Hindi_cinema"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Reviewed source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "18af13b0-3211-4865-b0a5-1ce3dc582055",
+        "topic": "Bollywood 2000s",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Iconic Actresses",
+            "difficulty": 1,
+            "items": [
+              "Kareena",
+              "Priyanka",
+              "Deepika",
+              "Katrina"
+            ],
+            "explanation": "These are famous leading stars of the decade."
+          },
+          {
+            "categoryTitle": "Hit Movies",
+            "difficulty": 2,
+            "items": [
+              "Dhoom",
+              "Krrish",
+              "Ghajini",
+              "Don"
+            ],
+            "explanation": "These are popular action blockbusters from the 2000s."
+          },
+          {
+            "categoryTitle": "Popular Genres",
+            "difficulty": 3,
+            "items": [
+              "Action",
+              "Drama",
+              "Romance",
+              "Comedy"
+            ],
+            "explanation": "These are the core filmmaking styles featured in the industry."
+          },
+          {
+            "categoryTitle": "City Settings",
+            "difficulty": 4,
+            "items": [
+              "Mumbai",
+              "Delhi",
+              "London",
+              "Sydney"
+            ],
+            "explanation": "These are major locations frequently featured in the plots."
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 10500,
+        "timeToFirstCardMs": 10500,
+        "promptTokens": 558,
+        "completionTokens": 285,
+        "estimatedCostUsd": 0.0008799,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Lists_of_Indian_films",
+          "https://en.wikipedia.org/wiki/Hindi_cinema",
+          "https://en.wikipedia.org/wiki/2000s_in_music",
+          "https://en.wikipedia.org/wiki/List_of_Hindi_film_actresses"
+        ]
+      },
+      "checks": [
+        "16 unique tiles",
+        "No category leaks",
+        "Blind solver",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "399a5145-fc38-4a8b-8cf6-93e3000dc1ac",
+        "topic": "Bollywood 2000s",
+        "type": "rare_air",
+        "prompt": "Name a lead actor from a Hindi blockbuster of the 2000s.",
+        "validAnswers": [
+          {
+            "canonicalName": "Shah Rukh Khan",
+            "aliases": [
+              "SRK",
+              "Shahrukh Khan"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 314515,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan"
+          },
+          {
+            "canonicalName": "Salman Khan",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 279581,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Salman_Khan"
+          },
+          {
+            "canonicalName": "Priyanka Chopra",
+            "aliases": [
+              "Priyanka"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 170974,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Priyanka_Chopra"
+          },
+          {
+            "canonicalName": "Amitabh Bachchan",
+            "aliases": [
+              "Big B"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 125362,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Amitabh_Bachchan"
+          },
+          {
+            "canonicalName": "Akshay Kumar",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 101626,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Akshay_Kumar"
+          },
+          {
+            "canonicalName": "Hrithik Roshan",
+            "aliases": [
+              "Hrithik"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 100892,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Hrithik_Roshan"
+          },
+          {
+            "canonicalName": "Abhishek Bachchan",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 93993,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Abhishek_Bachchan"
+          },
+          {
+            "canonicalName": "Aamir Khan",
+            "aliases": [
+              "Amir Khan"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 83020,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Aamir_Khan"
+          },
+          {
+            "canonicalName": "Rani Mukerji",
+            "aliases": [
+              "Rani Mukherjee"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 82330,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Rani_Mukerji"
+          },
+          {
+            "canonicalName": "Kajol",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 59530,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Kajol"
+          },
+          {
+            "canonicalName": "Preity Zinta",
+            "aliases": [
+              "Preity"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 50129,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Preity_Zinta"
+          },
+          {
+            "canonicalName": "Kareena Kapoor Khan",
+            "aliases": [
+              "Kareena Kapoor",
+              "Kareena"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 8035,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Kareena_Kapoor_Khan"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 3669,
+        "timeToFirstCardMs": 3669,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+          "https://en.wikipedia.org/wiki/Salman_Khan",
+          "https://en.wikipedia.org/wiki/Priyanka_Chopra",
+          "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+          "https://en.wikipedia.org/wiki/Akshay_Kumar",
+          "https://en.wikipedia.org/wiki/Hrithik_Roshan",
+          "https://en.wikipedia.org/wiki/Abhishek_Bachchan",
+          "https://en.wikipedia.org/wiki/Aamir_Khan",
+          "https://en.wikipedia.org/wiki/Rani_Mukerji",
+          "https://en.wikipedia.org/wiki/Kajol",
+          "https://en.wikipedia.org/wiki/Preity_Zinta",
+          "https://en.wikipedia.org/wiki/Kareena_Kapoor_Khan"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "ce17c8bd-f02c-4ad4-b9cc-cf7616476601",
+        "topic": "Bollywood 2000s",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which Indian city is home to the Hindi-language film industry known as Bollywood?",
+        "options": [
+          "Mumbai",
+          "Kolkata",
+          "Chennai",
+          "New Delhi"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Bollywood produces hundreds of films every year, making it one of the largest film producers in the world.",
+        "evidenceSpan": "Hindi cinema, popularly known as Bollywood, refers to India's Hindi-language film industry, based in Mumbai.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hindi_cinema",
+        "primaryEntity": "Bollywood"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 4301,
+        "timeToFirstCardMs": 4301,
+        "promptTokens": 465,
+        "completionTokens": 106,
+        "estimatedCostUsd": 0.0004045,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Hindi_cinema"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "6b6e8a67-5f49-426b-ae58-052ab522970f",
+        "topic": "Bollywood 2000s",
+        "type": "rare_air",
+        "prompt": "Name a Hindi film released between 2000 and 2009.",
+        "validAnswers": [
+          {
+            "canonicalName": "Devdas (2002 Hindi film)",
+            "aliases": [
+              "Devdas"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 36584,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)"
+          },
+          {
+            "canonicalName": "3 Idiots",
+            "aliases": [
+              "Three Idiots"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 36378,
+            "sourceUrl": "https://en.wikipedia.org/wiki/3_Idiots"
+          },
+          {
+            "canonicalName": "Om Shanti Om",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 33811,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Om_Shanti_Om"
+          },
+          {
+            "canonicalName": "Kal Ho Naa Ho",
+            "aliases": [
+              "KHNH"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 28138,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho"
+          },
+          {
+            "canonicalName": "Taare Zameen Par",
+            "aliases": [
+              "TZP"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 24866,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Taare_Zameen_Par"
+          },
+          {
+            "canonicalName": "Munna Bhai M.B.B.S.",
+            "aliases": [
+              "Munna Bhai MBBS"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 24168,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S."
+          },
+          {
+            "canonicalName": "Ghajini (2008 film)",
+            "aliases": [
+              "Ghajini"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 22721,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Ghajini_(2008_film)"
+          },
+          {
+            "canonicalName": "Lagaan",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 22421,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Lagaan"
+          },
+          {
+            "canonicalName": "Jab We Met",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 20239,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Jab_We_Met"
+          },
+          {
+            "canonicalName": "Krrish",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 15995,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Krrish"
+          },
+          {
+            "canonicalName": "Dil Chahta Hai",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 15070,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai"
+          },
+          {
+            "canonicalName": "Dhoom",
+            "aliases": [],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 14572,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Dhoom"
+          },
+          {
+            "canonicalName": "Rang De Basanti",
+            "aliases": [
+              "RDB"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 14260,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Rang_De_Basanti"
+          },
+          {
+            "canonicalName": "Chak De! India",
+            "aliases": [
+              "Chak De India"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 13138,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Chak_De!_India"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2642,
+        "timeToFirstCardMs": 2642,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+          "https://en.wikipedia.org/wiki/3_Idiots",
+          "https://en.wikipedia.org/wiki/Om_Shanti_Om",
+          "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho",
+          "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S.",
+          "https://en.wikipedia.org/wiki/Ghajini_(2008_film)",
+          "https://en.wikipedia.org/wiki/Lagaan",
+          "https://en.wikipedia.org/wiki/Jab_We_Met",
+          "https://en.wikipedia.org/wiki/Krrish",
+          "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "https://en.wikipedia.org/wiki/Dhoom",
+          "https://en.wikipedia.org/wiki/Rang_De_Basanti",
+          "https://en.wikipedia.org/wiki/Chak_De!_India"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "7d143e47-2367-4b82-9c28-02d9a56b8d1e",
+        "topic": "Bollywood 2000s",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which historic city name forms the first half of the word Bollywood?",
+        "options": [
+          "Calcutta",
+          "Bombay",
+          "Madras",
+          "Cochin"
+        ],
+        "correctIndex": 1,
+        "smartFact": "The name blends Bombay with Hollywood.",
+        "evidenceSpan": "The popular term Bollywood is a portmanteau of \"Bombay\" and \"Hollywood\".",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hindi_cinema",
+        "primaryEntity": "Bombay"
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 0,
+        "timeToFirstCardMs": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Hindi_cinema"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Reviewed source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    }
+  ],
+  "telemetry": {
+    "pipelineVersion": "editorial",
+    "latencyMs": 10500,
+    "timeToFirstCardMs": 0,
+    "promptTokens": 1023,
+    "completionTokens": 391,
+    "estimatedCostUsd": 0.0012844,
+    "repairsTriggered": 0,
+    "rejectedCandidates": 0,
+    "groundingSources": [
+      "https://en.wikipedia.org/wiki/Hindi_cinema",
+      "https://en.wikipedia.org/wiki/Lists_of_Indian_films",
+      "https://en.wikipedia.org/wiki/2000s_in_music",
+      "https://en.wikipedia.org/wiki/List_of_Hindi_film_actresses",
+      "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+      "https://en.wikipedia.org/wiki/Salman_Khan",
+      "https://en.wikipedia.org/wiki/Priyanka_Chopra",
+      "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+      "https://en.wikipedia.org/wiki/Akshay_Kumar",
+      "https://en.wikipedia.org/wiki/Hrithik_Roshan",
+      "https://en.wikipedia.org/wiki/Abhishek_Bachchan",
+      "https://en.wikipedia.org/wiki/Aamir_Khan",
+      "https://en.wikipedia.org/wiki/Rani_Mukerji",
+      "https://en.wikipedia.org/wiki/Kajol",
+      "https://en.wikipedia.org/wiki/Preity_Zinta",
+      "https://en.wikipedia.org/wiki/Kareena_Kapoor_Khan",
+      "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+      "https://en.wikipedia.org/wiki/3_Idiots",
+      "https://en.wikipedia.org/wiki/Om_Shanti_Om",
+      "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho",
+      "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+      "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S.",
+      "https://en.wikipedia.org/wiki/Ghajini_(2008_film)",
+      "https://en.wikipedia.org/wiki/Lagaan",
+      "https://en.wikipedia.org/wiki/Jab_We_Met",
+      "https://en.wikipedia.org/wiki/Krrish",
+      "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+      "https://en.wikipedia.org/wiki/Dhoom",
+      "https://en.wikipedia.org/wiki/Rang_De_Basanti",
+      "https://en.wikipedia.org/wiki/Chak_De!_India"
+    ]
+  }
+}

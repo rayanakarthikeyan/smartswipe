@@ -1,0 +1,585 @@
+{
+  "cards": [
+    {
+      "card": {
+        "id": "abd7ba90-5167-42d5-8234-216e512b888f",
+        "topic": "Christopher Nolan",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which trilogy cemented his high-profile director status from 2005 to 2012?",
+        "options": [
+          "The Matrix",
+          "The Bourne",
+          "The Indiana",
+          "The Dark Knight"
+        ],
+        "correctIndex": 3,
+        "smartFact": "Nolan's Dark Knight trilogy redefined modern superhero cinema with its gritty realism.",
+        "evidenceSpan": "He became a high-profile director with The Dark Knight trilogy (2005–2012) and found further success with The Prestige (2006), Inception (2010), Interstellar (2014) and Dunkirk (2017).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+        "primaryEntity": "The Dark Knight trilogy"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 10739,
+        "timeToFirstCardMs": 10739,
+        "promptTokens": 1754,
+        "completionTokens": 302,
+        "estimatedCostUsd": 0.0012812000000000001,
+        "repairsTriggered": 2,
+        "rejectedCandidates": 2,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Christopher_Nolan"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": [
+        "Duplicate entity or excessive overlap. Choose an unrelated angle.",
+        "Duplicate entity or excessive overlap. Choose an unrelated angle."
+      ]
+    },
+    {
+      "card": {
+        "id": "30ac39db-48e1-452e-8cd4-35c42d705773",
+        "topic": "Christopher Nolan",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Film titles",
+            "difficulty": 1,
+            "items": [
+              "Tenet",
+              "Memento",
+              "Following",
+              "Dunkirk"
+            ],
+            "explanation": "Each is a feature directed by Christopher Nolan."
+          },
+          {
+            "categoryTitle": "Leading actors",
+            "difficulty": 2,
+            "items": [
+              "Guy Pearce",
+              "Cillian Murphy",
+              "Al Pacino",
+              "John D. Washington"
+            ],
+            "explanation": "Each played a leading role in a Nolan movie."
+          },
+          {
+            "categoryTitle": "Production roles",
+            "difficulty": 3,
+            "items": [
+              "Editor",
+              "Composer",
+              "Producer",
+              "Costumer"
+            ],
+            "explanation": "Each is a distinct film crew position."
+          },
+          {
+            "categoryTitle": "Story motifs",
+            "difficulty": 4,
+            "items": [
+              "Time travel",
+              "Dreams",
+              "Memory",
+              "Identity"
+            ],
+            "explanation": "These themes recur in Nolan’s work."
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 0,
+        "timeToFirstCardMs": 0,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography"
+        ]
+      },
+      "checks": [
+        "16 unique tiles",
+        "No category leaks",
+        "Editorial grouping",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "41ca7609-7dab-474c-b89a-fbb5ca27427a",
+        "topic": "Christopher Nolan",
+        "type": "rare_air",
+        "prompt": "Name a performer who appeared in one of Nolan’s films.",
+        "validAnswers": [
+          {
+            "canonicalName": "Michael Caine",
+            "aliases": [
+              "Caine"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 5292370,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Caine"
+          },
+          {
+            "canonicalName": "Florence Pugh",
+            "aliases": [
+              "Pugh"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 1095904,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Florence_Pugh"
+          },
+          {
+            "canonicalName": "Robert Pattinson",
+            "aliases": [
+              "Pattinson"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 820360,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Pattinson"
+          },
+          {
+            "canonicalName": "Tom Hardy",
+            "aliases": [
+              "Hardy"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 378571,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Tom_Hardy"
+          },
+          {
+            "canonicalName": "Anne Hathaway",
+            "aliases": [
+              "Hathaway"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 376299,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Anne_Hathaway"
+          },
+          {
+            "canonicalName": "Leonardo DiCaprio",
+            "aliases": [
+              "DiCaprio"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 319153,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio"
+          },
+          {
+            "canonicalName": "Hugh Jackman",
+            "aliases": [
+              "Jackman"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 276667,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Hugh_Jackman"
+          },
+          {
+            "canonicalName": "Matt Damon",
+            "aliases": [
+              "Damon"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 267017,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Matt_Damon"
+          },
+          {
+            "canonicalName": "Emily Blunt",
+            "aliases": [
+              "Blunt"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 259483,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Emily_Blunt"
+          },
+          {
+            "canonicalName": "Gary Oldman",
+            "aliases": [
+              "Oldman"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 257341,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Gary_Oldman"
+          },
+          {
+            "canonicalName": "Heath Ledger",
+            "aliases": [
+              "Ledger"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 245617,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Heath_Ledger"
+          },
+          {
+            "canonicalName": "Christian Bale",
+            "aliases": [
+              "Bale"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 199944,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Christian_Bale"
+          },
+          {
+            "canonicalName": "Cillian Murphy",
+            "aliases": [
+              "Murphy"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 181198,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Cillian_Murphy"
+          },
+          {
+            "canonicalName": "Guy Pearce",
+            "aliases": [
+              "Pearce"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 122036,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Guy_Pearce"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2868,
+        "timeToFirstCardMs": 2868,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Michael_Caine",
+          "https://en.wikipedia.org/wiki/Florence_Pugh",
+          "https://en.wikipedia.org/wiki/Robert_Pattinson",
+          "https://en.wikipedia.org/wiki/Tom_Hardy",
+          "https://en.wikipedia.org/wiki/Anne_Hathaway",
+          "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
+          "https://en.wikipedia.org/wiki/Hugh_Jackman",
+          "https://en.wikipedia.org/wiki/Matt_Damon",
+          "https://en.wikipedia.org/wiki/Emily_Blunt",
+          "https://en.wikipedia.org/wiki/Gary_Oldman",
+          "https://en.wikipedia.org/wiki/Heath_Ledger",
+          "https://en.wikipedia.org/wiki/Christian_Bale",
+          "https://en.wikipedia.org/wiki/Cillian_Murphy",
+          "https://en.wikipedia.org/wiki/Guy_Pearce"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "d4f9db19-9b6f-4338-809b-996abb3362fa",
+        "topic": "Christopher Nolan",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which honor did Christopher Nolan receive in 2019 for his contributions to film?",
+        "options": [
+          "Companion of Honour",
+          "Commander of the British Empire",
+          "Knight Bachelor",
+          "Officer of the British Empire"
+        ],
+        "correctIndex": 1,
+        "smartFact": "He was appointed a Commander of the British Empire (CBE) in 2019 before later being knighted in 2024.",
+        "evidenceSpan": "He was also appointed a Commander of the British Empire (CBE) in 2019 and was knighted in 2024 for his contributions to film.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+        "primaryEntity": "Christopher Nolan"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 4072,
+        "timeToFirstCardMs": 4072,
+        "promptTokens": 611,
+        "completionTokens": 127,
+        "estimatedCostUsd": 0.0005007999999999999,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Christopher_Nolan"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "7726aedb-4163-4be5-a548-5a871ed971a5",
+        "topic": "Christopher Nolan",
+        "type": "rare_air",
+        "prompt": "Name a Christopher Nolan feature released through 2023.",
+        "validAnswers": [
+          {
+            "canonicalName": "Interstellar (film)",
+            "aliases": [
+              "Interstellar"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 251949,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Interstellar_(film)"
+          },
+          {
+            "canonicalName": "Oppenheimer (film)",
+            "aliases": [
+              "Oppenheimer"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 200927,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+          },
+          {
+            "canonicalName": "The Dark Knight",
+            "aliases": [
+              "Dark Knight"
+            ],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 145991,
+            "sourceUrl": "https://en.wikipedia.org/wiki/The_Dark_Knight"
+          },
+          {
+            "canonicalName": "Inception",
+            "aliases": [],
+            "rarityTier": "common",
+            "points": 10,
+            "pageviews30d": 132433,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Inception"
+          },
+          {
+            "canonicalName": "The Dark Knight Rises",
+            "aliases": [
+              "Dark Knight Rises"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 125940,
+            "sourceUrl": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises"
+          },
+          {
+            "canonicalName": "Batman Begins",
+            "aliases": [],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 98085,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Batman_Begins"
+          },
+          {
+            "canonicalName": "Dunkirk (2017 film)",
+            "aliases": [
+              "Dunkirk"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 97119,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)"
+          },
+          {
+            "canonicalName": "Memento (film)",
+            "aliases": [
+              "Memento"
+            ],
+            "rarityTier": "uncommon",
+            "points": 40,
+            "pageviews30d": 79790,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Memento_(film)"
+          },
+          {
+            "canonicalName": "Insomnia (2002 film)",
+            "aliases": [
+              "Insomnia"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 51462,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Insomnia_(2002_film)"
+          },
+          {
+            "canonicalName": "Following",
+            "aliases": [
+              "Following (film)"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 26512,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Following"
+          },
+          {
+            "canonicalName": "The Prestige (film)",
+            "aliases": [
+              "The Prestige",
+              "Prestige"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 2662,
+            "sourceUrl": "https://en.wikipedia.org/wiki/The_Prestige_(film)"
+          },
+          {
+            "canonicalName": "Tenet (film)",
+            "aliases": [
+              "Tenet"
+            ],
+            "rarityTier": "rare",
+            "points": 100,
+            "pageviews30d": 1625,
+            "sourceUrl": "https://en.wikipedia.org/wiki/Tenet_(film)"
+          }
+        ]
+      },
+      "telemetry": {
+        "pipelineVersion": "editorial",
+        "latencyMs": 2980,
+        "timeToFirstCardMs": 2980,
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "estimatedCostUsd": 0,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Interstellar_(film)",
+          "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+          "https://en.wikipedia.org/wiki/The_Dark_Knight",
+          "https://en.wikipedia.org/wiki/Inception",
+          "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises",
+          "https://en.wikipedia.org/wiki/Batman_Begins",
+          "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+          "https://en.wikipedia.org/wiki/Memento_(film)",
+          "https://en.wikipedia.org/wiki/Insomnia_(2002_film)",
+          "https://en.wikipedia.org/wiki/Following",
+          "https://en.wikipedia.org/wiki/The_Prestige_(film)",
+          "https://en.wikipedia.org/wiki/Tenet_(film)"
+        ]
+      },
+      "checks": [
+        "Wikipedia articles",
+        "Distinct aliases",
+        "30-day pageviews",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    },
+    {
+      "card": {
+        "id": "5818ffee-7e01-47eb-9f3e-9b7f9a2fbe46",
+        "topic": "Christopher Nolan",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which 2000 Christopher Nolan thriller starred Guy Pearce?",
+        "options": [
+          "Inception",
+          "Memento",
+          "Prestige",
+          "Insomnia"
+        ],
+        "correctIndex": 1,
+        "smartFact": "Memento was famously shot in reverse chronological order to put the audience in the protagonist's shoes.",
+        "evidenceSpan": "Two years later, he directed the psychological thriller Memento (2000) which starred Guy Pearce as a man suffering from anterograde amnesia searching for his wife's killer.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography",
+        "primaryEntity": "Memento"
+      },
+      "telemetry": {
+        "pipelineVersion": "v2_verified",
+        "latencyMs": 3414,
+        "timeToFirstCardMs": 3414,
+        "promptTokens": 530,
+        "completionTokens": 102,
+        "estimatedCostUsd": 0.000414,
+        "repairsTriggered": 0,
+        "rejectedCandidates": 0,
+        "groundingSources": [
+          "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography"
+        ]
+      },
+      "checks": [
+        "Unique options",
+        "Balanced lengths",
+        "Hidden answer",
+        "Exact source excerpt",
+        "Deck deduplication"
+      ],
+      "repairs": []
+    }
+  ],
+  "telemetry": {
+    "pipelineVersion": "editorial",
+    "latencyMs": 10739,
+    "timeToFirstCardMs": 0,
+    "promptTokens": 2895,
+    "completionTokens": 531,
+    "estimatedCostUsd": 0.002196,
+    "repairsTriggered": 2,
+    "rejectedCandidates": 2,
+    "groundingSources": [
+      "https://en.wikipedia.org/wiki/Christopher_Nolan",
+      "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography",
+      "https://en.wikipedia.org/wiki/Michael_Caine",
+      "https://en.wikipedia.org/wiki/Florence_Pugh",
+      "https://en.wikipedia.org/wiki/Robert_Pattinson",
+      "https://en.wikipedia.org/wiki/Tom_Hardy",
+      "https://en.wikipedia.org/wiki/Anne_Hathaway",
+      "https://en.wikipedia.org/wiki/Leonardo_DiCaprio",
+      "https://en.wikipedia.org/wiki/Hugh_Jackman",
+      "https://en.wikipedia.org/wiki/Matt_Damon",
+      "https://en.wikipedia.org/wiki/Emily_Blunt",
+      "https://en.wikipedia.org/wiki/Gary_Oldman",
+      "https://en.wikipedia.org/wiki/Heath_Ledger",
+      "https://en.wikipedia.org/wiki/Christian_Bale",
+      "https://en.wikipedia.org/wiki/Cillian_Murphy",
+      "https://en.wikipedia.org/wiki/Guy_Pearce",
+      "https://en.wikipedia.org/wiki/Interstellar_(film)",
+      "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+      "https://en.wikipedia.org/wiki/The_Dark_Knight",
+      "https://en.wikipedia.org/wiki/Inception",
+      "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises",
+      "https://en.wikipedia.org/wiki/Batman_Begins",
+      "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+      "https://en.wikipedia.org/wiki/Memento_(film)",
+      "https://en.wikipedia.org/wiki/Insomnia_(2002_film)",
+      "https://en.wikipedia.org/wiki/Following",
+      "https://en.wikipedia.org/wiki/The_Prestige_(film)",
+      "https://en.wikipedia.org/wiki/Tenet_(film)"
+    ]
+  }
+}
