@@ -2,8 +2,17 @@ import type { Answer, ConnectCard, RareAirCard, TriviaCard } from "../schemas";
 import { normalize, tokens } from "../text";
 import { jaccard } from "./dedup";
 
+const indirect =
+  /\b(?:provided (?:options|list)|(?:above|following) (?:text|options)|this (?:list|article|extract|release schedule)|scheduled for release|according to (?:the )?(?:source|article|passage)|dataset)\b/i;
+
+export function selfContained(prompt: string) {
+  return !indirect.test(prompt);
+}
+
 export function validateTrivia(card: TriviaCard, context?: string) {
   const errors: string[] = [];
+  if (!selfContained(card.question))
+    errors.push("Question refers to unavailable material");
   const options = card.options.map(normalize);
   if (
     options.length !== 4 ||
@@ -155,6 +164,8 @@ export function calibrate(candidates: Candidate[]): Answer[] {
 }
 export function validateRare(card: RareAirCard, entities?: Set<string>) {
   const errors: string[] = [];
+  if (!selfContained(card.prompt))
+    errors.push("Challenge refers to unavailable material");
   const seen = new Map<string, number>();
   if (card.validAnswers.length < 10 || card.validAnswers.length > 20)
     errors.push("Expected 10–20 answers");

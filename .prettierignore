@@ -1,0 +1,7 @@
+.next
+.cache
+test-results
+playwright-report
+src/data
+evals/results.json
+package-lock.json

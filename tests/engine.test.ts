@@ -84,6 +84,21 @@ describe("fast path and aliases", () => {
       ),
     ).toBeUndefined();
   });
+  it("turns an implicit founding date into a standalone question", () => {
+    const card = quickTrivia(
+      "IPL Cricket",
+      {
+        ...source,
+        title: "Indian Premier League",
+        facts: ["Founded in 2007, it features ten city-based franchise teams."],
+      },
+      0,
+    );
+    expect(card?.question).toBe(
+      "In which year was the Indian Premier League founded?",
+    );
+    expect(card?.options[card.correctIndex]).toBe("2007");
+  });
   it("preserves article identities but accepts shortened titles", () => {
     expect(aliases("Memento (film)")).toContain("Memento");
     expect(aliases("Guy Pearce")).toContain("Pearce");

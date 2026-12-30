@@ -108,12 +108,12 @@ export async function ground(topic: string): Promise<Source[]> {
   const search: Record<string, string> = {
     "System Design": "distributed systems software architecture",
     "Indian Space Program": "Indian Space Research Organisation",
-    "Bollywood 2000s": "Hindi films 2000s",
+    "Bollywood 2000s": "Bollywood films 2000s -intitle:List",
   };
   const details = await query(
     {
       generator: "search",
-      gsrsearch: search[topic] ?? topic,
+      gsrsearch: Object.hasOwn(search, topic) ? search[topic] : topic,
       gsrlimit: "4",
       prop: "extracts|links",
       plnamespace: "0",

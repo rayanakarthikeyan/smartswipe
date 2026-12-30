@@ -22,7 +22,12 @@ export function quickTrivia(topic: string, source: Source, round: number) {
   const offsets =
     year + 3 > new Date().getUTCFullYear() ? [-2, -5, -9] : [-4, -1, 3];
   const options = shuffle([answer, ...offsets.map((n) => String(year + n))]);
-  const question = evidenceSpan.replace(answer, "____");
+  const question = /^founded in \d{4}, it\b/i.test(evidenceSpan)
+    ? `In which year was the ${source.title} founded?`
+    : /\(born [^)]*\d{4}\)/.test(evidenceSpan) &&
+        evidenceSpan.includes(source.title)
+      ? `In what year was ${source.title} born?`
+      : evidenceSpan.replace(answer, "____");
   const parsed = TriviaCard.safeParse({
     id: crypto.randomUUID(),
     type: "trivia",

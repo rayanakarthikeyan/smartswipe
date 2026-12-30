@@ -192,9 +192,17 @@ export async function v2Verified(
           ? c.groups.map((g) => g.categoryTitle).join(", ")
           : c.prompt,
     );
-  const facts = sources.flatMap((s) =>
-    s.facts.map((text) => ({ text, url: s.url, title: s.title })),
-  );
+  const facts = sources
+    .flatMap((s) =>
+      s.facts.map((text) => ({ text, url: s.url, title: s.title })),
+    )
+    .filter(
+      (f) =>
+        !/(?:scheduled for release|list of .{0,30}(?:upcoming|releases)|incomplete list)/i.test(
+          f.text,
+        ),
+    );
+  if (!facts.length) throw new Error("No standalone evidence found");
   const titles = linkedEntities(sources);
   const sourceUrls = sources.map((s) => s.url);
   const round = options.round ?? 0;
@@ -254,7 +262,8 @@ export async function v2Verified(
       try {
         const q = await ai.generate(
           quiz,
-          task,
+          task +
+            " Focus on a surprising detail relevant to the player's interest. Use an engaging clue and credible same-era alternatives. Do not ask about release lists, page metadata or future schedules.",
           {
             topic,
             difficulty,
@@ -379,7 +388,7 @@ export async function v2Verified(
             topic,
             type: "rare_air",
             prompt: next.prompt.replace(
-              / (?:from|in|on) (?:the )?(?:provided |given )?(?:list|dataset|data)\b/i,
+              / (?:from|in|on) (?:the )?(?:provided |given )?(?:list|dataset|data|options)\b/i,
               "",
             ),
             validAnswers,

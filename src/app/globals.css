@@ -1074,6 +1074,7 @@ svg {
     padding: 0;
     box-shadow:
       0 0 0 6px var(--bg),
+      18px 0 0 6px var(--bg),
       -10px 0 16px 4px var(--bg);
   }
   .new-topic span {

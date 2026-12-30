@@ -86,6 +86,26 @@ describe("domain boundaries", () => {
   });
 });
 describe("trivia verification", () => {
+  it("rejects prompts that rely on an unseen list or release schedule", () => {
+    expect(
+      validateTrivia({
+        ...trivia,
+        question: "When is this release schedule set?",
+      }),
+    ).toContain("Question refers to unavailable material");
+    expect(
+      validateRare({
+        ...rare,
+        prompt: "Name a team from the provided options.",
+      }),
+    ).toContain("Challenge refers to unavailable material");
+    expect(
+      validateRare({
+        ...rare,
+        prompt: "Name a team that won the championship.",
+      }),
+    ).toEqual([]);
+  });
   it("requires literal evidence on the cited page", () => {
     expect(validateTrivia(trivia, "Text. " + quote)).toEqual([]);
     expect(validateTrivia(trivia, quote.replace("2008", "2009"))).toHaveLength(
