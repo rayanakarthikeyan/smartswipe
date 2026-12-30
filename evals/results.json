@@ -1,0 +1,1478 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "requested": 50,
+  "createdAt": "2026-12-30T15:49:09.309Z",
+  "rows": [
+    {
+      "category": "Indian Sports & Cricket",
+      "topic": "IPL Cricket",
+      "timestamp": "2026-12-30T15:40:35.997Z",
+      "judgeCost": 0.0021635,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 3,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 17855,
+            "timeToFirstCardMs": 5035,
+            "promptTokens": 250,
+            "completionTokens": 1501,
+            "estimatedCostUsd": 0.0038275,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 3,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 11402,
+            "timeToFirstCardMs": 1354,
+            "promptTokens": 4700,
+            "completionTokens": 584,
+            "estimatedCostUsd": 0.00287,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2026_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/Delhi_Capitals",
+              "https://en.wikipedia.org/wiki/Women's_Premier_League_(cricket)",
+              "https://en.wikipedia.org/wiki/Gautam_Gambhir",
+              "https://en.wikipedia.org/wiki/KL_Rahul",
+              "https://en.wikipedia.org/wiki/Ben_Stokes",
+              "https://en.wikipedia.org/wiki/Jasprit_Bumrah",
+              "https://en.wikipedia.org/wiki/Kevin_Pietersen",
+              "https://en.wikipedia.org/wiki/Chris_Gayle",
+              "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+              "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+              "https://en.wikipedia.org/wiki/Andy_Flower",
+              "https://en.wikipedia.org/wiki/Ajinkya_Rahane",
+              "https://en.wikipedia.org/wiki/Ashish_Nehra",
+              "https://en.wikipedia.org/wiki/Dwayne_Bravo",
+              "https://en.wikipedia.org/wiki/India",
+              "https://en.wikipedia.org/wiki/Kolkata",
+              "https://en.wikipedia.org/wiki/Bengaluru",
+              "https://en.wikipedia.org/wiki/Delhi",
+              "https://en.wikipedia.org/wiki/Hyderabad",
+              "https://en.wikipedia.org/wiki/Chennai",
+              "https://en.wikipedia.org/wiki/Karnataka",
+              "https://en.wikipedia.org/wiki/Gujarat",
+              "https://en.wikipedia.org/wiki/Ahmedabad",
+              "https://en.wikipedia.org/wiki/Jeddah",
+              "https://en.wikipedia.org/wiki/Jaipur",
+              "https://en.wikipedia.org/wiki/Kochi"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Indian Cinema & Pop Culture",
+      "topic": "Bollywood 2000s",
+      "timestamp": "2026-12-30T15:42:12.752Z",
+      "judgeCost": 0.0021414,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 6,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 88679,
+            "timeToFirstCardMs": 6611,
+            "promptTokens": 265,
+            "completionTokens": 1613,
+            "estimatedCostUsd": 0.004112,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 0,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 13750,
+            "timeToFirstCardMs": 2472,
+            "promptTokens": 6486,
+            "completionTokens": 917,
+            "estimatedCostUsd": 0.0042383,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2027",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2026",
+              "https://en.wikipedia.org/wiki/Lists_of_Indian_films",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2028",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2006",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2007",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2010",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2005",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2004",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2001",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2011",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2015",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2008",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2009",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2018",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2016",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2003",
+              "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2014",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2015",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2013",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2010",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2014",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2012",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2011",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2006",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2007",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2009",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2004",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2005",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2000",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2002",
+              "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2001"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Global Sports & Entertainment",
+      "topic": "Christopher Nolan",
+      "timestamp": "2026-12-30T15:42:36.418Z",
+      "judgeCost": 0.0024284000000000003,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 4,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 8158,
+            "timeToFirstCardMs": 4304,
+            "promptTokens": 250,
+            "completionTokens": 1561,
+            "estimatedCostUsd": 0.0039775,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 21425,
+            "timeToFirstCardMs": 1079,
+            "promptTokens": 4270,
+            "completionTokens": 762,
+            "estimatedCostUsd": 0.003186,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Christopher_Nolan",
+              "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography",
+              "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
+              "https://en.wikipedia.org/wiki/Christopher_Nolan's_interpretation_of_the_Odyssey",
+              "https://en.wikipedia.org/wiki/Clint_Eastwood",
+              "https://en.wikipedia.org/wiki/Denis_Villeneuve",
+              "https://en.wikipedia.org/wiki/David_Fincher",
+              "https://en.wikipedia.org/wiki/Francis_Ford_Coppola",
+              "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+              "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+              "https://en.wikipedia.org/wiki/Alfonso_Cuar%C3%B3n",
+              "https://en.wikipedia.org/wiki/Brian_De_Palma",
+              "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+              "https://en.wikipedia.org/wiki/Billy_Wilder",
+              "https://en.wikipedia.org/wiki/Damien_Chazelle",
+              "https://en.wikipedia.org/wiki/Chlo%C3%A9_Zhao",
+              "https://en.wikipedia.org/wiki/Barry_Levinson",
+              "https://en.wikipedia.org/wiki/Barry_Jenkins",
+              "https://en.wikipedia.org/wiki/Andrzej_Wajda",
+              "https://en.wikipedia.org/wiki/Arrival_(film)",
+              "https://en.wikipedia.org/wiki/Barbie_(film)",
+              "https://en.wikipedia.org/wiki/2001%3A_A_Space_Odyssey",
+              "https://en.wikipedia.org/wiki/Batman_Begins",
+              "https://en.wikipedia.org/wiki/American_Beauty_(1999_film)",
+              "https://en.wikipedia.org/wiki/300_(film)",
+              "https://en.wikipedia.org/wiki/Atonement_(2007_film)",
+              "https://en.wikipedia.org/wiki/Argo_(2012_film)",
+              "https://en.wikipedia.org/wiki/12_Years_a_Slave_(film)",
+              "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(2022_film)",
+              "https://en.wikipedia.org/wiki/A_Room_with_a_View_(1985_film)",
+              "https://en.wikipedia.org/wiki/Annie_Hall",
+              "https://en.wikipedia.org/wiki/All_About_Eve",
+              "https://en.wikipedia.org/wiki/Boyhood_(2014_film)",
+              "https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_(1966_film)"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Tech, Science & GK",
+      "topic": "System Design",
+      "timestamp": "2026-12-30T15:44:48.249Z",
+      "judgeCost": 0.0021865,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 5,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 89900,
+            "timeToFirstCardMs": 2563,
+            "promptTokens": 250,
+            "completionTokens": 1463,
+            "estimatedCostUsd": 0.0037324999999999997,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 13117,
+            "timeToFirstCardMs": 3266,
+            "promptTokens": 4700,
+            "completionTokens": 909,
+            "estimatedCostUsd": 0.0036825,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Distributed_computing",
+              "https://en.wikipedia.org/wiki/Software_architecture",
+              "https://en.wikipedia.org/wiki/Systems_architecture",
+              "https://en.wikipedia.org/wiki/Distributed_Data_Management_Architecture",
+              "https://en.wikipedia.org/wiki/Object-oriented_programming",
+              "https://en.wikipedia.org/wiki/Functional_programming",
+              "https://en.wikipedia.org/wiki/Imperative_programming",
+              "https://en.wikipedia.org/wiki/Declarative_programming",
+              "https://en.wikipedia.org/wiki/Procedural_programming",
+              "https://en.wikipedia.org/wiki/Logic_programming",
+              "https://en.wikipedia.org/wiki/Structured_programming",
+              "https://en.wikipedia.org/wiki/Aspect-oriented_programming",
+              "https://en.wikipedia.org/wiki/Generic_programming",
+              "https://en.wikipedia.org/wiki/Dataflow_programming",
+              "https://en.wikipedia.org/wiki/Component-based_software_engineering",
+              "https://en.wikipedia.org/wiki/Event_driven_architecture",
+              "https://en.wikipedia.org/wiki/Ron_Rivest",
+              "https://en.wikipedia.org/wiki/Robert_G._Gallager",
+              "https://en.wikipedia.org/wiki/Nancy_Lynch",
+              "https://en.wikipedia.org/wiki/Moni_Naor",
+              "https://en.wikipedia.org/wiki/Hagit_Attiya",
+              "https://en.wikipedia.org/wiki/Maurice_Herlihy",
+              "https://en.wikipedia.org/wiki/Larry_Stockmeyer",
+              "https://en.wikipedia.org/wiki/Nir_Shavit",
+              "https://en.wikipedia.org/wiki/Shay_Kutten",
+              "https://en.wikipedia.org/wiki/G%C3%A9rard_Le_Lann",
+              "https://en.wikipedia.org/wiki/Idit_Keidar",
+              "https://en.wikipedia.org/wiki/David_Peleg_(scientist)",
+              "https://en.wikipedia.org/wiki/Roger_M._Needham"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Niche Hobbies & Long-Tail",
+      "topic": "Mechanical keyboards",
+      "timestamp": "2026-12-30T15:45:09.735Z",
+      "judgeCost": 0.0020413,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 6,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 17105,
+            "timeToFirstCardMs": 1713,
+            "promptTokens": 250,
+            "completionTokens": 1466,
+            "estimatedCostUsd": 0.0037400000000000003,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 0,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 14030,
+            "timeToFirstCardMs": 4202,
+            "promptTokens": 3630,
+            "completionTokens": 806,
+            "estimatedCostUsd": 0.003104,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Keyboard_technology",
+              "https://en.wikipedia.org/wiki/List_of_mechanical_keyboards",
+              "https://en.wikipedia.org/wiki/Computer_keyboard",
+              "https://en.wikipedia.org/wiki/Computer_mouse",
+              "https://en.wikipedia.org/wiki/Microphone",
+              "https://en.wikipedia.org/wiki/Touchscreen",
+              "https://en.wikipedia.org/wiki/Webcam",
+              "https://en.wikipedia.org/wiki/Image_scanner",
+              "https://en.wikipedia.org/wiki/Joystick",
+              "https://en.wikipedia.org/wiki/Gamepad",
+              "https://en.wikipedia.org/wiki/Trackball",
+              "https://en.wikipedia.org/wiki/Graphics_tablet",
+              "https://en.wikipedia.org/wiki/Light_pen",
+              "https://en.wikipedia.org/wiki/QWERTY",
+              "https://en.wikipedia.org/wiki/Dvorak_keyboard_layout",
+              "https://en.wikipedia.org/wiki/AZERTY",
+              "https://en.wikipedia.org/wiki/Model_M_keyboard",
+              "https://en.wikipedia.org/wiki/QWERTZ",
+              "https://en.wikipedia.org/wiki/Apple_keyboards",
+              "https://en.wikipedia.org/wiki/Space-cadet_keyboard",
+              "https://en.wikipedia.org/wiki/IBM_PC_keyboard",
+              "https://en.wikipedia.org/wiki/Model_F_keyboard",
+              "https://en.wikipedia.org/wiki/FrogPad",
+              "https://en.wikipedia.org/wiki/Maltron",
+              "https://en.wikipedia.org/wiki/Half-keyboard"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Indian Sports & Cricket",
+      "topic": "Indian Test cricket captains",
+      "timestamp": "2026-12-30T15:46:33.510Z",
+      "judgeCost": 0.0025616999999999997,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 5,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 63012,
+            "timeToFirstCardMs": 59318,
+            "promptTokens": 256,
+            "completionTokens": 1457,
+            "estimatedCostUsd": 0.003719299999999999,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 73419,
+            "timeToFirstCardMs": 1617,
+            "promptTokens": 14923,
+            "completionTokens": 1158,
+            "estimatedCostUsd": 0.007371900000000001,
+            "repairsTriggered": 3,
+            "rejectedCandidates": 3,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains",
+              "https://en.wikipedia.org/wiki/India_national_cricket_team",
+              "https://en.wikipedia.org/wiki/List_of_West_Indies_cricket_captains",
+              "https://en.wikipedia.org/wiki/Shubman_Gill",
+              "https://en.wikipedia.org/wiki/Anil_Kumble",
+              "https://en.wikipedia.org/wiki/Ajay_Jadeja",
+              "https://en.wikipedia.org/wiki/Arshdeep_Singh",
+              "https://en.wikipedia.org/wiki/Akash_Deep",
+              "https://en.wikipedia.org/wiki/Bhupinder_Singh_of_Patiala",
+              "https://en.wikipedia.org/wiki/Bishan_Singh_Bedi",
+              "https://en.wikipedia.org/wiki/C._K._Nayudu",
+              "https://en.wikipedia.org/wiki/Chetan_Sharma",
+              "https://en.wikipedia.org/wiki/B._S._Chandrasekhar",
+              "https://en.wikipedia.org/wiki/Ajay_Ratra",
+              "https://en.wikipedia.org/wiki/Amar_Singh_(cricketer)",
+              "https://en.wikipedia.org/wiki/Arshdeep_Singh_(cricketer)",
+              "https://en.wikipedia.org/wiki/Bishan_Bedi",
+              "https://en.wikipedia.org/wiki/Gautam_Gambhir",
+              "https://en.wikipedia.org/wiki/Hardik_Pandya",
+              "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+              "https://en.wikipedia.org/wiki/Gundappa_Viswanath",
+              "https://en.wikipedia.org/wiki/Dilip_Vengsarkar",
+              "https://en.wikipedia.org/wiki/Ajit_Wadekar"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Indian Cinema & Pop Culture",
+      "topic": "S. S. Rajamouli films",
+      "timestamp": "2026-12-30T15:47:26.895Z",
+      "judgeCost": 0.0023396999999999997,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 5,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 32344,
+            "timeToFirstCardMs": 2641,
+            "promptTokens": 268,
+            "completionTokens": 1557,
+            "estimatedCostUsd": 0.0039729,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 42264,
+            "timeToFirstCardMs": 971,
+            "promptTokens": 4579,
+            "completionTokens": 807,
+            "estimatedCostUsd": 0.0033911999999999996,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/S._S._Rajamouli",
+              "https://en.wikipedia.org/wiki/S._S._Rajamouli_filmography",
+              "https://en.wikipedia.org/wiki/Varanasi_(film)",
+              "https://en.wikipedia.org/wiki/Cinematic_style_of_S._S._Rajamouli",
+              "https://en.wikipedia.org/wiki/Clint_Eastwood",
+              "https://en.wikipedia.org/wiki/Christopher_Nolan",
+              "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+              "https://en.wikipedia.org/wiki/John_Huston",
+              "https://en.wikipedia.org/wiki/Alfonso_Cuar%C3%B3n",
+              "https://en.wikipedia.org/wiki/Elia_Kazan",
+              "https://en.wikipedia.org/wiki/John_Ford",
+              "https://en.wikipedia.org/wiki/Billy_Wilder",
+              "https://en.wikipedia.org/wiki/David_Lean",
+              "https://en.wikipedia.org/wiki/Federico_Fellini",
+              "https://en.wikipedia.org/wiki/John_Schlesinger",
+              "https://en.wikipedia.org/wiki/George_Stevens",
+              "https://en.wikipedia.org/wiki/Shreya_Ghoshal",
+              "https://en.wikipedia.org/wiki/A._R._Rahman",
+              "https://en.wikipedia.org/wiki/Adnan_Sami",
+              "https://en.wikipedia.org/wiki/K._J._Yesudas",
+              "https://en.wikipedia.org/wiki/Hariharan_(singer)",
+              "https://en.wikipedia.org/wiki/Bismillah_Khan",
+              "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+              "https://en.wikipedia.org/wiki/Kailash_Kher",
+              "https://en.wikipedia.org/wiki/Jasraj",
+              "https://en.wikipedia.org/wiki/Begum_Akhtar",
+              "https://en.wikipedia.org/wiki/Ajoy_Chakraborty"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Tech, Science & GK",
+      "topic": "Indian Space Program",
+      "timestamp": "2026-12-30T15:48:43.008Z",
+      "judgeCost": 0.0023371,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 6,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 5004,
+            "timeToFirstCardMs": 2264,
+            "promptTokens": 253,
+            "completionTokens": 1505,
+            "estimatedCostUsd": 0.0038383999999999996,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 0,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 26608,
+            "timeToFirstCardMs": 5586,
+            "promptTokens": 6699,
+            "completionTokens": 921,
+            "estimatedCostUsd": 0.0043122,
+            "repairsTriggered": 1,
+            "rejectedCandidates": 1,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/ISRO",
+              "https://en.wikipedia.org/wiki/Chairman_of_ISRO",
+              "https://en.wikipedia.org/wiki/Department_of_Space",
+              "https://en.wikipedia.org/wiki/Shubhanshu_Shukla",
+              "https://en.wikipedia.org/wiki/Aryabhata",
+              "https://en.wikipedia.org/wiki/Chandrayaan-3",
+              "https://en.wikipedia.org/wiki/Gaganyaan",
+              "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+              "https://en.wikipedia.org/wiki/Chandrayaan-2",
+              "https://en.wikipedia.org/wiki/Chandrayaan-4",
+              "https://en.wikipedia.org/wiki/Chandrayaan-1",
+              "https://en.wikipedia.org/wiki/Aditya-L1",
+              "https://en.wikipedia.org/wiki/Chandrayaan-6",
+              "https://en.wikipedia.org/wiki/Astrosat",
+              "https://en.wikipedia.org/wiki/EOS-01",
+              "https://en.wikipedia.org/wiki/Chandrayaan-5",
+              "https://en.wikipedia.org/wiki/INSAT-1A",
+              "https://en.wikipedia.org/wiki/Cartosat-1",
+              "https://en.wikipedia.org/wiki/INSAT-1D",
+              "https://en.wikipedia.org/wiki/INSAT-3A",
+              "https://en.wikipedia.org/wiki/INSAT-3D",
+              "https://en.wikipedia.org/wiki/INSAT-2E",
+              "https://en.wikipedia.org/wiki/INSAT-1B",
+              "https://en.wikipedia.org/wiki/INSAT-3C",
+              "https://en.wikipedia.org/wiki/INSAT-3B",
+              "https://en.wikipedia.org/wiki/INSAT-2C",
+              "https://en.wikipedia.org/wiki/INSAT-2D",
+              "https://en.wikipedia.org/wiki/INSAT-1C",
+              "https://en.wikipedia.org/wiki/INSAT-2B",
+              "https://en.wikipedia.org/wiki/INSAT"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "v1_baseline": {
+      "passRate": 89.58333333333333,
+      "solvable": 75,
+      "grounding": 0,
+      "duplication": 0,
+      "funWin": 83.33333333333333,
+      "distractorWin": 79.16666666666667,
+      "p50": 2641,
+      "p95": 59318,
+      "perThousand": 0.64416875
+    },
+    "v2_verified": {
+      "passRate": 100,
+      "solvable": 75,
+      "grounding": 87.5,
+      "duplication": 0,
+      "funWin": 16.666666666666668,
+      "distractorWin": 20.833333333333332,
+      "p50": 1617,
+      "p95": 5586,
+      "perThousand": 0.66991875
+    }
+  },
+  "categories": {
+    "Indian Sports & Cricket": {
+      "v1_baseline": {
+        "passRate": 100,
+        "solvable": 100,
+        "grounding": 0,
+        "duplication": 0,
+        "funWin": 66.66666666666667,
+        "distractorWin": 50,
+        "p50": 5035,
+        "p95": 59318,
+        "perThousand": 0.6288999999999999
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 50,
+        "grounding": 100,
+        "duplication": 0,
+        "funWin": 33.333333333333336,
+        "distractorWin": 50,
+        "p50": 1354,
+        "p95": 1617,
+        "perThousand": 0.8534916666666668
+      }
+    },
+    "Indian Cinema & Pop Culture": {
+      "v1_baseline": {
+        "passRate": 83.33333333333333,
+        "solvable": 50,
+        "grounding": 0,
+        "duplication": 0,
+        "funWin": 91.66666666666667,
+        "distractorWin": 100,
+        "p50": 2641,
+        "p95": 6611,
+        "perThousand": 0.6737416666666666
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 100,
+        "grounding": 50,
+        "duplication": 0,
+        "funWin": 8.333333333333334,
+        "distractorWin": 0,
+        "p50": 971,
+        "p95": 2472,
+        "perThousand": 0.6357916666666666
+      }
+    },
+    "Global Sports & Entertainment": {
+      "v1_baseline": {
+        "passRate": 83.33333333333333,
+        "solvable": 0,
+        "grounding": 0,
+        "duplication": 0,
+        "funWin": 66.66666666666667,
+        "distractorWin": 66.66666666666667,
+        "p50": 4304,
+        "p95": 4304,
+        "perThousand": 0.6629166666666667
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 100,
+        "grounding": 100,
+        "duplication": 0,
+        "funWin": 33.333333333333336,
+        "distractorWin": 33.333333333333336,
+        "p50": 1079,
+        "p95": 1079,
+        "perThousand": 0.531
+      }
+    },
+    "Tech, Science & GK": {
+      "v1_baseline": {
+        "passRate": 91.66666666666667,
+        "solvable": 100,
+        "grounding": 0,
+        "duplication": 0,
+        "funWin": 91.66666666666667,
+        "distractorWin": 83.33333333333333,
+        "p50": 2264,
+        "p95": 2563,
+        "perThousand": 0.6309083333333333
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 50,
+        "grounding": 100,
+        "duplication": 0,
+        "funWin": 8.333333333333334,
+        "distractorWin": 16.666666666666668,
+        "p50": 3266,
+        "p95": 5586,
+        "perThousand": 0.6662250000000001
+      }
+    },
+    "Niche Hobbies & Long-Tail": {
+      "v1_baseline": {
+        "passRate": 83.33333333333333,
+        "solvable": 100,
+        "grounding": 0,
+        "duplication": 0,
+        "funWin": 100,
+        "distractorWin": 100,
+        "p50": 1713,
+        "p95": 1713,
+        "perThousand": 0.6233333333333334
+      },
+      "v2_verified": {
+        "passRate": 100,
+        "solvable": 100,
+        "grounding": 100,
+        "duplication": 0,
+        "funWin": 0,
+        "distractorWin": 0,
+        "p50": 4202,
+        "p95": 4202,
+        "perThousand": 0.5173333333333333
+      }
+    }
+  },
+  "diffs": [
+    {
+      "topic": "Christopher Nolan",
+      "index": 1,
+      "issues": [
+        "Category word in tile: Inception",
+        "Duplicate or empty tile: Inception",
+        "Category word in tile: Inception",
+        "Category word in tile: Perception",
+        "Category word in tile: Conception",
+        "Category word in tile: Deception",
+        "Ambiguous grouping"
+      ],
+      "before": {
+        "id": "2a11f0ef-2954-44e5-945e-944bffe8dbb6",
+        "topic": "Christopher Nolan",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Directed by Christopher Nolan",
+            "difficulty": 1,
+            "items": [
+              "Inception",
+              "Tenet",
+              "Dunkirk",
+              "Memento"
+            ],
+            "explanation": "These are well-known feature films directed by Christopher Nolan."
+          },
+          {
+            "categoryTitle": "Nolan Collaborating Actors",
+            "difficulty": 2,
+            "items": [
+              "Michael Caine",
+              "Christian Bale",
+              "Cillian Murphy",
+              "Tom Hardy"
+            ],
+            "explanation": "These actors have appeared in multiple films directed by Christopher Nolan."
+          },
+          {
+            "categoryTitle": "Words ending in 'ception'",
+            "difficulty": 3,
+            "items": [
+              "Inception",
+              "Perception",
+              "Conception",
+              "Deception"
+            ],
+            "explanation": "These standard English words all share the same suffix."
+          },
+          {
+            "categoryTitle": "Things that tick",
+            "difficulty": 4,
+            "items": [
+              "Clock",
+              "Bomb",
+              "Metronome",
+              "Heart"
+            ],
+            "explanation": "These are objects or entities associated with making a ticking sound, referencing Nolan's suspenseful use of time."
+          }
+        ]
+      },
+      "after": {
+        "id": "964230ec-bc18-4fc3-aa85-883ec573253e",
+        "topic": "Christopher Nolan",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Feature films",
+            "difficulty": 1,
+            "items": [
+              "Following",
+              "Memento",
+              "Inception",
+              "Dunkirk"
+            ],
+            "explanation": "These are well-known movies directed by Christopher Nolan."
+          },
+          {
+            "categoryTitle": "Key collaborators",
+            "difficulty": 2,
+            "items": [
+              "Emma Thomas",
+              "Hans Zimmer",
+              "Wally Pfister",
+              "Cillian Murphy"
+            ],
+            "explanation": "These individuals frequently work with him as producers, composers, cinematographers, or actors."
+          },
+          {
+            "categoryTitle": "Scientific concepts",
+            "difficulty": 3,
+            "items": [
+              "Black hole",
+              "Wormhole",
+              "Time dilation",
+              "Event horizon"
+            ],
+            "explanation": "These physics terms heavily feature in his science-fiction movie Interstellar."
+          },
+          {
+            "categoryTitle": "Production companies",
+            "difficulty": 4,
+            "items": [
+              "Syncopy",
+              "Syncopy Inc",
+              "Legendary",
+              "Warner Bros"
+            ],
+            "explanation": "These studios and production banners are associated with financing and releasing his projects."
+          }
+        ]
+      },
+      "repairs": [],
+      "judge": "Pair B presents clear categorized lists, whereas A includes abstract wordplay. (A = v1)"
+    },
+    {
+      "topic": "Bollywood 2000s",
+      "index": 1,
+      "issues": [
+        "Category word in tile: Dhoom",
+        "Category word in tile: Dhoom 2",
+        "Category word in tile: Dhoom Machale",
+        "Category word in tile: Dhoom 3"
+      ],
+      "before": {
+        "id": "352b34e5-ad8f-40c0-b47c-d3eee7018760",
+        "topic": "Bollywood 2000s",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Shah Rukh Khan Movies",
+            "difficulty": 1,
+            "items": [
+              "Devdas",
+              "Kal Ho Naa Ho",
+              "Veer-Zaara",
+              "Om Shanti Om"
+            ],
+            "explanation": "These are iconic Bollywood movies starring Shah Rukh Khan released in the 2000s."
+          },
+          {
+            "categoryTitle": "2000s Hit Songs",
+            "difficulty": 2,
+            "items": [
+              "Kaho Naa Pyaar Hai",
+              "Bhaag DK Bose",
+              "Tum Hi Ho",
+              "Mauja Hi Mauja"
+            ],
+            "explanation": "These are very famous hit songs from 2000s Bollywood cinema."
+          },
+          {
+            "categoryTitle": "Actresses of the 2000s",
+            "difficulty": 3,
+            "items": [
+              "Kareena Kapoor",
+              "Preity Zinta",
+              "Rani Mukerji",
+              "Aishwarya Rai"
+            ],
+            "explanation": "These prominent actresses defined Bollywood cinema during the 2000s."
+          },
+          {
+            "categoryTitle": "Words Starting with 'Dhoom'",
+            "difficulty": 4,
+            "items": [
+              "Dhoom",
+              "Dhoom 2",
+              "Dhoom Machale",
+              "Dhoom 3"
+            ],
+            "explanation": "These are titles and theme songs from the popular action-thriller franchise Dhoom, starting with the word Dhoom."
+          }
+        ]
+      },
+      "after": {
+        "id": "3b97900b-5af0-45b7-863e-aec02fe9d5c2",
+        "topic": "Bollywood 2000s",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Iconic Heroines",
+            "difficulty": 1,
+            "items": [
+              "Kareena",
+              "Preity",
+              "Rani",
+              "Katrina"
+            ],
+            "explanation": "Famous lead actresses of the era."
+          },
+          {
+            "categoryTitle": "Superstar Actors",
+            "difficulty": 2,
+            "items": [
+              "Shah Rukh",
+              "Hrithik",
+              "Salman",
+              "Aamir"
+            ],
+            "explanation": "Leading male actors who dominated the box office."
+          },
+          {
+            "categoryTitle": "Hit Musical Movies",
+            "difficulty": 3,
+            "items": [
+              "Kaho Naa",
+              "Devdas",
+              "Ghajini",
+              "Dhoom"
+            ],
+            "explanation": "Popular films released during the 2000s."
+          },
+          {
+            "categoryTitle": "Famous Directors",
+            "difficulty": 4,
+            "items": [
+              "Karan",
+              "Yash",
+              "Farah",
+              "Raju"
+            ],
+            "explanation": "Prominent filmmakers known for blockbuster hits."
+          }
+        ]
+      },
+      "repairs": [],
+      "judge": "Option A features a creative categorization puzzle whereas B is a standard grouping. (A = v1)"
+    },
+    {
+      "topic": "Mechanical keyboards",
+      "index": 5,
+      "issues": [
+        "Answer leaked in question",
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "6837f816-dd3b-4fee-b107-d59941430d8c",
+        "topic": "Mechanical keyboards",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which patented spring-based switch mechanism, introduced in 1984, is famous for its buckling spring design used in IBM Model M keyboards?",
+        "options": [
+          "Cherry MX Blue",
+          "Buckling spring",
+          "Alps SKCM",
+          "Topre capacitive"
+        ],
+        "correctIndex": 1,
+        "smartFact": "The buckling spring mechanism makes a crisp metallic ping and sudden drop in resistance as the spring collapses to actuate the contact.",
+        "evidenceSpan": "The IBM Model M keyboard, introduced in 1984, popularized the buckling spring mechanism.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Model_M_keyboard",
+        "primaryEntity": "Buckling spring"
+      },
+      "after": {
+        "id": "a6372dda-2d27-4634-81b9-f128b7b7b65f",
+        "topic": "Mechanical keyboards",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "How many individual keys does a standard full-size alphanumeric keyboard typically use?",
+        "options": [
+          "101 to 105",
+          "110 to 114",
+          "80 to 84",
+          "90 to 94"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Standard full-size keyboards often include a dedicated numeric keypad, pushing the key count over one hundred.",
+        "evidenceSpan": "The standard full-size alphanumeric keyboard typically uses 101 to 105 individual keys, while ones integrated into a laptop tends to be less comprehensive.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Keyboard_technology",
+        "primaryEntity": "Alphanumeric keyboard"
+      },
+      "repairs": [],
+      "judge": "Pair six A offers great specific trivia about buckling springs. (A = v1)"
+    },
+    {
+      "topic": "Indian Test cricket captains",
+      "index": 3,
+      "issues": [
+        "No exact evidence on the cited page",
+        "Judge flagged an unsupported fact"
+      ],
+      "before": {
+        "id": "f2980b0b-7de4-472e-a516-51ff33780053",
+        "topic": "Indian Test cricket captains",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which Indian captain led the team to their first-ever Test series victory on English soil in 1971?",
+        "options": [
+          "Mansoor Ali Khan Pataudi",
+          "Ajit Wadekar",
+          "Sunil Gavaskar",
+          "Bishan Singh Bedi"
+        ],
+        "correctIndex": 1,
+        "smartFact": "Ajit Wadekar captained India to famous consecutive series wins in the West Indies and England in 1971.",
+        "evidenceSpan": "Wadekar is best remembered for leading India to their first-ever series wins in the West Indies and England in 1971.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ajit_Wadekar",
+        "primaryEntity": "Ajit Wadekar"
+      },
+      "after": {
+        "id": "8433cffc-ba55-4708-9cc8-71b1c5f092d6",
+        "topic": "Indian Test cricket captains",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Who led India in its first ever ODI on 13 July 1974 at Leeds?",
+        "options": [
+          "Ajit Wadekar",
+          "Sunil Gavaskar",
+          "Kapil Dev",
+          "Mansoor Ali Khan"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Ajit Wadekar led India in its inaugural ODI match against England at Headingley in 1974.",
+        "evidenceSpan": "Ajit Wadekar led India in its first ever ODI on 13 July 1974 at Leeds against England.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains",
+        "primaryEntity": "Ajit Wadekar"
+      },
+      "repairs": [],
+      "judge": "Pair A asks a distinct ODI trivia question supported by the evidence. (A = v2)"
+    },
+    {
+      "topic": "S. S. Rajamouli films",
+      "index": 0,
+      "issues": [
+        "Unbalanced option lengths",
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "302e8088-ae56-4c76-9799-2a04cdfe136f",
+        "topic": "S. S. Rajamouli films",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which S. S. Rajamouli film features the famous historical epic story of Amarendra Baahubali?",
+        "options": [
+          "Magadheera",
+          "Baahubali: The Beginning",
+          "Eega",
+          "RRR"
+        ],
+        "correctIndex": 1,
+        "smartFact": "Baahubali: The Beginning became a massive global phenomenon and was one of the highest-grossing Indian films of all time upon its release.",
+        "evidenceSpan": "Baahubali: The Beginning is a 2015 Indian epic action film directed by S. S. Rajamouli.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Baahubali%3A_The_Beginning",
+        "primaryEntity": "Baahubali: The Beginning"
+      },
+      "after": {
+        "id": "454d099a-9b90-48db-a870-9f1e5d16a26d",
+        "topic": "S. S. Rajamouli films",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "In ____, the Government of India honoured him with the Padma Shri, for his contributions in the field of art.",
+        "options": [
+          "2019",
+          "2016",
+          "2012",
+          "2015"
+        ],
+        "correctIndex": 1,
+        "smartFact": "In 2016, the Government of India honoured him with the Padma Shri, for his contributions in the field of art.",
+        "evidenceSpan": "In 2016, the Government of India honoured him with the Padma Shri, for his contributions in the field of art.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/S._S._Rajamouli",
+        "primaryEntity": "S. S. Rajamouli"
+      },
+      "repairs": [],
+      "judge": "Pair A tests recognizable movie trivia, whereas Pair B focuses on a specific award year. (A = v1)"
+    },
+    {
+      "topic": "Indian Space Program",
+      "index": 5,
+      "issues": [
+        "Unbalanced option lengths",
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "14623709-5ca6-437b-907a-fbbb4452721d",
+        "topic": "Indian Space Program",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which launch vehicle was famously dubbed the 'Bahubali' of rockets by the media due to its heavy-lift capability?",
+        "options": [
+          "PSLV",
+          "GSLV Mk II",
+          "LVM3",
+          "ASLV"
+        ],
+        "correctIndex": 2,
+        "smartFact": "LVM3 (Launch Vehicle Mark 3) successfully launched the Chandrayaan-3 lunar mission and India's heaviest payloads.",
+        "evidenceSpan": "LVM3 is a medium-lift launch vehicle developed by the Indian Space Research Organisation.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/LVM3",
+        "primaryEntity": "LVM3"
+      },
+      "after": {
+        "id": "6029b336-ebd0-459b-be27-bc01f18e50ee",
+        "topic": "Indian Space Program",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which satellite was launched by ISRO on the SLV-3 in 1980?",
+        "options": [
+          "GSAT",
+          "INSAT",
+          "IRNSS",
+          "RS-1"
+        ],
+        "correctIndex": 3,
+        "smartFact": "Launching RS-1 made India the seventh nation to achieve orbital launch capability.",
+        "evidenceSpan": "In 1980, it launched the satellite RS-1 on board the indigenously built launch vehicle SLV-3, making India the seventh country to undertake orbital launches.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/ISRO",
+        "primaryEntity": "RS-1"
+      },
+      "repairs": [],
+      "judge": "Side A features the entertaining 'Bahubali' nickname for the rocket, making it more fun than B's acronym match. (A = v1)"
+    },
+    {
+      "topic": "IPL Cricket",
+      "index": 0,
+      "issues": [
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "fa939011-806f-435b-848b-fad1b7b28a60",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Which T20 cricket league was founded by the Board of Control for Cricket in India in 2007?",
+        "options": [
+          "Big Bash League",
+          "Indian Premier League",
+          "Pakistan Super League",
+          "Caribbean Premier League"
+        ],
+        "correctIndex": 1,
+        "smartFact": "The Indian Premier League (IPL) is the most-attended cricket league in the world and was founded in 2007.",
+        "evidenceSpan": "Indian Premier League (IPL) is a men's Twenty20 (T20) cricket league held annually in India.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+        "primaryEntity": "Indian Premier League"
+      },
+      "after": {
+        "id": "11936cd2-1229-46b4-b192-96c2b56b72ef",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "Founded in ____, it features ten city-based franchise teams.",
+        "options": [
+          "2006",
+          "2010",
+          "2003",
+          "2007"
+        ],
+        "correctIndex": 3,
+        "smartFact": "Founded in 2007, it features ten city-based franchise teams.",
+        "evidenceSpan": "Founded in 2007, it features ten city-based franchise teams.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+        "primaryEntity": "Indian Premier League"
+      },
+      "repairs": [],
+      "judge": "Side B asks a more engaging trivia question about the league's foundation with better-paced options. (A = v2)"
+    },
+    {
+      "topic": "System Design",
+      "index": 0,
+      "issues": [
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "e805fe12-86f8-400b-bad3-ab3ac2f68ae8",
+        "topic": "System Design",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "What does a load balancer primarily help distribute across multiple servers?",
+        "options": [
+          "Network traffic",
+          "Physical hardware",
+          "Source code",
+          "Database backups"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Load balancing improves responsiveness and availability by spreading the workload across multiple computing resources.",
+        "evidenceSpan": "distributes workloads across multiple computing resources",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+        "primaryEntity": "Load balancer"
+      },
+      "after": {
+        "id": "8ed9d43f-c3ba-46a6-a6da-89d0a554c88f",
+        "topic": "System Design",
+        "type": "trivia",
+        "difficulty": "warmup",
+        "question": "What field of computer science studies distributed systems?",
+        "options": [
+          "Network protocols",
+          "Distributed computing",
+          "Database design",
+          "Software analysis"
+        ],
+        "correctIndex": 1,
+        "smartFact": "Distributed computing helps connect multiple computers to work on complex problems together.",
+        "evidenceSpan": "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Distributed_computing",
+        "primaryEntity": "Distributed computing"
+      },
+      "repairs": [],
+      "judge": "Both are accurate, but A covers a more direct trivia definition related to the source text. (A = v2)"
+    },
+    {
+      "topic": "IPL Cricket",
+      "index": 3,
+      "issues": [
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "0afc9de0-c4e0-4a64-baae-516726669705",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which team holds the record for winning the most IPL titles as of 2024?",
+        "options": [
+          "Royal Challengers Bengaluru",
+          "Kolkata Knight Riders",
+          "Chennai Super Kings and Mumbai Indians",
+          "Sunrisers Hyderabad"
+        ],
+        "correctIndex": 2,
+        "smartFact": "Both Chennai Super Kings and Mumbai Indians have won five IPL titles each.",
+        "evidenceSpan": "Mumbai Indians and Chennai Super Kings have won five titles each.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+        "primaryEntity": "Mumbai Indians"
+      },
+      "after": {
+        "id": "3dca6c99-b57c-482b-9e64-561bcb18b814",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which streaming platform first broadcast the IPL live in 2010?",
+        "options": [
+          "YouTube",
+          "Disney+",
+          "Facebook",
+          "Twitch"
+        ],
+        "correctIndex": 0,
+        "smartFact": "In 2010, the Indian Premier League made sports broadcasting history by streaming live on YouTube.",
+        "evidenceSpan": "In 2010, the IPL became the first sporting event to broadcast live on YouTube.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+        "primaryEntity": "IPL"
+      },
+      "repairs": [],
+      "judge": "Side A highlights a unique historical broadcasting trivia fact about YouTube. (A = v2)"
+    },
+    {
+      "topic": "IPL Cricket",
+      "index": 5,
+      "issues": [
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "4b693b84-63e9-4350-8e15-906150c57758",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Who holds the record for the highest individual score in an IPL match, scoring 175 not out in 2013?",
+        "options": [
+          "Chris Gayle",
+          "Virat Kohli",
+          "AB de Villiers",
+          "Brendon McCullum"
+        ],
+        "correctIndex": 0,
+        "smartFact": "Chris Gayle achieved the highest individual score in T20 cricket history (175 not out) playing for Royal Challengers Bangalore against Pune Warriors India.",
+        "evidenceSpan": "Chris Gayle holds the record for the highest individual score (175 not out).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Premier_League_records",
+        "primaryEntity": "Chris Gayle"
+      },
+      "after": {
+        "id": "36865c99-f18f-4491-9da7-b9738f4b762d",
+        "topic": "IPL Cricket",
+        "type": "trivia",
+        "difficulty": "deep_cut",
+        "question": "Which former captain coaches the Delhi Capitals?",
+        "options": [
+          "Rahul Dravid",
+          "Virender Sehwag",
+          "Sourav Ganguly",
+          "Sachin Tendulkar"
+        ],
+        "correctIndex": 2,
+        "smartFact": "Sourav Ganguly brings immense international experience to his coaching role with the Delhi Capitals.",
+        "evidenceSpan": "The team is captained by KL Rahul, and coached by Sourav Ganguly.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Delhi_Capitals",
+        "primaryEntity": "Delhi Capitals"
+      },
+      "repairs": [],
+      "judge": "Side A is a classic record-breaking trivia question with strong distractors. (A = v1)"
+    }
+  ],
+  "incomplete": [
+    "Football World Cups",
+    "Specialty coffee",
+    "Virat Kohli",
+    "A. R. Rahman discography",
+    "Formula One",
+    "Linux history",
+    "Chess openings",
+    "Pro Kabaddi League",
+    "Telugu cinema",
+    "Premier League",
+    "World geography",
+    "Origami",
+    "India national cricket team",
+    "Indian classical dance",
+    "Studio Ghibli",
+    "Solar System",
+    "Aquascaping",
+    "Indian Premier League records",
+    "Tamil cinema",
+    "Olympic Games",
+    "Machine learning",
+    "Birdwatching",
+    "Sachin Tendulkar",
+    "Shah Rukh Khan",
+    "NBA Finals",
+    "International Space Station",
+    "Rock climbing",
+    "Indian Super League",
+    "Hindi film music",
+    "Grand Slam tennis",
+    "History of the Internet",
+    "Amateur astronomy",
+    "India at the Olympics",
+    "Malayalam cinema",
+    "Academy Awards",
+    "Plate tectonics",
+    "Fountain pens",
+    "Indian women's cricket team",
+    "National Film Awards India",
+    "Tour de France",
+    "Database management systems",
+    "Speedcubing"
+  ]
+}
