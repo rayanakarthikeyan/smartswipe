@@ -31,7 +31,7 @@ import {
   separation,
 } from "./validators";
 import { duplicate } from "./dedup";
-import { quickTrivia } from "./quickTrivia";
+import { alternateDate, quickTrivia } from "./quickTrivia";
 import { normalize, shuffle } from "../text";
 import {
   boardIdea,
@@ -57,6 +57,7 @@ const challenge = z.strictObject({
 });
 const pair = z.strictObject({ rounds: z.array(challenge).length(2) });
 const solver = z.strictObject({
+  solution: z.array(z.array(z.string()).length(4)).length(4),
   ambiguous: z
     .array(z.strictObject({ item: z.string(), reason: z.string() }))
     .max(4),
@@ -95,7 +96,8 @@ export async function verifyBoard(
   const context = sources.map((s) => [s.title, s.facts.slice(0, 2)]);
   const draft = await ai.generate(
     boardIdea,
-    boardTask,
+    boardTask +
+      " Use four different kinds of thing, such as people, places, objects and actions. Avoid sets that are special cases of one another. Use actual names, no vague paraphrases.",
     { topic, context, avoid },
     usage,
   );
@@ -127,12 +129,23 @@ export async function verifyBoard(
       }
     }
     if (!issues.length) {
-      const { ambiguous } = await ai.generate(
+      const { solution, ambiguous } = await ai.generate(
         solver,
-        `Solve this shuffled 4x4 word board blind. Infer four specific disjoint sets of four. Return only items plausibly fitting TWO specific inferred groups, explaining both group names briefly. Only flag if an actual swap with another tile would yield four complete valid groups of 4. State the swap in the reason. A loose relation to the theme does not count. Return an empty list for a unique solution.`,
+        `Solve this word grouping puzzle. Return four specific groups of four, copying each input tile exactly once. Then check your solution. If an item belongs equally well in two of your groups, give its name and the two precise category rules it satisfies. Sharing a broad theme or being associated with a group is insufficient. Use an empty ambiguous array for a unique solution.`,
         { tiles: shuffle(items) },
         usage,
       );
+      const groups = solution.map((row) => new Set(row.map(normalize)));
+      const mismatch = candidate.groups.findIndex(
+        (g) =>
+          !groups.some((row) => g.items.every((t) => row.has(normalize(t)))),
+      );
+      if (mismatch !== -1)
+        issues.push({
+          index: mismatch,
+          reason:
+            "Blind solver could not recover this group. Use a more distinct connection.",
+        });
       for (const hit of ambiguous) {
         const index = candidate.groups.findIndex((g) =>
           g.items.some((t) => normalize(t) === normalize(hit.item)),
@@ -324,8 +337,32 @@ export async function v2Verified(
         return;
       } catch (e) {
         const why = describe(e);
-        if (attempt === 2) throw new Error("Trivia rejected: " + why);
         repairs.push(why);
+        if (attempt === 2) {
+          const alternate = alternateDate(
+            topic,
+            sources,
+            current(),
+            difficulty,
+            round,
+          );
+          if (!alternate) throw new Error("Trivia rejected: " + why);
+          accept(
+            difficulty,
+            alternate,
+            usage,
+            [alternate.sourceUrl],
+            [
+              "Local year extraction",
+              "Unique options",
+              "Balanced lengths",
+              "Hidden answer",
+              "Exact source excerpt",
+            ],
+            repairs,
+          );
+          return;
+        }
       }
     }
   }

@@ -1,5 +1,5 @@
 import { beforeEach, afterEach, describe, expect, it, vi } from "vitest";
-import { quickTrivia } from "../src/lib/engine/quickTrivia";
+import { alternateDate, quickTrivia } from "../src/lib/engine/quickTrivia";
 import { baselineAliases } from "../src/lib/engine/v1Baseline";
 import { z } from "zod";
 import { split, runClock, slots } from "../src/lib/engine/shared";
@@ -109,6 +109,31 @@ describe("fast path and aliases", () => {
     );
     expect(card?.options[card.correctIndex]).toBe("2007");
   });
+  it("requires fresh evidence and an unused entity for a local repair", () => {
+    const used = quickTrivia("Cricket", source, 0)!;
+    const another = {
+      ...source,
+      title: "World Cup",
+      url: wikiUrl("World Cup"),
+    };
+    expect(
+      alternateDate("Cricket", [source, another], [used], "deep_cut", 0),
+    ).toBeUndefined();
+    const fresh = {
+      ...another,
+      facts: ["The inaugural Cricket World Cup took place in England in 1975."],
+    };
+    const result = alternateDate(
+      "Cricket",
+      [source, fresh],
+      [used],
+      "deep_cut",
+      0,
+    );
+    expect(result?.sourceUrl).toBe(fresh.url);
+    expect(result?.difficulty).toBe("deep_cut");
+    expect(result?.options[result.correctIndex]).toBe("1975");
+  });
   it("preserves article identities but accepts shortened titles", () => {
     expect(aliases("Memento (film)")).toContain("Memento");
     expect(aliases("Guy Pearce")).toContain("Pearce");
@@ -168,10 +193,16 @@ describe("solver protocol", () => {
       .fn()
       .mockResolvedValueOnce(structuredClone(board))
       .mockResolvedValueOnce({
+        solution: board.groups.map((g) => g.items),
         ambiguous: [{ item: "Slip", reason: "Overlapping meaning" }],
       })
       .mockResolvedValueOnce(replacement)
-      .mockResolvedValueOnce({ ambiguous: [] });
+      .mockResolvedValueOnce({
+        solution: board.groups
+          .map((g, i) => (i === 1 ? replacement.items : g.items))
+          .reverse(),
+        ambiguous: [],
+      });
     const repairs: string[] = [];
     const { card } = await verifyBoard(
       { generate, embed: vi.fn().mockResolvedValue(null) } as Client,
@@ -194,7 +225,10 @@ describe("solver protocol", () => {
       .mockImplementation(
         async (_schema: unknown, _task: string, data: { tiles?: string[] }) =>
           data.tiles
-            ? { ambiguous: [{ item: "Slip", reason: "Still ambiguous" }] }
+            ? {
+                solution: board.groups.map((g) => g.items),
+                ambiguous: [{ item: "Slip", reason: "Still ambiguous" }],
+              }
             : board.groups[1],
       );
     const repairs: string[] = [];
@@ -209,6 +243,27 @@ describe("solver protocol", () => {
       ),
     ).rejects.toThrow("two targeted");
     expect(repairs).toHaveLength(2);
+  });
+  it("rejects a different partition even if the solver reports no ambiguous tiles", async () => {
+    const alternate = board.groups.map((g) => [...g.items]);
+    [alternate[0][0], alternate[1][0]] = [alternate[1][0], alternate[0][0]];
+    const generate = vi
+      .fn()
+      .mockResolvedValueOnce(structuredClone(board))
+      .mockImplementation(
+        async (_schema: unknown, _task: string, data: { tiles?: string[] }) =>
+          data.tiles ? { solution: alternate, ambiguous: [] } : board.groups[0],
+      );
+    await expect(
+      verifyBoard(
+        { generate, embed: vi.fn().mockResolvedValue(null) } as Client,
+        board.topic,
+        [],
+        meter(),
+        [],
+        [],
+      ),
+    ).rejects.toThrow("could not recover this group");
   });
 });
 it("uses the fallback for incomplete pageview windows", async () => {

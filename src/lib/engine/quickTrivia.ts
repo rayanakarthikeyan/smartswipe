@@ -1,4 +1,5 @@
-import { TriviaCard } from "../schemas";
+import { TriviaCard, type Card, type Difficulty } from "../schemas";
+import { duplicate } from "./dedup";
 import type { Source } from "../grounding/wiki";
 import { shuffle } from "../text";
 import { validateTrivia } from "./validators";
@@ -43,4 +44,27 @@ export function quickTrivia(topic: string, source: Source, round: number) {
   });
   if (parsed.success && !validateTrivia(parsed.data, evidenceSpan).length)
     return parsed.data;
+}
+
+// A second article can supply an independent clue when the model keeps
+// repeating the headline entity. Reuse neither a fact nor its primary topic.
+export function alternateDate(
+  topic: string,
+  sources: Source[],
+  prior: Card[],
+  difficulty: Difficulty,
+  round: number,
+) {
+  const used = new Set(
+    prior.flatMap((c) => (c.type === "trivia" ? [c.evidenceSpan] : [])),
+  );
+  for (const source of sources) {
+    const fresh = {
+      ...source,
+      facts: source.facts.filter((f) => !used.has(f)),
+    };
+    const candidate = quickTrivia(topic, fresh, round);
+    if (candidate && !duplicate(candidate, prior))
+      return { ...candidate, difficulty };
+  }
 }
