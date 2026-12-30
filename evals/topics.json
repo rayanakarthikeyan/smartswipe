@@ -1,0 +1,77 @@
+[
+  {
+    "category": "Indian Sports & Cricket",
+    "topics": [
+      "IPL Cricket",
+      "Indian Test cricket captains",
+      "Virat Kohli",
+      "Pro Kabaddi League",
+      "India national cricket team",
+      "Indian Premier League records",
+      "Sachin Tendulkar",
+      "Indian Super League",
+      "India at the Olympics",
+      "Indian women's cricket team"
+    ]
+  },
+  {
+    "category": "Indian Cinema & Pop Culture",
+    "topics": [
+      "Bollywood 2000s",
+      "S. S. Rajamouli films",
+      "A. R. Rahman discography",
+      "Telugu cinema",
+      "Indian classical dance",
+      "Tamil cinema",
+      "Shah Rukh Khan",
+      "Hindi film music",
+      "Malayalam cinema",
+      "National Film Awards India"
+    ]
+  },
+  {
+    "category": "Global Sports & Entertainment",
+    "topics": [
+      "Christopher Nolan",
+      "Football World Cups",
+      "Formula One",
+      "Premier League",
+      "Studio Ghibli",
+      "Olympic Games",
+      "NBA Finals",
+      "Grand Slam tennis",
+      "Academy Awards",
+      "Tour de France"
+    ]
+  },
+  {
+    "category": "Tech, Science & GK",
+    "topics": [
+      "System Design",
+      "Indian Space Program",
+      "Linux history",
+      "World geography",
+      "Solar System",
+      "Machine learning",
+      "International Space Station",
+      "History of the Internet",
+      "Plate tectonics",
+      "Database management systems"
+    ]
+  },
+  {
+    "category": "Niche Hobbies & Long-Tail",
+    "topics": [
+      "Mechanical keyboards",
+      "Specialty coffee",
+      "Chess openings",
+      "Origami",
+      "Aquascaping",
+      "Birdwatching",
+      "Rock climbing",
+      "Amateur astronomy",
+      "Fountain pens",
+      "Speedcubing"
+    ]
+  }
+]
