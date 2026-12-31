@@ -27,31 +27,31 @@
     },
     "gemini-3.1-flash-lite": {
       "v1_baseline": {
-        "passRate": 66.66666666666667,
-        "solvable": 0,
+        "passRate": 90.47619047619048,
+        "solvable": 42.857142857142854,
         "grounding": 0,
-        "duplication": 33.333333333333336,
-        "funWin": 33.333333333333336,
-        "distractorWin": 66.66666666666667,
-        "p50": 1168,
-        "p95": 1168,
-        "perThousand": 0.3007916666666666
+        "duplication": 19.047619047619047,
+        "funWin": 66.66666666666667,
+        "distractorWin": 57.142857142857146,
+        "p50": 1768,
+        "p95": 2265,
+        "perThousand": 0.32214880952380953
       },
       "v2_verified": {
         "passRate": 100,
-        "solvable": 0,
-        "grounding": 100,
+        "solvable": 57.142857142857146,
+        "grounding": 90.47619047619048,
         "duplication": 0,
-        "funWin": 50,
-        "distractorWin": 33.333333333333336,
-        "p50": 1385,
-        "p95": 1385,
-        "perThousand": 0.388125
+        "funWin": 23.80952380952381,
+        "distractorWin": 28.571428571428573,
+        "p50": 3396,
+        "p95": 4131,
+        "perThousand": 0.5571011904761904
       }
     }
   },
   "requested": 50,
-  "createdAt": "2026-12-30T16:14:47.233Z",
+  "createdAt": "2026-12-30T16:35:48.281Z",
   "rows": [
     {
       "category": "Indian Sports & Cricket",
@@ -1720,127 +1720,666 @@
           }
         }
       }
+    },
+    {
+      "category": "Indian Sports & Cricket",
+      "topic": "Virat Kohli",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:26:04.987Z",
+      "judgeCost": 0.0012345,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 2,
+            "fun": 6,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 70705,
+            "timeToFirstCardMs": 2265,
+            "promptTokens": 250,
+            "completionTokens": 1010,
+            "estimatedCostUsd": 0.0015775000000000001,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 0,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 35101,
+            "timeToFirstCardMs": 3841,
+            "promptTokens": 8146,
+            "completionTokens": 1639,
+            "estimatedCostUsd": 0.004495000000000001,
+            "repairsTriggered": 7,
+            "rejectedCandidates": 7,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Virat_Kohli",
+              "https://en.wikipedia.org/wiki/Career_of_Virat_Kohli",
+              "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+              "https://en.wikipedia.org/wiki/Anushka_Sharma",
+              "https://en.wikipedia.org/wiki/P._V._Sindhu",
+              "https://en.wikipedia.org/wiki/Mary_Kom",
+              "https://en.wikipedia.org/wiki/Leander_Paes",
+              "https://en.wikipedia.org/wiki/Milkha_Singh",
+              "https://en.wikipedia.org/wiki/Saina_Nehwal",
+              "https://en.wikipedia.org/wiki/Bhaichung_Bhutia",
+              "https://en.wikipedia.org/wiki/Vijay_Amritraj",
+              "https://en.wikipedia.org/wiki/Abhinav_Bindra",
+              "https://en.wikipedia.org/wiki/Anju_Bobby_George",
+              "https://en.wikipedia.org/wiki/Deepa_Malik",
+              "https://en.wikipedia.org/wiki/Karnam_Malleswari",
+              "https://en.wikipedia.org/wiki/Dipa_Karmakar",
+              "https://en.wikipedia.org/wiki/Geet_Sethi",
+              "https://en.wikipedia.org/wiki/India_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
+              "https://en.wikipedia.org/wiki/England_cricket_team",
+              "https://en.wikipedia.org/wiki/New_Zealand_national_cricket_team",
+              "https://en.wikipedia.org/wiki/South_Africa_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Sri_Lanka_national_cricket_team",
+              "https://en.wikipedia.org/wiki/West_Indies_cricket_team",
+              "https://en.wikipedia.org/wiki/Pakistan_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Nepal_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Afghanistan_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Zimbabwe_national_cricket_team",
+              "https://en.wikipedia.org/wiki/Ireland_cricket_team",
+              "https://en.wikipedia.org/wiki/Netherlands_national_cricket_team"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Indian Cinema & Pop Culture",
+      "topic": "Indian classical dance",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:27:11.217Z",
+      "judgeCost": 0.00141375,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 3,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 63876,
+            "timeToFirstCardMs": 1768,
+            "promptTokens": 253,
+            "completionTokens": 1523,
+            "estimatedCostUsd": 0.00234775,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 64448,
+            "timeToFirstCardMs": 4131,
+            "promptTokens": 7548,
+            "completionTokens": 1080,
+            "estimatedCostUsd": 0.003507,
+            "repairsTriggered": 2,
+            "rejectedCandidates": 2,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Odissi",
+              "https://en.wikipedia.org/wiki/Indian_classical_dance",
+              "https://en.wikipedia.org/wiki/Dance_in_India",
+              "https://en.wikipedia.org/wiki/Classical_dance",
+              "https://en.wikipedia.org/wiki/Bihu_dance",
+              "https://en.wikipedia.org/wiki/Chhau_dance",
+              "https://en.wikipedia.org/wiki/Giddha",
+              "https://en.wikipedia.org/wiki/Chakyar_koothu",
+              "https://en.wikipedia.org/wiki/Gaudiya_Nritya",
+              "https://en.wikipedia.org/wiki/Gotipua",
+              "https://en.wikipedia.org/wiki/Bhagavata_Mela",
+              "https://en.wikipedia.org/wiki/Danda_Nata",
+              "https://en.wikipedia.org/wiki/Ghumura_dance",
+              "https://en.wikipedia.org/wiki/Dhunuchi_Nritya",
+              "https://en.wikipedia.org/wiki/Andhra_Natyam",
+              "https://en.wikipedia.org/wiki/Cheraw_dance",
+              "https://en.wikipedia.org/wiki/Dalkhai",
+              "https://en.wikipedia.org/wiki/Hojagiri",
+              "https://en.wikipedia.org/wiki/Hanuman_Chalisa",
+              "https://en.wikipedia.org/wiki/Ganesha",
+              "https://en.wikipedia.org/wiki/Indra",
+              "https://en.wikipedia.org/wiki/Brahma",
+              "https://en.wikipedia.org/wiki/Durga",
+              "https://en.wikipedia.org/wiki/Jagannath",
+              "https://en.wikipedia.org/wiki/Agni",
+              "https://en.wikipedia.org/wiki/Chandra",
+              "https://en.wikipedia.org/wiki/Devi",
+              "https://en.wikipedia.org/wiki/Ashvins"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Global Sports & Entertainment",
+      "topic": "Studio Ghibli",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:27:35.264Z",
+      "judgeCost": 0.0013525,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 2,
+            "fun": 5,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 2433,
+            "timeToFirstCardMs": 1855,
+            "promptTokens": 256,
+            "completionTokens": 1317,
+            "estimatedCostUsd": 0.0020395,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 2,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 22513,
+            "timeToFirstCardMs": 837,
+            "promptTokens": 4132,
+            "completionTokens": 1004,
+            "estimatedCostUsd": 0.002539,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Studio_Ghibli",
+              "https://en.wikipedia.org/wiki/List_of_Studio_Ghibli_works",
+              "https://en.wikipedia.org/wiki/Short_films_by_Studio_Ghibli",
+              "https://en.wikipedia.org/wiki/Ghibli_Park",
+              "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+              "https://en.wikipedia.org/wiki/Princess_Mononoke",
+              "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+              "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+              "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
+              "https://en.wikipedia.org/wiki/Arrietty",
+              "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+              "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+              "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+              "https://en.wikipedia.org/wiki/Ponyo",
+              "https://en.wikipedia.org/wiki/Porco_Rosso",
+              "https://en.wikipedia.org/wiki/Future_Boy_Conan",
+              "https://en.wikipedia.org/wiki/Jarinko_Chie_(film)",
+              "https://en.wikipedia.org/wiki/Kaze_Tachinu",
+              "https://en.wikipedia.org/wiki/MAPPA",
+              "https://en.wikipedia.org/wiki/Kyoto_Animation",
+              "https://en.wikipedia.org/wiki/Madhouse%2C_Inc.",
+              "https://en.wikipedia.org/wiki/A-1_Pictures",
+              "https://en.wikipedia.org/wiki/CloverWorks",
+              "https://en.wikipedia.org/wiki/J.C.Staff",
+              "https://en.wikipedia.org/wiki/Production_I.G",
+              "https://en.wikipedia.org/wiki/Science_Saru",
+              "https://en.wikipedia.org/wiki/OLM_(studio)",
+              "https://en.wikipedia.org/wiki/P.A._Works",
+              "https://en.wikipedia.org/wiki/CoMix_Wave_Films",
+              "https://en.wikipedia.org/wiki/Polygon_Pictures",
+              "https://en.wikipedia.org/wiki/Liden_Films",
+              "https://en.wikipedia.org/wiki/Satelight"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Global Sports & Entertainment",
+      "topic": "Olympic Games",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:31:17.001Z",
+      "judgeCost": 0.00183325,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 3,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 73387,
+            "timeToFirstCardMs": 1594,
+            "promptTokens": 250,
+            "completionTokens": 1094,
+            "estimatedCostUsd": 0.0017035000000000002,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 0,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 81064,
+            "timeToFirstCardMs": 3396,
+            "promptTokens": 6440,
+            "completionTokens": 1102,
+            "estimatedCostUsd": 0.003263,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Olympic_Games",
+              "https://en.wikipedia.org/wiki/Summer_Olympic_Games",
+              "https://en.wikipedia.org/wiki/Winter_Olympic_Games",
+              "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+              "https://en.wikipedia.org/wiki/1936_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1948_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1956_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1904_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1952_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1960_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1900_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1932_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1908_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1924_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1912_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1928_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/1920_Summer_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1988_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1924_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1992_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1984_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1964_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1952_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1936_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1980_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1928_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1972_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1932_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1956_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1968_Winter_Olympics",
+              "https://en.wikipedia.org/wiki/Bobsleigh_at_the_1948_Winter_Olympics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Tech, Science & GK",
+      "topic": "Machine learning",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:32:41.489Z",
+      "judgeCost": 0.00147225,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 0,
+            "duplicates": 0,
+            "fun": 5,
+            "distractors": 3,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 3880,
+            "timeToFirstCardMs": 2113,
+            "promptTokens": 250,
+            "completionTokens": 1511,
+            "estimatedCostUsd": 0.0023290000000000003,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 2,
+            "duplicates": 0,
+            "fun": 1,
+            "distractors": 0,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 54862,
+            "timeToFirstCardMs": 3452,
+            "promptTokens": 5756,
+            "completionTokens": 1201,
+            "estimatedCostUsd": 0.0032405,
+            "repairsTriggered": 2,
+            "rejectedCandidates": 2,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+              "https://en.wikipedia.org/wiki/Machine_learning",
+              "https://en.wikipedia.org/wiki/Quantum_machine_learning",
+              "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
+              "https://en.wikipedia.org/wiki/Alan_Turing",
+              "https://en.wikipedia.org/wiki/Ilya_Sutskever",
+              "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+              "https://en.wikipedia.org/wiki/Demis_Hassabis",
+              "https://en.wikipedia.org/wiki/John_von_Neumann",
+              "https://en.wikipedia.org/wiki/Andrew_Ng",
+              "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)",
+              "https://en.wikipedia.org/wiki/Herbert_A._Simon",
+              "https://en.wikipedia.org/wiki/J%C3%BCrgen_Schmidhuber",
+              "https://en.wikipedia.org/wiki/Frank_Rosenblatt",
+              "https://en.wikipedia.org/wiki/Ian_Goodfellow",
+              "https://en.wikipedia.org/wiki/Juergen_Schmidhuber",
+              "https://en.wikipedia.org/wiki/ChatGPT",
+              "https://en.wikipedia.org/wiki/DeepSeek",
+              "https://en.wikipedia.org/wiki/Claude_Shannon",
+              "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+              "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+              "https://en.wikipedia.org/wiki/DALL-E",
+              "https://en.wikipedia.org/wiki/AlphaFold",
+              "https://en.wikipedia.org/wiki/AlphaGo",
+              "https://en.wikipedia.org/wiki/DeepDream",
+              "https://en.wikipedia.org/wiki/AlphaZero",
+              "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
+              "https://en.wikipedia.org/wiki/Adobe_Firefly",
+              "https://en.wikipedia.org/wiki/AutoGPT",
+              "https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model)",
+              "https://en.wikipedia.org/wiki/Dream_Machine_(text-to-video_model)",
+              "https://en.wikipedia.org/wiki/Aurora_(text-to-image_model)"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "Indian Sports & Cricket",
+      "topic": "Sachin Tendulkar",
+      "model": "gemini-3.1-flash-lite",
+      "timestamp": "2026-12-30T16:35:05.469Z",
+      "judgeCost": 0.001288,
+      "results": {
+        "v1_baseline": {
+          "counts": {
+            "passed": 5,
+            "solvable": 0,
+            "grounded": 0,
+            "duplicates": 2,
+            "fun": 4,
+            "distractors": 1,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v1_baseline",
+            "latencyMs": 3726,
+            "timeToFirstCardMs": 1718,
+            "promptTokens": 253,
+            "completionTokens": 1110,
+            "estimatedCostUsd": 0.00172825,
+            "repairsTriggered": 0,
+            "rejectedCandidates": 0,
+            "groundingSources": []
+          }
+        },
+        "v2_verified": {
+          "counts": {
+            "passed": 6,
+            "solvable": 1,
+            "grounded": 3,
+            "duplicates": 0,
+            "fun": 2,
+            "distractors": 2,
+            "cards": 6,
+            "trivia": 3,
+            "connect": 1
+          },
+          "telemetry": {
+            "pipelineVersion": "v2_verified",
+            "latencyMs": 17848,
+            "timeToFirstCardMs": 1265,
+            "promptTokens": 8300,
+            "completionTokens": 1300,
+            "estimatedCostUsd": 0.004025,
+            "repairsTriggered": 6,
+            "rejectedCandidates": 6,
+            "groundingSources": [
+              "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+              "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar",
+              "https://en.wikipedia.org/wiki/Sachin%3A_A_Billion_Dreams",
+              "https://en.wikipedia.org/wiki/Arjun_Tendulkar",
+              "https://en.wikipedia.org/wiki/2008_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2023_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2022_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2021_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2009_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2020_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2018_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2011_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2017_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2019_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2016_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2013_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2014_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2012_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2010_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2015_Indian_Premier_League",
+              "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/Asia_Cup",
+              "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/2019_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/2015_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/2007_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/1999_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/Champions_League_Twenty20",
+              "https://en.wikipedia.org/wiki/1987_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/1979_Cricket_World_Cup",
+              "https://en.wikipedia.org/wiki/Duleep_Trophy"
+            ]
+          }
+        }
+      }
     }
   ],
   "summary": {
     "v1_baseline": {
-      "passRate": 86.84210526315789,
-      "solvable": 68.42105263157895,
+      "passRate": 88.66666666666667,
+      "solvable": 64,
       "grounding": 0,
-      "duplication": 4.385964912280702,
-      "funWin": 69.29824561403508,
-      "distractorWin": 66.66666666666667,
-      "p50": 2573,
-      "p95": 59318,
-      "perThousand": 0.6011662280701754
+      "duplication": 7.333333333333333,
+      "funWin": 70,
+      "distractorWin": 64,
+      "p50": 2473,
+      "p95": 13329,
+      "perThousand": 0.5350563333333332
     },
     "v2_verified": {
       "passRate": 100,
-      "solvable": 73.6842105263158,
-      "grounding": 91.2280701754386,
+      "solvable": 72,
+      "grounding": 90.66666666666667,
       "duplication": 0,
-      "funWin": 18.42105263157895,
-      "distractorWin": 26.31578947368421,
-      "p50": 1617,
-      "p95": 28576,
-      "perThousand": 0.6264548245614037
+      "funWin": 18.666666666666668,
+      "distractorWin": 26.666666666666668,
+      "p50": 2461,
+      "p95": 5586,
+      "perThousand": 0.616569
     }
   },
   "categories": {
     "Indian Sports & Cricket": {
       "v1_baseline": {
         "passRate": 91.66666666666667,
-        "solvable": 75,
+        "solvable": 50,
         "grounding": 0,
-        "duplication": 12.5,
-        "funWin": 62.5,
-        "distractorWin": 50,
-        "p50": 4591,
+        "duplication": 19.444444444444443,
+        "funWin": 69.44444444444444,
+        "distractorWin": 55.55555555555556,
+        "p50": 2522,
         "p95": 59318,
-        "perThousand": 0.6090791666666666
+        "perThousand": 0.49787916666666665
       },
       "v2_verified": {
         "passRate": 100,
-        "solvable": 75,
+        "solvable": 66.66666666666667,
         "grounding": 100,
         "duplication": 0,
-        "funWin": 29.166666666666668,
-        "distractorWin": 50,
+        "funWin": 25,
+        "distractorWin": 44.44444444444444,
         "p50": 1354,
         "p95": 28576,
-        "perThousand": 0.7322208333333333
+        "perThousand": 0.7248138888888889
       }
     },
     "Indian Cinema & Pop Culture": {
       "v1_baseline": {
-        "passRate": 79.16666666666667,
-        "solvable": 50,
+        "passRate": 80,
+        "solvable": 60,
         "grounding": 0,
         "duplication": 0,
-        "funWin": 91.66666666666667,
-        "distractorWin": 91.66666666666667,
+        "funWin": 83.33333333333333,
+        "distractorWin": 73.33333333333333,
         "p50": 2573,
         "p95": 6611,
-        "perThousand": 0.6614333333333332
+        "perThousand": 0.6074049999999999
       },
       "v2_verified": {
         "passRate": 100,
         "solvable": 100,
-        "grounding": 66.66666666666667,
+        "grounding": 73.33333333333333,
         "duplication": 0,
-        "funWin": 8.333333333333334,
-        "distractorWin": 8.333333333333334,
-        "p50": 971,
-        "p95": 2732,
-        "perThousand": 0.5857
+        "funWin": 10,
+        "distractorWin": 13.333333333333334,
+        "p50": 2472,
+        "p95": 4131,
+        "perThousand": 0.58546
       }
     },
     "Global Sports & Entertainment": {
       "v1_baseline": {
-        "passRate": 88.88888888888889,
-        "solvable": 66.66666666666667,
+        "passRate": 93.33333333333333,
+        "solvable": 60,
         "grounding": 0,
-        "duplication": 0,
-        "funWin": 61.111111111111114,
-        "distractorWin": 55.55555555555556,
-        "p50": 4304,
+        "duplication": 6.666666666666667,
+        "funWin": 63.333333333333336,
+        "distractorWin": 53.333333333333336,
+        "p50": 2383,
         "p95": 7826,
-        "perThousand": 0.6287499999999999
+        "perThousand": 0.5020166666666667
       },
       "v2_verified": {
         "passRate": 100,
-        "solvable": 100,
-        "grounding": 100,
+        "solvable": 80,
+        "grounding": 93.33333333333333,
         "duplication": 0,
-        "funWin": 27.77777777777778,
-        "distractorWin": 22.22222222222222,
+        "funWin": 26.666666666666668,
+        "distractorWin": 26.666666666666668,
         "p50": 1079,
-        "p95": 1085,
-        "perThousand": 0.6633111111111112
+        "p95": 3396,
+        "perThousand": 0.5913866666666666
       }
     },
     "Tech, Science & GK": {
       "v1_baseline": {
-        "passRate": 91.66666666666667,
+        "passRate": 93.33333333333333,
         "solvable": 100,
         "grounding": 0,
         "duplication": 0,
-        "funWin": 79.16666666666667,
-        "distractorWin": 83.33333333333333,
+        "funWin": 80,
+        "distractorWin": 86.66666666666667,
         "p50": 2563,
         "p95": 13329,
-        "perThousand": 0.5993083333333333
+        "perThousand": 0.5570799999999999
       },
       "v2_verified": {
         "passRate": 100,
-        "solvable": 50,
-        "grounding": 91.66666666666667,
+        "solvable": 60,
+        "grounding": 86.66666666666667,
         "duplication": 0,
-        "funWin": 12.5,
-        "distractorWin": 16.666666666666668,
-        "p50": 2549,
+        "funWin": 13.333333333333334,
+        "distractorWin": 13.333333333333334,
+        "p50": 3266,
         "p95": 5586,
-        "perThousand": 0.5859958333333333
+        "perThousand": 0.5768133333333333
       }
     },
     "Niche Hobbies & Long-Tail": {
@@ -2334,6 +2873,117 @@
       "judge": "B organizes categories much more cleanly and logically. (A = v2)"
     },
     {
+      "topic": "Sachin Tendulkar",
+      "index": 1,
+      "issues": [
+        "Category word in tile: God of Cricket"
+      ],
+      "before": {
+        "id": "e700d5e6-b5c4-451f-af0b-637c907ea26a",
+        "topic": "Sachin Tendulkar",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "International Cricket Formats",
+            "difficulty": 1,
+            "items": [
+              "Test",
+              "ODI",
+              "T20I",
+              "World Cup"
+            ],
+            "explanation": "The primary formats and major tournament Sachin played."
+          },
+          {
+            "categoryTitle": "Famous Nicknames",
+            "difficulty": 2,
+            "items": [
+              "Little Master",
+              "God of Cricket",
+              "Master Blaster",
+              "Tendlya"
+            ],
+            "explanation": "Common monikers used to refer to Sachin Tendulkar."
+          },
+          {
+            "categoryTitle": "Major Awards Received",
+            "difficulty": 3,
+            "items": [
+              "Bharat Ratna",
+              "Padma Vibhushan",
+              "Arjuna Award",
+              "Rajiv Gandhi Khel Ratna"
+            ],
+            "explanation": "Prestigious civilian and sporting honors bestowed upon him."
+          },
+          {
+            "categoryTitle": "Career Milestones",
+            "difficulty": 4,
+            "items": [
+              "Hundred Hundreds",
+              "Double Century",
+              "15921 Runs",
+              "200 Tests"
+            ],
+            "explanation": "Statistical landmarks defining his illustrious Test and ODI career."
+          }
+        ]
+      },
+      "after": {
+        "id": "494e48f1-1a3c-4dce-9b99-dabb049ced4f",
+        "topic": "Sachin Tendulkar",
+        "type": "connect",
+        "groups": [
+          {
+            "categoryTitle": "Cricket Formats",
+            "difficulty": 1,
+            "items": [
+              "Test Match",
+              "ODI",
+              "T20",
+              "First Class"
+            ],
+            "explanation": "These are the standardized types of professional cricket matches."
+          },
+          {
+            "categoryTitle": "Family Members",
+            "difficulty": 2,
+            "items": [
+              "Arjun",
+              "Anjali",
+              "Sara",
+              "Ramesh"
+            ],
+            "explanation": "These are the immediate family relatives of the famous cricketer."
+          },
+          {
+            "categoryTitle": "Indian Cities",
+            "difficulty": 3,
+            "items": [
+              "Mumbai",
+              "Chennai",
+              "Kolkata",
+              "Delhi"
+            ],
+            "explanation": "These are major metropolitan locations where international cricket matches are hosted."
+          },
+          {
+            "categoryTitle": "Batting Actions",
+            "difficulty": 4,
+            "items": [
+              "Cover Drive",
+              "Pull Shot",
+              "Hook",
+              "Late Cut"
+            ],
+            "explanation": "These are specific technical strokes used by batsmen when striking the ball."
+          }
+        ]
+      },
+      "repairs": [],
+      "judge": "B represents a well-categorized trivia set while A lacks clear group cohesion. (A = v2)"
+    },
+    {
       "topic": "Premier League",
       "index": 4,
       "issues": [
@@ -2787,6 +3437,56 @@
       "judge": "Listing coffee-producing countries is a more accessible general-knowledge challenge than specific roast profiles. (A = v2)"
     },
     {
+      "topic": "Virat Kohli",
+      "index": 3,
+      "issues": [
+        "Cross-card repetition",
+        "No exact evidence on the cited page"
+      ],
+      "before": {
+        "id": "d4233399-c0b4-4b2a-81c1-2a0246c9e072",
+        "topic": "Virat Kohli",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Which Indian Premier League (IPL) team has Virat Kohli played for exclusively since 2008?",
+        "options": [
+          "Chennai Super Kings",
+          "Royal Challengers Bengaluru",
+          "Mumbai Indians",
+          "Kolkata Knight Riders"
+        ],
+        "correctIndex": 1,
+        "smartFact": "Kohli is the only player in IPL history to have played for the same franchise for every season since the league's inception.",
+        "evidenceSpan": "He has played for Royal Challengers Bengaluru in the Indian Premier League since 2008.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Virat_Kohli",
+        "primaryEntity": "Virat Kohli"
+      },
+      "after": {
+        "id": "6280039e-db06-42a6-b2d1-f58ddececef8",
+        "topic": "Virat Kohli",
+        "type": "trivia",
+        "difficulty": "enthusiast",
+        "question": "Anushka Sharma (pronounced [əˈnʊʃka ˈʃərma]; born 1 May ____) is an Indian film actress and producer who works in Hindi films.",
+        "options": [
+          "1987",
+          "1984",
+          "1988",
+          "1991"
+        ],
+        "correctIndex": 2,
+        "smartFact": "Anushka Sharma (pronounced [əˈnʊʃka ˈʃərma]; born 1 May 1988) is an Indian film actress and producer who works in Hindi films.",
+        "evidenceSpan": "Anushka Sharma (pronounced [əˈnʊʃka ˈʃərma]; born 1 May 1988) is an Indian film actress and producer who works in Hindi films.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Anushka_Sharma",
+        "primaryEntity": "Anushka Sharma"
+      },
+      "repairs": [
+        "Choose a short answer copied literally from a numbered fact.",
+        "Choose a short answer copied literally from a numbered fact.",
+        "Duplicate entity or excessive overlap. Choose an unrelated angle."
+      ],
+      "judge": "B is a significant, factual career highlight while A is external context. (A = v2)"
+    },
+    {
       "topic": "Mechanical keyboards",
       "index": 5,
       "issues": [
@@ -2877,113 +3577,15 @@
       },
       "repairs": [],
       "judge": "Pair A asks a distinct ODI trivia question supported by the evidence. (A = v2)"
-    },
-    {
-      "topic": "S. S. Rajamouli films",
-      "index": 0,
-      "issues": [
-        "Unbalanced option lengths",
-        "No exact evidence on the cited page"
-      ],
-      "before": {
-        "id": "302e8088-ae56-4c76-9799-2a04cdfe136f",
-        "topic": "S. S. Rajamouli films",
-        "type": "trivia",
-        "difficulty": "warmup",
-        "question": "Which S. S. Rajamouli film features the famous historical epic story of Amarendra Baahubali?",
-        "options": [
-          "Magadheera",
-          "Baahubali: The Beginning",
-          "Eega",
-          "RRR"
-        ],
-        "correctIndex": 1,
-        "smartFact": "Baahubali: The Beginning became a massive global phenomenon and was one of the highest-grossing Indian films of all time upon its release.",
-        "evidenceSpan": "Baahubali: The Beginning is a 2015 Indian epic action film directed by S. S. Rajamouli.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/Baahubali%3A_The_Beginning",
-        "primaryEntity": "Baahubali: The Beginning"
-      },
-      "after": {
-        "id": "454d099a-9b90-48db-a870-9f1e5d16a26d",
-        "topic": "S. S. Rajamouli films",
-        "type": "trivia",
-        "difficulty": "warmup",
-        "question": "In ____, the Government of India honoured him with the Padma Shri, for his contributions in the field of art.",
-        "options": [
-          "2019",
-          "2016",
-          "2012",
-          "2015"
-        ],
-        "correctIndex": 1,
-        "smartFact": "In 2016, the Government of India honoured him with the Padma Shri, for his contributions in the field of art.",
-        "evidenceSpan": "In 2016, the Government of India honoured him with the Padma Shri, for his contributions in the field of art.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/S._S._Rajamouli",
-        "primaryEntity": "S. S. Rajamouli"
-      },
-      "repairs": [],
-      "judge": "Pair A tests recognizable movie trivia, whereas Pair B focuses on a specific award year. (A = v1)"
-    },
-    {
-      "topic": "Indian Space Program",
-      "index": 5,
-      "issues": [
-        "Unbalanced option lengths",
-        "No exact evidence on the cited page"
-      ],
-      "before": {
-        "id": "14623709-5ca6-437b-907a-fbbb4452721d",
-        "topic": "Indian Space Program",
-        "type": "trivia",
-        "difficulty": "deep_cut",
-        "question": "Which launch vehicle was famously dubbed the 'Bahubali' of rockets by the media due to its heavy-lift capability?",
-        "options": [
-          "PSLV",
-          "GSLV Mk II",
-          "LVM3",
-          "ASLV"
-        ],
-        "correctIndex": 2,
-        "smartFact": "LVM3 (Launch Vehicle Mark 3) successfully launched the Chandrayaan-3 lunar mission and India's heaviest payloads.",
-        "evidenceSpan": "LVM3 is a medium-lift launch vehicle developed by the Indian Space Research Organisation.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/LVM3",
-        "primaryEntity": "LVM3"
-      },
-      "after": {
-        "id": "6029b336-ebd0-459b-be27-bc01f18e50ee",
-        "topic": "Indian Space Program",
-        "type": "trivia",
-        "difficulty": "deep_cut",
-        "question": "Which satellite was launched by ISRO on the SLV-3 in 1980?",
-        "options": [
-          "GSAT",
-          "INSAT",
-          "IRNSS",
-          "RS-1"
-        ],
-        "correctIndex": 3,
-        "smartFact": "Launching RS-1 made India the seventh nation to achieve orbital launch capability.",
-        "evidenceSpan": "In 1980, it launched the satellite RS-1 on board the indigenously built launch vehicle SLV-3, making India the seventh country to undertake orbital launches.",
-        "sourceUrl": "https://en.wikipedia.org/wiki/ISRO",
-        "primaryEntity": "RS-1"
-      },
-      "repairs": [],
-      "judge": "Side A features the entertaining 'Bahubali' nickname for the rocket, making it more fun than B's acronym match. (A = v1)"
     }
   ],
   "incomplete": [
     "Football World Cups",
-    "Virat Kohli",
-    "Indian classical dance",
-    "Studio Ghibli",
     "Solar System",
     "Aquascaping",
     "Indian Premier League records",
     "Tamil cinema",
-    "Olympic Games",
-    "Machine learning",
     "Birdwatching",
-    "Sachin Tendulkar",
     "Shah Rukh Khan",
     "NBA Finals",
     "International Space Station",

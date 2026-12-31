@@ -2,6 +2,24 @@
 
 A deck can be accurate and still make a dull game. This benchmark scores those questions separately. [Run-level data](../evals/results.json) backs the charts and examples at `/evals`.
 
+## Recorded results
+
+The saved run includes **25 of 50 topics**, with 150 cards per pipeline. Provider quota limits, rejected candidates and an interrupted run left 25 topics without a complete comparison. Their names are in the report's `incomplete` array. The percentages below apply only to completed pairs.
+
+| Measure | Baseline | Verified |
+| --- | ---: | ---: |
+| Deterministic checks passed | 88.7% | 100% |
+| Ambiguity-free Connect boards | 64% | 72% |
+| Trivia with exact evidence and a positive faithfulness verdict | 0% | 90.7% |
+| Repeated cards | 7.3% | 0% |
+| Fun preference | 70% | 18.7% |
+| Distractor preference | 64% | 26.7% |
+| Median time to first card | 2,473 ms | 2,461 ms |
+| 95th percentile time to first card | 13,329 ms | 5,586 ms |
+| Estimated generation cost per 1,000 cards | $0.535 | $0.617 |
+
+The verified cards cleared more constraints and had fewer repeats. The judge preferred baseline games for fun and distractors. The median verified first card arrived inside the three-second target, while the slowest runs missed it. The strongest next experiment would hold the evidence fixed and test more challenging distractors with human players.
+
 ## Setup
 
 [The suite](../evals/topics.json) has ten interests in each of five buckets. The harness walks across the buckets before moving to the next row, so the first ten include two topics per bucket.
@@ -11,7 +29,7 @@ A deck can be accurate and still make a dull game. This benchmark scores those q
 3. TypeScript validates candidates before they enter the feed. Connect uses a separate shuffled board with the four intended categories removed. Repairs replace only one group, with a limit of two. Embedding separation is optional and was disabled for the recorded run.
 4. A judge sees six matched slots. Each gets an independent random A/B assignment. Pipeline labels, telemetry and validation results are withheld. The judge sees article excerpts, questions, options, answers and explanations. Its structured verdicts are mapped back to their original sides before aggregation.
 
-The recorded comparisons span two batches. The first 18 completed pairs used Gemini 3.5 Flash-Lite and [5ed20f8](https://github.com/rayanakarthikeyan/smartswipe/tree/5ed20f8). That model reported its quota limit. The remaining interests were attempted with Gemini 3.1 Flash-Lite. Their single-shot writer used [066ba8d](https://github.com/rayanakarthikeyan/smartswipe/tree/066ba8d) or later, with the strengthened blind solver and alternate date checks at [1cf9b73](https://github.com/rayanakarthikeyan/smartswipe/tree/1cf9b73). The dashboard lets you isolate either group.
+The recorded comparisons span two batches. The first 18 completed pairs used Gemini 3.5 Flash-Lite and [5ed20f8](https://github.com/rayanakarthikeyan/smartswipe/tree/5ed20f8). That model reported its quota limit. Seven additional pairs used Gemini 3.1 Flash-Lite. Their single-shot writer used [066ba8d](https://github.com/rayanakarthikeyan/smartswipe/tree/066ba8d) or later, with the strengthened blind solver and alternate date checks at [1cf9b73](https://github.com/rayanakarthikeyan/smartswipe/tree/1cf9b73). The dashboard lets you isolate either group.
 
 Both sides and the judge always use the same model within a pair. The overall rates describe this particular mix of topics, models and code revisions. The two groups cover different interests and the later batch includes previously rejected topics. Their difference cannot isolate a model effect. Fresh runs can change with the model, article text, traffic window and random draws.
 
