@@ -8,7 +8,7 @@ import { normalize } from "../src/lib/text";
 import { seed } from "../src/lib/seeds";
 import { presets } from "../src/lib/topics";
 import { Lru } from "../src/lib/cache";
-import { meter, type Client } from "../src/lib/llm/client";
+import { meter, withDeadline, type Client } from "../src/lib/llm/client";
 import { duplicate } from "../src/lib/engine/dedup";
 import {
   validateTrivia,
@@ -145,6 +145,22 @@ describe("call accounting", () => {
     vi.useFakeTimers();
   });
   afterEach(() => vi.useRealTimers());
+  it("settles and cancels a stalled provider operation", async () => {
+    const abort = vi.fn();
+    const request = withDeadline(
+      (signal) => new Promise(() => signal.addEventListener("abort", abort)),
+      20,
+    );
+    const rejected = expect(request).rejects.toMatchObject({ status: 504 });
+    await vi.advanceTimersByTimeAsync(21);
+    await rejected;
+    expect(abort).toHaveBeenCalledTimes(1);
+    expect(vi.getTimerCount()).toBe(0);
+  });
+  it("clears the provider deadline after a normal response", async () => {
+    expect(await withDeadline(async () => "complete", 20)).toBe("complete");
+    expect(vi.getTimerCount()).toBe(0);
+  });
   it("measures the first emitted card independently of final slot order", () => {
     const emit = vi.fn();
     const clock = runClock("v2_verified", emit);
