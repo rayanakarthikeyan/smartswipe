@@ -2,9 +2,33 @@
 
 [![CI](https://github.com/rayanakarthikeyan/smartswipe/actions/workflows/ci.yml/badge.svg)](https://github.com/rayanakarthikeyan/smartswipe/actions/workflows/ci.yml)
 
-Play a six-card round about something you follow. Answer a question, sort sixteen tiles into four groups, or try to name the least obvious answer on a popularity ladder.
+SmartSwipe is a Next.js app that turns a topic into a six-card game. Pick an interest like IPL Cricket, then answer trivia, sort sixteen tiles into four groups and try to name an uncommon answer. Gemini writes new games. TypeScript checks the cards and handles scoring.
+
+[What I improved](#what-i-improved) · [How I measured it](#how-i-measured-it) · [Run locally](#run-locally) · [Dashboard preview](docs/screenshots/evals.png)
 
 ![SmartSwipe desktop feed showing an IPL trivia question](docs/screenshots/feed.png)
+
+## What I improved
+
+In one [Christopher Nolan puzzle](docs/evaluation.md#one-board-two-kinds-of-duplicate), Gemini put *Inception* under both Nolan films and words ending in “ception”. The board had the right shape, but a player had no way to tell the two tiles apart.
+
+I added a [TypeScript check](src/lib/engine/validators.ts) for 16 distinct tiles. A separate model call tries to solve the shuffled board without seeing the category names. If a group fails, the [generator](src/lib/engine/v2Verified.ts) can rewrite just that group, with a limit of two retries. I also grounded trivia in Wikipedia excerpts and added [checks for repeated cards](src/lib/engine/dedup.ts) across each round.
+
+## How I measured it
+
+I compared a single prompt per game type with the verified version on the same topics. Each pair used the same Gemini model. I ran the same rule checks on both versions and randomized the order of each pair before a blind LLM judge scored it.
+
+**25 of 50 planned topics completed** across five categories, yielding 150 cards per version. The results below cover those completed pairs only.
+
+| Measure | Baseline | Verified |
+| --- | ---: | ---: |
+| Cards passing format and game rules | 133/150 (88.7%) | 150/150 (100%) |
+| Cards flagged as repeats within a round | 11/150 (7.3%) | 0/150 (0%) |
+| Boards passing checks and judged unambiguous | 16/25 (64%) | 18/25 (72%) |
+
+The judge still picked the baseline as more fun in 105 of 150 comparisons (70%). My next test would keep the facts fixed and ask players to compare trivia questions with different sets of wrong answers.
+
+[Full results and limitations](docs/evaluation.md) · [Benchmark script](scripts/run-evals.ts) · [Raw results and ten failure examples](evals/results.json)
 
 ## Run locally
 
@@ -54,9 +78,7 @@ npx tsx scripts/run-evals.ts --limit 50
 
 Both commands need live API access. The harness interleaves [five categories](evals/topics.json), runs a single-shot [baseline](src/lib/engine/v1Baseline.ts) and the verified pipeline on every topic, then randomizes the two sides independently for each card pair. It saves judged results to [evals/results.json](evals/results.json). The dashboard uses those results directly. Use `--resume` after interruption with the same model and code revision to reuse completed checkpoints.
 
-**The saved report covers 25 of 50 topics**, 300 cards and ten failure comparisons. The report identifies the unfinished topics. A quota limit split the run across two Gemini model groups. Both sides of a given comparison use the same model. Use the dashboard filters to inspect each group separately.
-
-[Evaluation notes](docs/evaluation.md) explain the denominators, failure cases and limits of the comparison.
+A quota limit split the saved run across two Gemini models. The dashboard lets you inspect each group separately. The [evaluation notes](docs/evaluation.md) explain the unfinished topics, model versions and limits of the comparison.
 
 ## Checks
 

@@ -49,9 +49,19 @@ Every row represents a full pair of decks plus a judge ballot. A rejected candid
 
 [The aggregator](../src/lib/evaluation.ts) ranks actual baseline failures by number of issues, prioritizes grouping failures and instances with repair history, then selects distinct topics first. Each example pairs the failed baseline card with the independently generated v2 card in that slot. A repair refers to an earlier v2 candidate. The UI identifies first-attempt successes.
 
+## One board, two kinds of duplicate
+
+The Christopher Nolan example in [the saved comparisons](../evals/results.json) shows where a simple check works and where it falls short.
+
+| Board | Tiles and groups | What the check saw |
+| --- | --- | --- |
+| Baseline | *Inception* appeared in both “Directed by Christopher Nolan” and “Words ending in 'ception'”. | Only 15 distinct labels across 16 tiles. The validator flagged the duplicate. |
+| Verified | *Inception* appeared once. The production companies group included both *Syncopy* and *Syncopy Inc*. | All 16 labels were distinct after normalization. The board passed, and the judge marked it unambiguous. |
+
+The two boards were generated independently. The verified board passed on its first attempt. A player could still reasonably treat the two Syncopy labels as the same answer. A useful follow-up test would check company aliases within a group and measure how often that rule also rejects genuinely different names.
+
 ## What the first run caught
 
-- A Christopher Nolan board put the same tile in two groups. The normalized uniqueness check catches this before the blind solver needs to interpret the theme.
 - A search for Bollywood in the 2000s returned release schedules from other years. Several well-formed questions asked essentially the same thing. The feed now excludes list pages from that specific search, drops schedule snippets and rejects questions that refer to unseen options.
 - A busy Wikipedia search returned HTTP 200 with an API error instead of articles. The client now handles the error code and retries with backoff. A generator query fetches search results, leads and links together.
 - A model proposed swapping words across groups without showing that either new group worked. The solver now returns its full partition of all sixteen tiles. TypeScript compares the four unordered sets to the intended solution before accepting a board.
