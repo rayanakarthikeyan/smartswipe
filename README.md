@@ -1,12 +1,20 @@
-# SmartSwipe
+<picture>
+  <source media="(max-width: 680px)" srcset="docs/visuals/cover-mobile.svg">
+  <img width="100%" src="docs/visuals/cover.svg" alt="SmartSwipe — a six-card game for any topic, built with Next.js, TypeScript and Gemini.">
+</picture>
 
-[![CI](https://github.com/rayanakarthikeyan/smartswipe/actions/workflows/ci.yml/badge.svg)](https://github.com/rayanakarthikeyan/smartswipe/actions/workflows/ci.yml)
+<p align="center">
+  <a href="#run-locally"><strong>Play locally</strong></a> &nbsp; · &nbsp;
+  <a href="#what-runs-where"><strong>Game engine</strong></a> &nbsp; · &nbsp;
+  <a href="#how-i-measured-it"><strong>Results</strong></a> &nbsp; · &nbsp;
+  <a href="docs/screenshots/evals.png"><strong>Dashboard</strong></a>
+</p>
 
-SmartSwipe is a Next.js app that turns a topic into a six-card game. Pick an interest like IPL Cricket, then answer trivia, sort sixteen tiles into four groups and try to name an uncommon answer. Gemini writes new games. TypeScript checks the cards and handles scoring.
-
-[What I improved](#what-i-improved) · [How I measured it](#how-i-measured-it) · [Run locally](#run-locally) · [Dashboard preview](docs/screenshots/evals.png)
+Pick a topic like IPL cricket. Answer a trivia question, sort 16 tiles into four groups, then try to name an uncommon answer. **Six decks work without an API key.** Open the Pipeline Inspector on a trivia card to see the Wikipedia excerpt behind the answer.
 
 ![SmartSwipe desktop feed showing an IPL trivia question](docs/screenshots/feed.png)
+
+[![CI](https://github.com/rayanakarthikeyan/smartswipe/actions/workflows/ci.yml/badge.svg)](https://github.com/rayanakarthikeyan/smartswipe/actions/workflows/ci.yml) &nbsp; [Phone preview](docs/screenshots/mobile.png) · [Connect grid](docs/screenshots/connect.png) · [Rare Air](docs/screenshots/rare-air.png)
 
 ## What I improved
 
@@ -14,11 +22,24 @@ In one [Christopher Nolan puzzle](docs/evaluation.md#one-board-two-kinds-of-dupl
 
 I added a [TypeScript check](src/lib/engine/validators.ts) for 16 distinct tiles. A separate model call tries to solve the shuffled board without seeing the category names. If a group fails, the [generator](src/lib/engine/v2Verified.ts) can rewrite just that group, with a limit of two retries. I also grounded trivia in Wikipedia excerpts and added [checks for repeated cards](src/lib/engine/dedup.ts) across each round.
 
+<picture>
+  <source media="(max-width: 680px)" srcset="docs/visuals/engine-mobile.svg">
+  <img width="100%" src="docs/visuals/engine.svg" alt="Wikipedia excerpts inform generation. TypeScript checks the cards, a blind solver tests Connect boards and the browser scores the game.">
+</picture>
+
 ## How I measured it
 
-I compared a single prompt per game type with the verified version on the same topics. Each pair used the same Gemini model. I ran the same rule checks on both versions and randomized the order of each pair before a blind LLM judge scored it.
+**The verified version passed more rules, but the model judge preferred the original games for fun.** I compared a single prompt per game type with a version that retrieves sources, checks each card and can repair a failed group. Both used the same Gemini model on the same topics.
 
-**25 of 50 planned topics completed** across five categories, yielding 150 cards per version. The results below cover those completed pairs only.
+<picture>
+  <source media="(max-width: 680px)" srcset="docs/visuals/comparison-mobile.svg">
+  <img width="100%" src="docs/visuals/comparison.svg" alt="On 25 completed topics, baseline versus verified rule pass rates were 88.7% and 100%. Unambiguous boards were 64% and 72%. A blind model judge preferred the baseline for fun in 70% of comparisons and the verified version in 18.7%.">
+</picture>
+
+Only **25 of 50 planned topics** produced complete pairs. Each version supplied 150 cards. A blind model judge saw the two versions in random order and chose the baseline for fun in 105 of 150 comparisons. The preference bars omit ties. A useful next test would ask players to compare different wrong answers while holding the facts fixed.
+
+<details>
+<summary>Exact counts and the evaluation dashboard</summary>
 
 | Measure | Baseline | Verified |
 | --- | ---: | ---: |
@@ -26,7 +47,9 @@ I compared a single prompt per game type with the verified version on the same t
 | Cards flagged as repeats within a round | 11/150 (7.3%) | 0/150 (0%) |
 | Boards passing checks and judged unambiguous | 16/25 (64%) | 18/25 (72%) |
 
-The judge still picked the baseline as more fun in 105 of 150 comparisons (70%). My next test would keep the facts fixed and ask players to compare trivia questions with different sets of wrong answers.
+[![Saved SmartSwipe benchmark dashboard with timing, costs and failure analysis](docs/screenshots/evals.png)](docs/screenshots/evals.png)
+
+</details>
 
 [Full results and limitations](docs/evaluation.md) · [Benchmark script](scripts/run-evals.ts) · [Raw results and ten failure examples](evals/results.json)
 
@@ -43,11 +66,14 @@ Open [the feed](http://localhost:3000) or [the engineering dashboard](http://loc
 
 Try IPL Cricket first. Pick an answer and open **Pipeline Inspector** to check the source excerpt. Press ↓ for Connect, then ↓ again for Rare Air. Try an IPL team's abbreviation. On a phone, swipe vertically.
 
+<details>
+<summary>Preview Connect and Rare Air</summary>
+
 | Connect 4×4 | Rare Air |
 | --- | --- |
 | ![Connect grid](docs/screenshots/connect.png) | ![Rarity ladder](docs/screenshots/rare-air.png) |
 
-[Mobile screenshot](docs/screenshots/mobile.png) · [Benchmark dashboard](docs/screenshots/evals.png)
+</details>
 
 ## Generate new games
 
